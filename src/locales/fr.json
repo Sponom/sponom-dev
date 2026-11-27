@@ -1,74 +1,65 @@
 {
   "metadata": {
     "title": "sponom.dev | Des apps qui simplifient votre quotidien",
-    "description": "Extensions de navigateur et applications mobiles concues pour de vraies personnes. Cree par Sponom Dev.",
+    "description": "Applications web, apps iOS et extensions de navigateur conçues pour le quotidien. Créé par Sergei Ponomarev (Sponom Dev).",
     "keywords": [
-      "applications",
+      "applications web",
       "extensions de navigateur",
       "applications mobiles",
+      "apps iOS",
       "sponom",
       "Sponom Dev"
     ]
   },
   "nav": {
-    "about": "A propos",
-    "products": "Produits",
+    "about": "À propos",
+    "products": "Projets",
     "contact": "Contact"
   },
   "hero": {
     "headline1": "Des apps qui simplifient",
     "headline2": "votre quotidien",
-    "description": "Extensions de navigateur et applications mobiles concues pour de vraies personnes. Simples, utiles et centrees sur ce qui compte pour vous.",
-    "ctaProducts": "Produits",
-    "ctaContact": "Nous Contacter"
+    "description": "Applications web, apps mobiles et extensions de navigateur pensées pour de vraies personnes — rapides, ciblées et respectueuses de votre vie privée.",
+    "ctaProducts": "Projets",
+    "ctaContact": "Me contacter"
   },
   "about": {
-    "sectionLabel": "A propos",
+    "sectionLabel": "À propos",
     "name": "Sergei Ponomarev",
-    "role": "Entrepreneur Solo",
+    "role": "Développeur indépendant",
     "paragraphs": [
-      "Je cree des logiciels qui resolvent de vrais problemes pour de vraies personnes. Mes produits sont concus pour etre intuitifs, fiables et genuinement utiles dans votre vie quotidienne.",
-      "Des extensions de navigateur qui vous font gagner du temps aux applications qui vous aident a grandir personnellement, je me concentre sur la creation de choses qui font une difference significative.",
-      "Je crois que les grands logiciels doivent etre accessibles a tous, pas seulement aux experts en technologie. C'est pourquoi je privilegie la simplicite et l'experience utilisateur dans tout ce que je construis."
+      "Je crée des logiciels simples et ciblés pour le quotidien — des projets web interactifs et applications iOS aux extensions Chrome légères.",
+      "Chaque projet part d'un besoin concret : arrêter de bloquer sur les petits choix, voir comment les gens utilisent vraiment l'IA ou garder une trace calme de ses journées.",
+      "Je privilégie la simplicité, la rapidité et l'honnêteté : sans dark patterns, sans superflu et sans collecte de données inutile."
     ],
-    "valuesTitle": "Nos Valeurs",
+    "valuesTitle": "Ma façon de créer",
     "values": [
       {
-        "title": "Utilisateur d'Abord",
-        "description": "Chaque produit commence par comprendre les besoins reels des utilisateurs"
+        "title": "L'utilisateur d'abord",
+        "description": "Partir d'un vrai problème, pas d'une liste de fonctionnalités."
       },
       {
-        "title": "Simplicite",
-        "description": "Design epure et interfaces intuitives pour tous"
+        "title": "Simplicité",
+        "description": "Des interfaces claires que chacun comprend en quelques secondes."
       },
       {
-        "title": "Qualite",
-        "description": "Concu avec soin et attention aux details"
+        "title": "Soin",
+        "description": "Des logiciels rapides et fiables soignés dans les détails."
       },
       {
-        "title": "Confidentialite",
-        "description": "Vos donnees vous appartiennent, toujours"
+        "title": "Confidentialité",
+        "description": "Sans compte ni pistage dès que c'est possible."
       }
     ]
   },
   "projects": {
-    "sectionLabel": "Produits",
-    "sectionTitle": "Produits",
+    "sectionLabel": "Projets",
+    "sectionTitle": "Ce que j’ai créé",
     "items": [
       {
-        "title": "Screenshot YouTube Maker",
-        "description": "Extension Chrome qui vous permet de capturer des captures d'ecran parfaites de n'importe quelle video YouTube. Sauvegardez des moments et creez des miniatures instantanement.",
-        "tags": ["Extension Chrome", "YouTube", "Captures d'ecran"]
-      },
-      {
-        "title": "Your QR Code Generator",
-        "description": "Creez des codes QR instantanement a partir de n'importe quelle URL ou texte. Simple, rapide et toujours accessible depuis votre navigateur.",
-        "tags": ["Extension Chrome", "Codes QR", "Productivite"]
-      },
-      {
-        "title": "Recapz",
-        "description": "Un endroit calme pour vos journees. Capturez ce que vous ressentez au moment ou cela se produit. Voyez votre journee telle qu'elle etait vraiment, pas comme la memoire la reecrit.",
-        "tags": ["App Mobile", "Reflexion", "Journal"]
+        "title": "How’s AI Going?",
+        "description": "Une carte mondiale anonyme en direct montrant comment les gens utilisent vraiment l'IA au quotidien — ou pourquoi ils l'évitent — avec une comparaison sur 12 mois. Sans compte ni cookies.",
+        "tags": ["App Web", "Carte en direct", "IA"]
       },
       {
         "title": "Decider",
@@ -76,25 +67,35 @@
         "tags": ["Application mobile", "Décisions", "iOS"]
       },
       {
-        "title": "How’s AI Going?",
-        "description": "Une carte mondiale anonyme en direct montrant comment les gens utilisent vraiment l'IA au quotidien — ou pourquoi ils l'évitent — avec une comparaison sur 12 mois. Sans compte ni cookies.",
-        "tags": ["App Web", "Carte en direct", "IA"]
+        "title": "Recapz",
+        "description": "Un endroit calme pour vos journées. Capturez ce que vous ressentez au moment où cela se produit. Voyez votre journée telle qu'elle était vraiment, pas comme la mémoire la réécrit.",
+        "tags": ["App Mobile", "Réflexion", "Journal"]
+      },
+      {
+        "title": "Screenshot YouTube Maker",
+        "description": "Extension Chrome qui vous permet de prendre des captures d'écran parfaites de n'importe quelle vidéo YouTube. Enregistrez des moments et créez des miniatures instantanément.",
+        "tags": ["Extension Chrome", "YouTube", "Captures d'écran"]
+      },
+      {
+        "title": "Your QR Code Generator",
+        "description": "Créez des codes QR instantanément à partir de n'importe quelle URL ou texte. Simple, rapide et toujours accessible depuis votre navigateur.",
+        "tags": ["Extension Chrome", "Codes QR", "Productivité"]
       }
     ]
   },
   "contact": {
     "sectionLabel": "Contact",
-    "title": "Nous Contacter",
-    "description": "Vous avez des questions sur nos produits ou vous voulez collaborer? Nous serions ravis de vous entendre.",
-    "cta": "Nous Contacter"
+    "title": "Prendre contact",
+    "description": "Une question sur l'une de mes apps, un retour ou une idée de collaboration ? Envoyez-moi un message.",
+    "cta": "Envoyer un e-mail"
   },
   "footer": {
-    "copyright": "Sponom Dev. Tous droits reserves."
+    "copyright": "Sponom Dev. Tous droits réservés."
   },
   "notFound": {
     "code": "404",
-    "title": "Page non trouvee",
-    "description": "La page que vous recherchez n'existe pas ou a ete deplacee.",
-    "backHome": "Retour a l'Accueil"
+    "title": "Page non trouvée",
+    "description": "La page que vous recherchez n'existe pas ou a été déplacée.",
+    "backHome": "Retour à l'accueil"
   }
 }

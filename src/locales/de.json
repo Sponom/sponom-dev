@@ -1,74 +1,65 @@
 {
   "metadata": {
     "title": "sponom.dev | Apps, die Ihren Alltag vereinfachen",
-    "description": "Browser-Erweiterungen und mobile Apps fur echte Menschen entwickelt. Erstellt von Sponom Dev.",
+    "description": "Web-Apps, iOS-Apps und Browser-Erweiterungen für den Alltag. Entwickelt von Sergei Ponomarev (Sponom Dev).",
     "keywords": [
-      "Apps",
+      "Web-Apps",
       "Browser-Erweiterungen",
       "mobile Apps",
+      "iOS-Apps",
       "sponom",
       "Sponom Dev"
     ]
   },
   "nav": {
-    "about": "Uber uns",
-    "products": "Produkte",
+    "about": "Über mich",
+    "products": "Projekte",
     "contact": "Kontakt"
   },
   "hero": {
     "headline1": "Apps, die",
     "headline2": "Ihren Alltag vereinfachen",
-    "description": "Browser-Erweiterungen und mobile Apps fur echte Menschen entwickelt. Einfach, nutzlich und auf das Wesentliche fokussiert.",
-    "ctaProducts": "Produkte",
+    "description": "Web-Apps, mobile Apps und Browser-Erweiterungen für echte Menschen — schnell, fokussiert und mit Respekt vor Ihrer Privatsphäre.",
+    "ctaProducts": "Projekte",
     "ctaContact": "Kontakt aufnehmen"
   },
   "about": {
-    "sectionLabel": "Uber uns",
+    "sectionLabel": "Über mich",
     "name": "Sergei Ponomarev",
-    "role": "Solo-Unternehmer",
+    "role": "Unabhängiger Entwickler",
     "paragraphs": [
-      "Ich entwickle Software, die echte Probleme fur echte Menschen lost. Meine Produkte sind darauf ausgelegt, intuitiv, zuverlassig und wirklich nutzlich in Ihrem taglichen Leben zu sein.",
-      "Von Browser-Erweiterungen, die Ihnen Zeit sparen, bis hin zu Apps, die Ihnen helfen, personlich zu wachsen - ich konzentriere mich darauf, Dinge zu bauen, die einen bedeutenden Unterschied machen.",
-      "Ich glaube, dass grossartige Software fur jeden zuganglich sein sollte, nicht nur fur Technik-Experten. Deshalb priorisiere ich Einfachheit und Benutzererfahrung in allem, was ich baue."
+      "Ich entwickle kleine, fokussierte Software für den Alltag — von interaktiven Web-Projekten und iOS-Apps bis zu schlanken Chrome-Erweiterungen.",
+      "Jedes Projekt beginnt mit einem echten Problem: nicht mehr bei kleinen Entscheidungen festzustecken, zu sehen, wie Menschen weltweit KI wirklich nutzen, oder den eigenen Tag ruhiger festzuhalten.",
+      "Ich halte Dinge einfach, schnell und ehrlich — ohne Dark Patterns, ohne Ballast und ohne unnötige Datensammlung."
     ],
-    "valuesTitle": "Unsere Werte",
+    "valuesTitle": "Wie ich baue",
     "values": [
       {
-        "title": "Benutzer zuerst",
-        "description": "Jedes Produkt beginnt mit dem Verstandnis echter Benutzerbedurfnisse"
+        "title": "Nutzer zuerst",
+        "description": "Mit einem echten Bedürfnis beginnen, nicht mit einer Feature-Liste."
       },
       {
         "title": "Einfachheit",
-        "description": "Klares Design und intuitive Oberflachen fur alle"
+        "description": "Klare Oberflächen, die jeder in Sekunden versteht."
       },
       {
-        "title": "Qualitat",
-        "description": "Mit Sorgfalt und Liebe zum Detail gefertigt"
+        "title": "Sorgfalt",
+        "description": "Schnelle, zuverlässige Software mit Liebe zum Detail."
       },
       {
         "title": "Datenschutz",
-        "description": "Ihre Daten gehoren Ihnen, immer"
+        "description": "Keine Konten und kein Tracking, wo immer es ohne geht."
       }
     ]
   },
   "projects": {
-    "sectionLabel": "Produkte",
-    "sectionTitle": "Produkte",
+    "sectionLabel": "Projekte",
+    "sectionTitle": "Was ich gebaut habe",
     "items": [
       {
-        "title": "Screenshot YouTube Maker",
-        "description": "Chrome-Erweiterung, mit der Sie perfekte Screenshots von jedem YouTube-Video aufnehmen konnen. Speichern Sie Momente und erstellen Sie sofort Miniaturansichten.",
-        "tags": ["Chrome-Erweiterung", "YouTube", "Screenshots"]
-      },
-      {
-        "title": "Your QR Code Generator",
-        "description": "Erstellen Sie sofort QR-Codes aus jeder URL oder Text. Einfach, schnell und immer direkt in Ihrem Browser zuganglich.",
-        "tags": ["Chrome-Erweiterung", "QR-Codes", "Produktivitat"]
-      },
-      {
-        "title": "Recapz",
-        "description": "Ein ruhiger Ort fur Ihre Tage. Erfassen Sie, wie Sie sich fuhlen, wahrend es passiert. Sehen Sie Ihren Tag so, wie er wirklich war, nicht wie die Erinnerung ihn umschreibt.",
-        "tags": ["Mobile App", "Reflexion", "Tagebuch"]
+        "title": "How’s AI Going?",
+        "description": "Eine anonyme Live-Weltkarte, die zeigt, wie Menschen weltweit KI im Alltag wirklich nutzen — oder warum sie darauf verzichten — mit 12-Monats-Vergleich. Ohne Anmeldung, ohne Cookies.",
+        "tags": ["Web-App", "Live-Karte", "KI"]
       },
       {
         "title": "Decider",
@@ -76,17 +67,27 @@
         "tags": ["Mobile App", "Entscheidungen", "iOS"]
       },
       {
-        "title": "How’s AI Going?",
-        "description": "Eine anonyme Live-Weltkarte, die zeigt, wie Menschen weltweit KI im Alltag wirklich nutzen — oder warum sie darauf verzichten — mit 12-Monats-Vergleich. Ohne Anmeldung, ohne Cookies.",
-        "tags": ["Web-App", "Live-Karte", "KI"]
+        "title": "Recapz",
+        "description": "Ein ruhiger Ort für Ihre Tage. Erfassen Sie, wie Sie sich fühlen, während es passiert. Sehen Sie Ihren Tag so, wie er wirklich war, nicht wie die Erinnerung ihn umschreibt.",
+        "tags": ["Mobile App", "Reflexion", "Tagebuch"]
+      },
+      {
+        "title": "Screenshot YouTube Maker",
+        "description": "Chrome-Erweiterung, mit der Sie perfekte Screenshots von jedem YouTube-Video aufnehmen können. Speichern Sie Momente und erstellen Sie sofort Miniaturansichten.",
+        "tags": ["Chrome-Erweiterung", "YouTube", "Screenshots"]
+      },
+      {
+        "title": "Your QR Code Generator",
+        "description": "Erstellen Sie sofort QR-Codes aus jeder URL oder jedem Text. Einfach, schnell und immer direkt in Ihrem Browser zugänglich.",
+        "tags": ["Chrome-Erweiterung", "QR-Codes", "Produktivität"]
       }
     ]
   },
   "contact": {
     "sectionLabel": "Kontakt",
     "title": "Kontakt aufnehmen",
-    "description": "Haben Sie Fragen zu unseren Produkten oder mochten Sie zusammenarbeiten? Wir wurden uns freuen, von Ihnen zu horen.",
-    "cta": "Kontaktieren Sie uns"
+    "description": "Fragen zu einer meiner Apps, Feedback oder eine Idee für eine Zusammenarbeit? Schreiben Sie mir gerne.",
+    "cta": "E-Mail senden"
   },
   "footer": {
     "copyright": "Sponom Dev. Alle Rechte vorbehalten."
@@ -95,6 +96,6 @@
     "code": "404",
     "title": "Seite nicht gefunden",
     "description": "Die gesuchte Seite existiert nicht oder wurde verschoben.",
-    "backHome": "Zuruck zur Startseite"
+    "backHome": "Zurück zur Startseite"
   }
 }

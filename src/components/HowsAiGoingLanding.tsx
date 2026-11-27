@@ -293,7 +293,7 @@ export default function HowsAiGoingLanding({ locale }: { locale: Locale }) {
               href={localePath(locale)}
               className="hidden sm:inline hover:text-ha-label transition-colors"
             >
-              Other products
+              Other projects
             </Link>
             <Cta href={LIVE_APP_URL} size="sm">
               Open the map
@@ -552,7 +552,7 @@ export default function HowsAiGoingLanding({ locale }: { locale: Locale }) {
               href={localePath(locale)}
               className="hover:text-ha-label transition-colors"
             >
-              Other products
+              Other projects
             </Link>
           </nav>
         </div>

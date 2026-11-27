@@ -36,11 +36,20 @@ export function siteMetadata(lang: Locale): Metadata {
       siteName: "sponom.dev",
       title: t.metadata.title,
       description: t.metadata.description,
+      images: [
+        {
+          url: "/og-image.png",
+          width: 1200,
+          height: 630,
+          alt: "sponom.dev",
+        },
+      ],
     },
     twitter: {
       card: "summary_large_image",
       title: t.metadata.title,
       description: t.metadata.description,
+      images: ["/og-image.png"],
     },
     robots: {
       index: true,
@@ -56,6 +65,8 @@ export function siteMetadata(lang: Locale): Metadata {
   };
 }
 
+const THEME_INIT_SCRIPT = `(function(){try{var t=localStorage.getItem('sponom-theme');var d=t==='dark'||(t!=='light'&&window.matchMedia('(prefers-color-scheme: dark)').matches);document.documentElement.classList.toggle('dark',d);}catch(e){}})();`;
+
 export default function SiteShell({
   lang,
   children,
@@ -64,7 +75,21 @@ export default function SiteShell({
   children: React.ReactNode;
 }) {
   return (
-    <html lang={lang}>
+    <html lang={lang} suppressHydrationWarning>
+      {/* eslint-disable-next-line @next/next/no-head-element */}
+      <head>
+        <meta
+          name="theme-color"
+          content="#fafafa"
+          media="(prefers-color-scheme: light)"
+        />
+        <meta
+          name="theme-color"
+          content="#0a0c10"
+          media="(prefers-color-scheme: dark)"
+        />
+        <script dangerouslySetInnerHTML={{ __html: THEME_INIT_SCRIPT }} />
+      </head>
       <body className={`${geistSans.variable} ${geistMono.variable} antialiased`}>
         {gaId ? (
           <>

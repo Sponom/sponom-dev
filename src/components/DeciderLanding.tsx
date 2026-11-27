@@ -375,7 +375,7 @@ export default function DeciderLanding({ locale }: { locale: Locale }) {
               href={localePath(locale)}
               className="hidden sm:inline hover:text-dc-label transition-colors"
             >
-              Other products
+              Other projects
             </Link>
             <Cta href={APP_STORE_URL} size="sm">
               <AppleMark />
@@ -574,7 +574,7 @@ export default function DeciderLanding({ locale }: { locale: Locale }) {
               href={localePath(locale)}
               className="hover:text-dc-label transition-colors"
             >
-              Other products
+              Other projects
             </Link>
             <a
               href={APP_STORE_URL}

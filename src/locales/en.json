@@ -1,60 +1,76 @@
 {
   "metadata": {
     "title": "sponom.dev | Apps that simplify your everyday life",
-    "description": "Browser extensions and mobile apps designed for real people. Built by Sponom Dev.",
+    "description": "Web apps, iOS apps, and browser extensions designed for everyday life. Built by Sergei Ponomarev (Sponom Dev).",
     "keywords": [
-      "apps",
+      "web apps",
       "browser extensions",
       "mobile apps",
+      "iOS apps",
       "sponom",
       "Sponom Dev"
     ]
   },
   "nav": {
     "about": "About",
-    "products": "Products",
+    "products": "Projects",
     "contact": "Contact"
   },
   "hero": {
     "headline1": "Apps that simplify",
     "headline2": "your everyday life",
-    "description": "Browser extensions and mobile apps designed for real people. Simple, useful, and focused on what matters to you.",
-    "ctaProducts": "Products",
+    "description": "Web apps, mobile apps, and browser extensions built for real people — focused, fast, and respectful of your privacy.",
+    "ctaProducts": "Projects",
     "ctaContact": "Get in Touch"
   },
   "about": {
     "sectionLabel": "About",
     "name": "Sergei Ponomarev",
-    "role": "Solo Entrepreneur",
+    "role": "Independent Developer",
     "paragraphs": [
-      "I create software that solves real problems for real people. My products are designed to be intuitive, reliable, and genuinely useful in your daily life.",
-      "From browser extensions that save you time to apps that help you grow personally, I focus on building things that make a meaningful difference.",
-      "I believe great software should be accessible to everyone, not just tech experts. That's why I prioritize simplicity and user experience in everything I build."
+      "I build small, focused software for everyday life — from interactive web projects and iOS apps to lightweight Chrome extensions.",
+      "Every project starts from a real annoyance: indecisiveness over small choices, wondering how everyday people actually use AI, or wanting a quieter way to reflect on a day.",
+      "I keep things simple, fast, and honest — no dark patterns, no bloat, and no collecting personal data I don't need."
     ],
-    "valuesTitle": "Our Values",
+    "valuesTitle": "How I build",
     "values": [
       {
         "title": "User-First",
-        "description": "Every product starts with understanding real user needs"
+        "description": "Start with a real problem, not a feature checklist."
       },
       {
         "title": "Simplicity",
-        "description": "Clean design and intuitive interfaces for everyone"
+        "description": "Clean interfaces anyone can pick up in seconds."
       },
       {
-        "title": "Quality",
-        "description": "Crafted with care and attention to detail"
+        "title": "Craft",
+        "description": "Fast, reliable software with care in the details."
       },
       {
         "title": "Privacy",
-        "description": "Your data belongs to you, always"
+        "description": "Zero tracking or accounts wherever possible."
       }
     ]
   },
   "projects": {
-    "sectionLabel": "Products",
-    "sectionTitle": "Products",
+    "sectionLabel": "Projects",
+    "sectionTitle": "What I’ve built",
     "items": [
+      {
+        "title": "How’s AI Going?",
+        "description": "An anonymous live world map showing how everyday people actually use AI — or why they skip it — with a 12-month then & now comparison. No sign-up, no cookies.",
+        "tags": ["Web App", "Live Map", "AI"]
+      },
+      {
+        "title": "Decider",
+        "description": "Shuffles the options you're stuck on and plays a quick round to get you moving. No account, no server, nothing leaves your phone.",
+        "tags": ["Mobile App", "Decision-making", "iOS"]
+      },
+      {
+        "title": "Recapz",
+        "description": "A quiet place for your days. Capture how you feel as it happens. See your day as it really was, not as memory rewrites it.",
+        "tags": ["Mobile App", "Reflection", "Journaling"]
+      },
       {
         "title": "Screenshot YouTube Maker",
         "description": "Chrome extension that lets you capture perfect screenshots from any YouTube video. Save moments and create thumbnails instantly.",
@@ -64,29 +80,14 @@
         "title": "Your QR Code Generator",
         "description": "Create QR codes instantly from any URL or text. Simple, fast, and always accessible right from your browser.",
         "tags": ["Chrome Extension", "QR Codes", "Productivity"]
-      },
-      {
-        "title": "Recapz",
-        "description": "A quiet place for your days. Capture how you feel as it happens. See your day as it really was, not as memory rewrites it.",
-        "tags": ["Mobile App", "Reflection", "Journaling"]
-      },
-      {
-        "title": "Decider",
-        "description": "Shuffles the options you're stuck on and plays a quick round to get you moving. No account, no server, nothing leaves your phone.",
-        "tags": ["Mobile App", "Decision-making", "iOS"]
-      },
-      {
-        "title": "How’s AI Going?",
-        "description": "An anonymous live world map showing how everyday people actually use AI — or why they skip it — with a 12-month then & now comparison. No sign-up, no cookies.",
-        "tags": ["Web App", "Live Map", "AI"]
       }
     ]
   },
   "contact": {
     "sectionLabel": "Contact",
     "title": "Get in Touch",
-    "description": "Have questions about our products or want to collaborate? We'd love to hear from you.",
-    "cta": "Contact Us"
+    "description": "Have a question about one of my apps, feedback, or an idea to collaborate on? Drop me a note.",
+    "cta": "Send an email"
   },
   "footer": {
     "copyright": "Sponom Dev. All rights reserved."

@@ -2,11 +2,11 @@
 
 > Independent software studio by Sergei Ponomarev building browser extensions, mobile apps, and web tools for everyday life at https://sponom.dev/.
 
-## Products
+## Projects
 
 - [How’s AI Going?](https://sponom.dev/hows-ai-going/): Anonymous live world map showing how everyday people actually use AI across work, study, and daily life — or why they skip it — with a 12-month "then & now" comparison. Live web app at https://howsaigoing.org/.
 - [Decider](https://sponom.dev/decider/): iOS app that shuffles the options you are stuck on and plays a quick knockout round to get you moving. Works offline with no account and no cloud.
-- [Recapz](https://recapz.app/): A quiet mobile journal for capturing how you feel in the moment and reviewing your day as it really happened.
+- [Recapz](https://sponom.dev/recapz/): A quiet iOS reflection app for capturing how you feel in the moment and reviewing your day as it really happened. App Store: https://apps.apple.com/app/recapz-daily-reflection/id6757631286.
 - [Screenshot YouTube Maker](https://chromewebstore.google.com/detail/screenshot-youtube-maker/nipmbloenddjdljjalhmcbaefpmfkgad): Chrome extension to capture clean screenshots and thumbnails from any YouTube video.
 - [Your QR Code Generator](https://chromewebstore.google.com/detail/your-qr-code-generator/ampkcjdaobkjgigighjomgfcmomhgpnk): Chrome extension to generate QR codes instantly from any URL or text.
 
@@ -17,10 +17,18 @@
 - [Decider Landing](https://sponom.dev/decider/): Product overview, screenshots, and FAQ.
 - [Decider Privacy Policy](https://sponom.dev/decider/privacy/): On-device privacy statement.
 - [Decider Terms of Use](https://sponom.dev/decider/terms/): Terms for Decider.
+- [Recapz Landing](https://sponom.dev/recapz/): Product overview, screenshots, and FAQ.
+- [Recapz Privacy Policy](https://sponom.dev/recapz/privacy/): On-device privacy statement.
+- [Recapz Terms of Use](https://sponom.dev/recapz/terms/): Terms for Recapz.
 - [Full Markdown Reference](https://sponom.dev/llms-full.txt): Extended product, privacy, and FAQ details in a single document.
 - [XML Sitemap](https://sponom.dev/sitemap.xml): Canonical URLs and hreflang alternates.
 
 ## Contact
 
 - Email: mailto:sponom.dev@gmail.com
+- X (Twitter): https://x.com/sponomdev
+- Threads: https://www.threads.com/@sponom.dev
+- Instagram: https://www.instagram.com/sponom.dev
+- TikTok: https://www.tiktok.com/@sponom.dev
+- LinkedIn: https://www.linkedin.com/in/sponom
 - GitHub: https://github.com/Sponom

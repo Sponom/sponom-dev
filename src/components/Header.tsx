@@ -5,6 +5,7 @@ import { useState } from "react";
 import { localePath, type Locale } from "@/lib/i18n/config";
 import type { Translation } from "@/lib/i18n/types";
 import LanguageSwitcher from "./LanguageSwitcher";
+import ThemeToggle from "./ThemeToggle";
 
 interface HeaderProps {
   lang: Locale;
@@ -15,8 +16,8 @@ export default function Header({ lang, translations: t }: HeaderProps) {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   const navLinks = [
-    { href: "#about", label: t.nav.about },
     { href: "#projects", label: t.nav.products },
+    { href: "#about", label: t.nav.about },
     { href: "#contact", label: t.nav.contact },
   ];
 
@@ -44,15 +45,20 @@ export default function Header({ lang, translations: t }: HeaderProps) {
               </li>
             ))}
           </ul>
-          <LanguageSwitcher currentLang={lang} />
+          <div className="flex items-center gap-2">
+            <LanguageSwitcher currentLang={lang} />
+            <ThemeToggle />
+          </div>
         </div>
 
         {/* Mobile Menu Button */}
-        <button
-          className="md:hidden p-2 -mr-2"
-          onClick={() => setIsMenuOpen(!isMenuOpen)}
-          aria-label="Toggle menu"
-        >
+        <div className="md:hidden flex items-center gap-1 -mr-2">
+          <ThemeToggle />
+          <button
+            className="p-2"
+            onClick={() => setIsMenuOpen(!isMenuOpen)}
+            aria-label="Toggle menu"
+          >
           <svg
             className="w-6 h-6"
             fill="none"
@@ -75,7 +81,8 @@ export default function Header({ lang, translations: t }: HeaderProps) {
               />
             )}
           </svg>
-        </button>
+          </button>
+        </div>
       </nav>
 
       {/* Mobile Navigation */}

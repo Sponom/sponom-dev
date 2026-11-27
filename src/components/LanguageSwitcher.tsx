@@ -62,7 +62,7 @@ export default function LanguageSwitcher({ currentLang }: LanguageSwitcherProps)
       </button>
 
       {isOpen && (
-        <div className="absolute right-0 mt-2 py-2 w-40 bg-background border border-border rounded-lg shadow-lg z-50">
+        <div className="absolute right-0 mt-2 py-2 w-40 bg-background dark:bg-[#11151d] border border-border rounded-lg shadow-lg z-50">
           {locales.map((locale) => (
             <Link
               key={locale}

@@ -7,17 +7,22 @@
 Sergei Ponomarev (Solo Entrepreneur) builds intuitive, reliable, privacy-respecting software for everyday people — spanning Chrome extensions, iOS apps, and interactive web applications.
 
 Core values:
-- User-First: Every product starts with understanding real user needs.
+- User-First: Every project starts from understanding real user needs.
 - Simplicity: Clean design and intuitive interfaces for everyone.
 - Quality: Crafted with care and attention to detail.
 - Privacy: Your data belongs to you, always.
 
 Contact: mailto:sponom.dev@gmail.com
+X (Twitter): https://x.com/sponomdev
+Threads: https://www.threads.com/@sponom.dev
+Instagram: https://www.instagram.com/sponom.dev
+TikTok: https://www.tiktok.com/@sponom.dev
+LinkedIn: https://www.linkedin.com/in/sponom
 GitHub: https://github.com/Sponom
 
 ---
 
-## Product 1: How’s AI Going?
+## Project 1: How’s AI Going?
 
 - Landing page: https://sponom.dev/hows-ai-going/
 - Live web app: https://howsaigoing.org/
@@ -43,7 +48,7 @@ How’s AI Going? is a free, anonymous live world map showing how everyday peopl
 
 ---
 
-## Product 2: Decider
+## Project 2: Decider
 
 - Landing page: https://sponom.dev/decider/
 - App Store: https://apps.apple.com/app/id6794824582
@@ -61,15 +66,18 @@ Decider turns everyday indecisiveness into a quick game you play out yourself. T
 
 ---
 
-## Product 3: Recapz
+## Project 3: Recapz
 
-- Website: https://recapz.app/
+- Landing page: https://sponom.dev/recapz/
+- App Store: https://apps.apple.com/app/recapz-daily-reflection/id6757631286
+- Privacy Policy: https://sponom.dev/recapz/privacy/
+- Terms of Use: https://sponom.dev/recapz/terms/
 - Category: Mobile App (Reflection / Journaling)
-- Summary: A quiet place for your days. Capture how you feel as it happens and see your day as it really was, not as memory rewrites it.
+- Summary: A quiet place for your days. Capture how you feel as it happens, watch your emotional colors blend into a living orb, and see your day as it really was, not as memory rewrites it. 100% offline, on-device only.
 
 ---
 
-## Product 4: Screenshot YouTube Maker
+## Project 4: Screenshot YouTube Maker
 
 - Chrome Web Store: https://chromewebstore.google.com/detail/screenshot-youtube-maker/nipmbloenddjdljjalhmcbaefpmfkgad
 - Category: Chrome Extension
@@ -77,7 +85,7 @@ Decider turns everyday indecisiveness into a quick game you play out yourself. T
 
 ---
 
-## Product 5: Your QR Code Generator
+## Project 5: Your QR Code Generator
 
 - Chrome Web Store: https://chromewebstore.google.com/detail/your-qr-code-generator/ampkcjdaobkjgigighjomgfcmomhgpnk
 - Category: Chrome Extension

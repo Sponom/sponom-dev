@@ -1,54 +1,69 @@
 {
   "metadata": {
     "title": "sponom.dev | 简化日常生活的应用",
-    "description": "为真实用户设计的浏览器扩展和移动应用。由 Sponom Dev 打造。",
-    "keywords": ["应用", "浏览器扩展", "移动应用", "sponom", "Sponom Dev"]
+    "description": "为日常生活打造的 Web 应用、iOS 应用与浏览器扩展。由 Sergei Ponomarev (Sponom Dev) 开发。",
+    "keywords": ["Web 应用", "浏览器扩展", "移动应用", "iOS 应用", "sponom", "Sponom Dev"]
   },
   "nav": {
-    "about": "关于",
-    "products": "产品",
+    "about": "关于我",
+    "products": "项目",
     "contact": "联系"
   },
   "hero": {
     "headline1": "简化您",
     "headline2": "日常生活的应用",
-    "description": "为真实用户设计的浏览器扩展和移动应用。简单、实用，专注于您真正需要的。",
-    "ctaProducts": "产品",
-    "ctaContact": "联系我们"
+    "description": "为真实用户打造的 Web 应用、移动应用与浏览器扩展——快速、专注且尊重您的隐私。",
+    "ctaProducts": "项目",
+    "ctaContact": "联系我"
   },
   "about": {
-    "sectionLabel": "关于",
+    "sectionLabel": "关于我",
     "name": "Sergei Ponomarev",
-    "role": "独立创业者",
+    "role": "独立开发者",
     "paragraphs": [
-      "我创建能为真实用户解决实际问题的软件。我的产品设计直观、可靠，在您的日常生活中真正有用。",
-      "从节省时间的浏览器扩展到帮助个人成长的应用，我专注于创造真正有意义的产品。",
-      "我相信优秀的软件应该让每个人都能使用，而不仅仅是技术专家。这就是为什么我在所有产品中都优先考虑简洁性和用户体验。"
+      "我为日常生活打造小巧而专注的软件——从交互式 Web 项目和 iOS 应用到轻量的 Chrome 扩展。",
+      "每个项目都源自真实的问题：不再被日常小选择困住、看清普通人如何在现实中使用 AI，或是用更安静的方式记录每一天。",
+      "我坚持简洁、快速与坦诚——没有套路，没有冗余，也不收集不必要的数据。"
     ],
-    "valuesTitle": "我们的价值观",
+    "valuesTitle": "开发原则",
     "values": [
       {
         "title": "用户至上",
-        "description": "每个产品都从理解真实用户需求开始"
+        "description": "从真实问题出发，而不是堆砌功能清单。"
       },
       {
         "title": "简洁",
-        "description": "为所有人提供简洁的设计和直观的界面"
+        "description": "任何人几秒钟就能上手的清晰界面。"
       },
       {
-        "title": "品质",
-        "description": "精心打造，注重细节"
+        "title": "匠心",
+        "description": "快速、可靠，并注重每一处细节。"
       },
       {
         "title": "隐私",
-        "description": "您的数据永远属于您"
+        "description": "尽可能无需账号，不做任何追踪。"
       }
     ]
   },
   "projects": {
-    "sectionLabel": "产品",
-    "sectionTitle": "产品",
+    "sectionLabel": "项目",
+    "sectionTitle": "我的作品",
     "items": [
+      {
+        "title": "How’s AI Going?",
+        "description": "一张匿名的实时世界地图，展示全球普通人如何在日常生活中真正使用 AI——或为何不用——并附带 12 个月前后对比。无需注册，无 Cookie。",
+        "tags": ["Web 应用", "实时地图", "AI"]
+      },
+      {
+        "title": "Decider",
+        "description": "把你纠结的选项打乱，快速来一局，推你一把。无需账号，没有服务器，任何数据都不会离开你的手机。",
+        "tags": ["移动应用", "决策", "iOS"]
+      },
+      {
+        "title": "Recapz",
+        "description": "为您的每一天提供一个安静的空间。记录当下的感受。看到真实的一天，而不是记忆改写后的样子。",
+        "tags": ["移动应用", "反思", "日记"]
+      },
       {
         "title": "Screenshot YouTube Maker",
         "description": "Chrome 扩展程序，可让您从任何 YouTube 视频中捕获完美的截图。即时保存精彩瞬间并创建缩略图。",
@@ -58,29 +73,14 @@
         "title": "Your QR Code Generator",
         "description": "从任何 URL 或文本即时创建二维码。简单、快速，随时可从浏览器访问。",
         "tags": ["Chrome 扩展", "二维码", "效率"]
-      },
-      {
-        "title": "Recapz",
-        "description": "为您的每一天提供一个安静的空间。记录当下的感受。看到真实的一天，而不是记忆改写后的样子。",
-        "tags": ["移动应用", "反思", "日记"]
-      },
-      {
-        "title": "Decider",
-        "description": "把你纠结的选项打乱，快速来一局，推你一把。无需账号，没有服务器，任何数据都不会离开你的手机。",
-        "tags": ["移动应用", "决策", "iOS"]
-      },
-      {
-        "title": "How’s AI Going?",
-        "description": "一张匿名的实时世界地图，展示全球普通人如何在日常生活中真正使用 AI——或为何不用——并附带 12 个月前后对比。无需注册，无 Cookie。",
-        "tags": ["Web 应用", "实时地图", "AI"]
       }
     ]
   },
   "contact": {
     "sectionLabel": "联系",
-    "title": "联系我们",
-    "description": "对我们的产品有疑问或想要合作？我们很乐意听取您的意见。",
-    "cta": "联系我们"
+    "title": "联系我",
+    "description": "对我的某款应用有疑问、反馈或合作想法？欢迎给我发邮件。",
+    "cta": "发送邮件"
   },
   "footer": {
     "copyright": "Sponom Dev. 保留所有权利。"

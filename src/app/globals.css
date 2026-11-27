@@ -1,5 +1,7 @@
 @import "tailwindcss";
 
+@custom-variant dark (&:where(.dark, .dark *));
+
 :root {
   --background: #fafafa;
   --foreground: #0a0a0a;
@@ -7,6 +9,17 @@
   --accent-light: #5BB8F9;
   --muted: #737373;
   --border: #e5e5e5;
+  color-scheme: light;
+}
+
+:root.dark {
+  --background: #0a0c10;
+  --foreground: #f3f4f6;
+  --accent: #38bdf8;
+  --accent-light: #7dd3fc;
+  --muted: #9ca3af;
+  --border: #232730;
+  color-scheme: dark;
 }
 
 @theme inline {
@@ -24,6 +37,8 @@
   --font-dc-display: var(--font-display), Georgia, serif;
   --font-dc-body: var(--font-body), system-ui, sans-serif;
   --font-ha-sans: var(--font-ha-body), system-ui, sans-serif;
+  --font-rc-display: var(--font-rc-serif), Georgia, serif;
+  --font-rc-body: var(--font-rc-sans), system-ui, sans-serif;
 }
 
 /*
@@ -276,6 +291,125 @@ html:has(.ha-page) {
   background: var(--color-ha-base);
 }
 
+/*
+ * Recapz product world (`rc-` prefix) — quiet lavender-paper light scheme
+ * mirroring the app's calm emotional orb palette.
+ */
+@theme {
+  --color-rc-base: #faf9fc;
+  --color-rc-surface: #ffffff;
+  --color-rc-tint: #f2eef8;
+  --color-rc-label: #1c1a24;
+  --color-rc-label-2: #635f72;
+  --color-rc-accent: #7c5cc4;
+  --color-rc-accent-deep: #6547ad;
+  --color-rc-hairline: rgb(28 26 36 / 0.09);
+
+  @keyframes rc-breathe {
+    0%, 100% {
+      transform: scale(1);
+    }
+    50% {
+      transform: scale(1.045);
+    }
+  }
+}
+
+@utility rc-display {
+  font-family: var(--font-rc-serif), Georgia, serif;
+  font-weight: 400;
+  line-height: 1.08;
+  letter-spacing: -0.014em;
+  text-wrap: balance;
+}
+
+@utility rc-eyebrow {
+  font-family: var(--font-rc-sans), system-ui, sans-serif;
+  font-weight: 600;
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-rc-accent);
+}
+
+@utility rc-lede {
+  color: var(--color-rc-label-2);
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  text-wrap: pretty;
+}
+
+@utility rc-sticky-header {
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0 0 -28px 0;
+    z-index: -1;
+    pointer-events: none;
+    background: linear-gradient(
+      to bottom,
+      color-mix(in srgb, var(--color-rc-base) 90%, transparent) 0%,
+      color-mix(in srgb, var(--color-rc-base) 74%, transparent) 55%,
+      transparent 100%
+    );
+    backdrop-filter: blur(20px) saturate(1.3);
+    mask-image: linear-gradient(to bottom, black 50%, transparent 100%);
+    @supports (animation-timeline: scroll()) {
+      animation: dc-header-frost linear both;
+      animation-timeline: scroll(root);
+      animation-range: 0 48px;
+    }
+  }
+  & > * {
+    position: relative;
+  }
+}
+
+@utility rc-prose {
+  font-size: 0.9375rem;
+  line-height: 1.7;
+  color: var(--color-rc-label-2);
+
+  & h1 {
+    font-family: var(--font-rc-serif), Georgia, serif;
+    font-size: 2rem;
+    line-height: 1.15;
+    color: var(--color-rc-label);
+    margin-bottom: 0.5rem;
+  }
+  & h2 {
+    font-family: var(--font-rc-serif), Georgia, serif;
+    font-size: 1.25rem;
+    line-height: 1.25;
+    color: var(--color-rc-label);
+    margin: 2.75rem 0 0.75rem;
+  }
+  & p {
+    margin-bottom: 1rem;
+  }
+  & strong {
+    color: var(--color-rc-label);
+    font-weight: 600;
+  }
+  & ul {
+    margin: 0 0 1rem 1.1rem;
+    list-style: disc;
+  }
+  & li {
+    margin-bottom: 0.5rem;
+  }
+  & a {
+    color: var(--color-rc-accent-deep);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
+}
+
+html:has(.rc-page) {
+  background: var(--color-rc-base);
+  color-scheme: light;
+}
+
 
 * {
   box-sizing: border-box;
@@ -294,72 +428,4 @@ body {
 ::selection {
   background: var(--accent);
   color: white;
-}
-
-/* Custom animations for Hero background */
-@keyframes float {
-  0%, 100% {
-    transform: translateY(0px);
-  }
-  50% {
-    transform: translateY(-20px);
-  }
-}
-
-@keyframes float-delayed {
-  0%, 100% {
-    transform: translateY(0px);
-  }
-  50% {
-    transform: translateY(-15px);
-  }
-}
-
-.animate-float {
-  animation: float 6s ease-in-out infinite;
-}
-
-.animate-float-delayed {
-  animation: float-delayed 8s ease-in-out infinite;
-  animation-delay: 2s;
-}
-
-@keyframes blob {
-  0%, 100% {
-    transform: translate(0, 0) scale(1);
-  }
-  25% {
-    transform: translate(20px, -30px) scale(1.1);
-  }
-  50% {
-    transform: translate(-20px, 20px) scale(0.9);
-  }
-  75% {
-    transform: translate(30px, 10px) scale(1.05);
-  }
-}
-
-.animate-blob {
-  animation: blob 10s ease-in-out infinite;
-}
-
-.animate-spin-slow {
-  animation: spin 20s linear infinite;
-}
-
-@keyframes spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
-}
-
-.animation-delay-2000 {
-  animation-delay: 2s;
-}
-
-.animation-delay-4000 {
-  animation-delay: 4s;
 }

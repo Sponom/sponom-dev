@@ -1,5 +1,6 @@
 import type { Locale } from "@/lib/i18n/config";
 import type { Translation } from "@/lib/i18n/types";
+import SocialLinks from "./SocialLinks";
 
 interface FooterProps {
   lang: Locale;
@@ -15,26 +16,29 @@ export default function Footer({ translations: t }: FooterProps) {
         <p className="text-sm text-muted">
           &copy; {currentYear} {t.footer.copyright}
         </p>
-        <nav className="flex items-center gap-6">
-          <a
-            href="#about"
-            className="text-sm text-muted hover:text-foreground transition-colors"
-          >
-            {t.nav.about}
-          </a>
-          <a
-            href="#projects"
-            className="text-sm text-muted hover:text-foreground transition-colors"
-          >
-            {t.nav.products}
-          </a>
-          <a
-            href="#contact"
-            className="text-sm text-muted hover:text-foreground transition-colors"
-          >
-            {t.nav.contact}
-          </a>
-        </nav>
+        <div className="flex flex-col sm:flex-row items-center gap-4 sm:gap-6">
+          <nav className="flex items-center gap-6">
+            <a
+              href="#projects"
+              className="text-sm text-muted hover:text-foreground transition-colors"
+            >
+              {t.nav.products}
+            </a>
+            <a
+              href="#about"
+              className="text-sm text-muted hover:text-foreground transition-colors"
+            >
+              {t.nav.about}
+            </a>
+            <a
+              href="#contact"
+              className="text-sm text-muted hover:text-foreground transition-colors"
+            >
+              {t.nav.contact}
+            </a>
+          </nav>
+          <SocialLinks variant="icons" />
+        </div>
       </div>
     </footer>
   );
