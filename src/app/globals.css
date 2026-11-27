@@ -23,6 +23,7 @@
      Decider page's wrapper — do not exist yet. */
   --font-dc-display: var(--font-display), Georgia, serif;
   --font-dc-body: var(--font-body), system-ui, sans-serif;
+  --font-ha-sans: var(--font-ha-body), system-ui, sans-serif;
 }
 
 /*
@@ -181,6 +182,98 @@
    Only the document element can carry this, so no utility can. */
 html:has(.dc-page) {
   background: var(--color-dc-base);
+}
+
+/*
+ * How's AI Going? product world (`ha-` prefix) — mirrors ai-cover's dark
+ * radar palette and Onest typography.
+ */
+@theme {
+  --color-ha-base: #070b14;
+  --color-ha-surface: #0d1526;
+  --color-ha-elevated: #111c33;
+  --color-ha-label: #f1f5f9;
+  --color-ha-label-2: #94a3b8;
+  --color-ha-cyan: #06b6d4;
+  --color-ha-sky: #38bdf8;
+  --color-ha-emerald: #10b981;
+  --color-ha-indigo: #6366f1;
+  --color-ha-amber: #f59e0b;
+  --color-ha-hairline: rgb(148 163 184 / 0.14);
+
+  @keyframes ha-pulse {
+    0% {
+      transform: scale(0.95);
+      opacity: 0.6;
+    }
+    100% {
+      transform: scale(2.4);
+      opacity: 0;
+    }
+  }
+}
+
+@utility ha-display {
+  font-family: var(--font-ha-body), system-ui, sans-serif;
+  font-weight: 700;
+  line-height: 1.06;
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+
+@utility ha-eyebrow {
+  font-family: var(--font-ha-body), system-ui, sans-serif;
+  font-weight: 600;
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-ha-sky);
+}
+
+@utility ha-lede {
+  color: var(--color-ha-label-2);
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  text-wrap: pretty;
+}
+
+@utility ha-sticky-header {
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0 0 -28px 0;
+    z-index: -1;
+    pointer-events: none;
+    background: linear-gradient(
+      to bottom,
+      color-mix(in srgb, var(--color-ha-base) 90%, transparent) 0%,
+      color-mix(in srgb, var(--color-ha-base) 72%, transparent) 55%,
+      transparent 100%
+    );
+    backdrop-filter: blur(20px) saturate(1.4);
+    mask-image: linear-gradient(to bottom, black 50%, transparent 100%);
+    @supports (animation-timeline: scroll()) {
+      animation: dc-header-frost linear both;
+      animation-timeline: scroll(root);
+      animation-range: 0 48px;
+    }
+  }
+  & > * {
+    position: relative;
+  }
+}
+
+@utility ha-cta-glow {
+  background: linear-gradient(135deg, var(--color-ha-cyan) 0%, var(--color-ha-emerald) 100%);
+  color: #041218;
+  font-weight: 600;
+  box-shadow:
+    0 8px 28px -6px rgb(6 182 212 / 0.45),
+    0 4px 14px -4px rgb(16 185 129 / 0.35);
+}
+
+html:has(.ha-page) {
+  background: var(--color-ha-base);
 }
 
 

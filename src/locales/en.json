@@ -74,6 +74,11 @@
         "title": "Decider",
         "description": "Shuffles the options you're stuck on and plays a quick round to get you moving. No account, no server, nothing leaves your phone.",
         "tags": ["Mobile App", "Decision-making", "iOS"]
+      },
+      {
+        "title": "How’s AI Going?",
+        "description": "An anonymous live world map showing how everyday people actually use AI — or why they skip it — with a 12-month then & now comparison. No sign-up, no cookies.",
+        "tags": ["Web App", "Live Map", "AI"]
       }
     ]
   },

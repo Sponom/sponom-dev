@@ -74,6 +74,11 @@
         "title": "Decider",
         "description": "Baraja las opciones entre las que dudas y juega una ronda rápida para ponerte en marcha. Sin cuenta, sin servidor, nada sale de tu teléfono.",
         "tags": ["Aplicación móvil", "Decisiones", "iOS"]
+      },
+      {
+        "title": "How’s AI Going?",
+        "description": "Un mapa mundial en vivo y anónimo que muestra cómo la gente común usa realmente la IA — o por qué la evita — con una comparativa de 12 meses. Sin registro ni cookies.",
+        "tags": ["App Web", "Mapa en vivo", "IA"]
       }
     ]
   },

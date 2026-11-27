@@ -74,6 +74,11 @@
         "title": "Decider",
         "description": "Mischt die Optionen, bei denen du festhängst, und spielt eine schnelle Runde, damit du in Bewegung kommst. Kein Konto, kein Server, nichts verlässt dein Telefon.",
         "tags": ["Mobile App", "Entscheidungen", "iOS"]
+      },
+      {
+        "title": "How’s AI Going?",
+        "description": "Eine anonyme Live-Weltkarte, die zeigt, wie Menschen weltweit KI im Alltag wirklich nutzen — oder warum sie darauf verzichten — mit 12-Monats-Vergleich. Ohne Anmeldung, ohne Cookies.",
+        "tags": ["Web-App", "Live-Karte", "KI"]
       }
     ]
   },

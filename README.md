@@ -1,36 +1,43 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# sponom.dev
 
-## Getting Started
+Official website and standalone product landing pages for **Sponom Dev** — browser extensions, iOS apps, and web tools built to simplify everyday life.
 
-First, run the development server:
+**[Live Site → https://sponom.dev](https://sponom.dev)**
+
+## Products
+
+- **[How’s AI Going?](https://sponom.dev/hows-ai-going/)** ([howsaigoing.org](https://howsaigoing.org/)) — Anonymous live world map showing how everyday people actually use AI across work, study, and daily life — or why they skip it — with a 12-month "then & now" comparison.
+- **[Decider](https://sponom.dev/decider/)** — iOS app that shuffles the options you are stuck on and plays a quick knockout round to get you moving. No account, no cloud, nothing leaves your phone.
+- **[Recapz](https://recapz.app/)** — A quiet mobile journal to capture how you feel in the moment and see your day as it really was.
+- **[Screenshot YouTube Maker](https://chromewebstore.google.com/detail/screenshot-youtube-maker/nipmbloenddjdljjalhmcbaefpmfkgad)** — Chrome extension for capturing clean screenshots and thumbnails from any YouTube video.
+- **[Your QR Code Generator](https://chromewebstore.google.com/detail/your-qr-code-generator/ampkcjdaobkjgigighjomgfcmomhgpnk)** — Lightweight Chrome extension to generate QR codes from any URL or text directly in your browser.
+
+## Architecture & Engineering Highlights
+
+- **Static-First Stack:** Next.js 16 (App Router with `output: "export"`), React 19, TypeScript, and Tailwind CSS v4.
+- **8-Language Localization:** Full site translations across `en`, `es`, `fr`, `de`, `zh`, `ja`, `ko`, and `ru`, serving English at `/` and localized routes under `/[lang]`.
+- **Product-Specific Visual Worlds:** Standalone landing pages (`/decider`, `/hows-ai-going`) use scoped Tailwind v4 `@theme` design tokens (`dc-`, `ha-`) and `next/font/google` typography so each product keeps its native look and feel.
+- **Automated Deployment:** Builds and deploys to GitHub Pages automatically on push to `main` via [`.github/workflows/nextjs.yml`](./.github/workflows/nextjs.yml).
+
+<details>
+<summary>Local development</summary>
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open `http://localhost:3000`.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+npm run lint
+npm run build
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+</details>
 
-## Learn More
+## Contributing & License
 
-To learn more about Next.js, take a look at the following resources:
+This repository is public for transparency and GitHub Pages hosting. External pull requests and direct modifications are not accepted.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+© 2026 Sponom Dev. All rights reserved.

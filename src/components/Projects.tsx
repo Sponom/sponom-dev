@@ -27,6 +27,11 @@ const projectLinks: ProjectLink[] = [
     logo: "/decider-icon.png",
     internal: true,
   },
+  {
+    link: "/hows-ai-going",
+    logo: "/hows-ai-going-icon.png",
+    internal: true,
+  },
 ];
 
 interface ProjectsProps {
