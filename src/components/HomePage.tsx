@@ -1,4 +1,4 @@
-import { type Locale } from "@/lib/i18n/config";
+import { localePath, type Locale } from "@/lib/i18n/config";
 import { getTranslation } from "@/lib/i18n/get-translation";
 import Header from "@/components/Header";
 import Hero from "@/components/Hero";
@@ -7,11 +7,62 @@ import Projects from "@/components/Projects";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
 
+const PRODUCT_URLS = [
+  "https://chromewebstore.google.com/detail/screenshot-youtube-maker/nipmbloenddjdljjalhmcbaefpmfkgad",
+  "https://chromewebstore.google.com/detail/your-qr-code-generator/ampkcjdaobkjgigighjomgfcmomhgpnk",
+  "https://recapz.app/",
+  "https://sponom.dev/decider/",
+  "https://sponom.dev/hows-ai-going/",
+];
+
 export default function HomePage({ lang }: { lang: Locale }) {
   const t = getTranslation(lang);
+  const pageUrl = `https://sponom.dev${localePath(lang)}`;
+
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://sponom.dev/#website",
+        url: "https://sponom.dev/",
+        name: "sponom.dev",
+        description: t.metadata.description,
+        inLanguage: lang,
+        publisher: { "@id": "https://sponom.dev/#person" },
+      },
+      {
+        "@type": "Person",
+        "@id": "https://sponom.dev/#person",
+        name: "Sergei Ponomarev",
+        alternateName: "Sponom Dev",
+        url: "https://sponom.dev/",
+        email: "mailto:sponom.dev@gmail.com",
+        sameAs: ["https://github.com/Sponom"],
+      },
+      {
+        "@type": "ItemList",
+        "@id": `${pageUrl}#products`,
+        name: t.projects.sectionTitle,
+        itemListElement: t.projects.items.map((item, index) => ({
+          "@type": "ListItem",
+          position: index + 1,
+          name: item.title,
+          description: item.description,
+          url: PRODUCT_URLS[index],
+        })),
+      },
+    ],
+  };
 
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c"),
+        }}
+      />
       <Header lang={lang} translations={t} />
       <main>
         <Hero translations={t} />

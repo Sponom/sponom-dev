@@ -264,11 +264,49 @@ const FAQ = [
   },
 ];
 
+const DECIDER_JSON_LD = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      name: "Decider",
+      url: "https://sponom.dev/decider/",
+      downloadUrl: APP_STORE_URL,
+      description: DESCRIPTION,
+      image: "https://sponom.dev/decider-og.png",
+      operatingSystem: "iOS",
+      applicationCategory: "LifestyleApplication",
+      author: {
+        "@type": "Person",
+        name: "Sergei Ponomarev",
+        url: "https://sponom.dev/",
+      },
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: FAQ.map((f) => ({
+        "@type": "Question",
+        name: f.q,
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: f.a,
+        },
+      })),
+    },
+  ],
+};
+
 export default function DeciderLanding({ locale }: { locale: Locale }) {
   return (
     <div
       className={`dc-page relative isolate min-h-dvh overflow-x-clip scheme-dark font-dc-body text-dc-label ${display.variable} ${body.variable}`}
     >
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(DECIDER_JSON_LD).replace(/</g, "\\u003c"),
+        }}
+      />
       <div
         aria-hidden
         className={`fixed inset-0 z-0 overflow-hidden pointer-events-none ${SKY_STOPS} [&>svg]:absolute [&>svg]:text-[#6e7ba8] [&>svg]:opacity-6 [&>svg]:overflow-visible after:content-[''] after:absolute after:inset-0 after:bg-[radial-gradient(70ch_60ch_at_18%_-8%,color-mix(in_srgb,var(--color-dc-peach)_13%,transparent),transparent_70%),radial-gradient(60ch_50ch_at_100%_22%,color-mix(in_srgb,var(--color-dc-glow)_9%,transparent),transparent_70%)]`}

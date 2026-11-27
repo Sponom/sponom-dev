@@ -1,0 +1,84 @@
+# Sponom Dev — Complete Reference
+
+> Official portfolio and product reference for Sponom Dev (Sergei Ponomarev), available at https://sponom.dev/.
+
+## About Sponom Dev
+
+Sergei Ponomarev (Solo Entrepreneur) builds intuitive, reliable, privacy-respecting software for everyday people — spanning Chrome extensions, iOS apps, and interactive web applications.
+
+Core values:
+- User-First: Every product starts with understanding real user needs.
+- Simplicity: Clean design and intuitive interfaces for everyone.
+- Quality: Crafted with care and attention to detail.
+- Privacy: Your data belongs to you, always.
+
+Contact: mailto:sponom.dev@gmail.com
+GitHub: https://github.com/Sponom
+
+---
+
+## Product 1: How’s AI Going?
+
+- Landing page: https://sponom.dev/hows-ai-going/
+- Live web app: https://howsaigoing.org/
+- Source repository: https://github.com/Sponom/hows-ai-going
+- Languages: 7 (`en`, `ru`, `es`, `pt-BR`, `ja`, `ko`, `de`), plus Light & Dark modes.
+
+### Summary
+How’s AI Going? is a free, anonymous live world map showing how everyday people around the world actually use AI across work, study, and daily life — or why they skip it — with a 12-month "World then & now" split-curtain comparison.
+
+### 4 Everyday Tiers (Viridis Scale)
+1. **Never** (*Old-School Mode*): Running on 100% organic human brainpower.
+2. **Once in a while** (*Casual Explorer*): Dipping into AI whenever the mood strikes.
+3. **Regularly** (*AI Sidekick*): Quietly letting AI handle the boring bits.
+4. **Every day** (*Full Autopilot*): Your day basically starts with a prompt.
+
+### Privacy & Methodology
+- Zero accounts, zero sign-ups, zero tracking cookies.
+- Raw IP addresses are never stored — only a daily salted SHA-256 hash is used for basic rate limiting, and city coordinates are rounded to 0.1° (~11 km).
+- Non-users are explicitly represented alongside daily users, with dedicated reasons for skipping AI.
+- Calibration thresholds keep low-sample countries uncolored (while showing live city beacons) until they cross minimum sample thresholds, preventing small-sample noise from distorting national statistics.
+- Initial baseline and 12-month history are calibrated from public 2024–2026 global studies (Ipsos, Pew Research, Microsoft) and gradually blended with organic answers; the LIVE ticker shows only real anonymous check-ins.
+- Users can update their answer idempotently via a random anonymous browser token stored in `localStorage` and hashed server-side.
+
+---
+
+## Product 2: Decider
+
+- Landing page: https://sponom.dev/decider/
+- App Store: https://apps.apple.com/app/id6794824582
+- Privacy Policy: https://sponom.dev/decider/privacy/
+- Terms of Use: https://sponom.dev/decider/terms/
+- Platform: iOS (iPhone)
+
+### Summary
+Decider turns everyday indecisiveness into a quick game you play out yourself. Tap what you're stuck on, play a quick round, and get moving with one answer and no second-guessing.
+
+### Privacy & Architecture
+- No account, no cloud, no server, no tracking, no notifications.
+- Works completely offline (airplane mode changes nothing).
+- All questions, options, history, and settings stay strictly in local device storage.
+
+---
+
+## Product 3: Recapz
+
+- Website: https://recapz.app/
+- Category: Mobile App (Reflection / Journaling)
+- Summary: A quiet place for your days. Capture how you feel as it happens and see your day as it really was, not as memory rewrites it.
+
+---
+
+## Product 4: Screenshot YouTube Maker
+
+- Chrome Web Store: https://chromewebstore.google.com/detail/screenshot-youtube-maker/nipmbloenddjdljjalhmcbaefpmfkgad
+- Category: Chrome Extension
+- Summary: Lets you capture clean screenshots from any YouTube video to save moments and create thumbnails instantly.
+
+---
+
+## Product 5: Your QR Code Generator
+
+- Chrome Web Store: https://chromewebstore.google.com/detail/your-qr-code-generator/ampkcjdaobkjgigighjomgfcmomhgpnk
+- Category: Chrome Extension
+- Summary: Create QR codes instantly from any URL or text directly from your browser.

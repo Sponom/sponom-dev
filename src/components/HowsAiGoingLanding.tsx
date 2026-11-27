@@ -184,11 +184,59 @@ const FAQ = [
   },
 ];
 
+const HOWS_AI_GOING_JSON_LD = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      name: "How’s AI Going?",
+      url: LIVE_APP_URL,
+      mainEntityOfPage: "https://sponom.dev/hows-ai-going/",
+      description: DESCRIPTION,
+      image: "https://sponom.dev/hows-ai-going-og.png",
+      applicationCategory: "ReferenceApplication",
+      operatingSystem: "Any",
+      isAccessibleForFree: true,
+      offers: {
+        "@type": "Offer",
+        price: "0",
+        priceCurrency: "USD",
+      },
+      inLanguage: ["en", "ru", "es", "pt-BR", "ja", "ko", "de"],
+      author: {
+        "@type": "Person",
+        name: "Sergei Ponomarev",
+        url: "https://sponom.dev/",
+      },
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: FAQ.map((f) => ({
+        "@type": "Question",
+        name: f.q,
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: f.a,
+        },
+      })),
+    },
+  ],
+};
+
 export default function HowsAiGoingLanding({ locale }: { locale: Locale }) {
   return (
     <div
       className={`ha-page relative isolate min-h-dvh overflow-x-clip scheme-dark font-ha-sans text-ha-label ${body.variable}`}
     >
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(HOWS_AI_GOING_JSON_LD).replace(
+            /</g,
+            "\\u003c"
+          ),
+        }}
+      />
       {/* Radar night sky backdrop + subtle cartographic meridians */}
       <div
         aria-hidden
