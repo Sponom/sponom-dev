@@ -15,9 +15,9 @@ const body = Onest({
   display: "swap",
 });
 
-const TITLE = "How’s AI Going? — Live Map of Real-World AI Usage";
+const TITLE = "How’s AI Going? - Live Map of Real-World AI Usage";
 const DESCRIPTION =
-  "An anonymous live global map showing how everyday people around the world actually use AI across work, study, and daily life — or why they skip it — with a 12-month then & now comparison.";
+  "An anonymous live global map showing how everyday people around the world actually use AI across work, study, and daily life (or why they skip it), with a 12-month then & now comparison.";
 
 /** One English page served under every locale prefix; index only the bare one. */
 export const howsAiGoingMetadata: Metadata = {
@@ -74,14 +74,14 @@ const VERDICTS = [
     tier: "Never",
     title: "Old-School Mode",
     subtitle: "Running on 100% organic human brainpower.",
-    color: "#6366f1",
+    color: "#4f46e5",
     width: "25%",
   },
   {
     tier: "Once in a while",
     title: "Casual Explorer",
     subtitle: "Dipping into AI whenever the mood strikes.",
-    color: "#0ea5e9",
+    color: "#0891b2",
     width: "50%",
   },
   {
@@ -95,7 +95,7 @@ const VERDICTS = [
     tier: "Every day",
     title: "Full Autopilot",
     subtitle: "Your day basically starts with a prompt.",
-    color: "#f59e0b",
+    color: "#eab308",
     width: "100%",
   },
 ];
@@ -104,50 +104,50 @@ const STEPS = [
   {
     n: "01",
     t: "Pick how often you use AI",
-    d: "From Never to Every day — with your country and optional city auto-suggested at the edge.",
+    d: "From Never to Every day, with your country and optional city auto-suggested at the edge.",
   },
   {
     n: "02",
     t: "Add context if you want",
-    d: "Optionally tag your field, everyday use cases, or why you choose to skip AI altogether.",
+    d: "Optionally tag your areas and everyday use cases, or tell us why you skip AI altogether.",
   },
   {
     n: "03",
     t: "See where you stand",
-    d: "Compare your answer with locals, your field, and the global map — plus save a shareable card.",
+    d: "Compare your answer with locals, your area, and the global map, plus save a shareable card.",
   },
 ];
 
 const SCREENS = [
   {
     src: "/hows-ai-going/01-map.webp",
-    caption: "Explore countries, cities, fields, and real everyday use cases on one live map.",
+    caption: "Explore countries, cities, areas, and real everyday use cases on one live map, with full 4-level frequency breakdowns.",
   },
   {
     src: "/hows-ai-going/02-compare.webp",
-    caption: "Drag the World then & now split curtain to compare adoption over the past 12 months.",
+    caption: "Drag the World then & now split curtain to compare AI adoption across countries over the past 12 months.",
   },
   {
     src: "/hows-ai-going/03-verdict.webp",
-    caption: "Get an instant personal comparison card and download a 1080×1080 PNG to share.",
+    caption: "See how many locals answered the same as you, compare with your country and area, and download a 1080x1080 PNG card.",
   },
 ];
 
 const PRINCIPLES = [
   {
     badge: "ZERO ACCOUNTS",
-    title: "No sign-up, no cookies",
+    title: "No sign-up, no personal data",
     why: "Open the map and check in immediately. Your browser keeps only a random local token so you can update your answer later.",
   },
   {
     badge: "NO RAW IPS",
     title: "Privacy built into the edge",
-    why: "Raw IP addresses are never stored — only a daily salted SHA-256 hash for soft spam limits and coordinates rounded to ~11 km.",
+    why: "Raw IP addresses are never stored, only a daily salted SHA-256 hash for soft spam limits and coordinates rounded to ~11 km.",
   },
   {
     badge: "NON-USERS WELCOME",
     title: "Skipping AI is half the story",
-    why: "Dedicated choices for skeptics and holdouts — from trusting your own brain to simply being tired of AI hype.",
+    why: "Dedicated reasons for skeptics and holdouts, shown right inside each country card alongside AI use cases.",
   },
   {
     badge: "CALIBRATED",
@@ -164,7 +164,7 @@ const PRINCIPLES = [
 const FAQ = [
   {
     q: "Is it really anonymous?",
-    a: "Yes. There are no accounts, no emails, no tracking cookies, and no raw IP logs. Only a daily salted SHA-256 hash is used for basic rate limiting, and city coordinates are rounded to 0.1° (~11 km).",
+    a: "Yes. There are no accounts, no emails, no personal data collected, and no raw IP logs. Only a daily salted SHA-256 hash is used for basic rate limiting, and city coordinates are rounded to 0.1° (~11 km).",
   },
   {
     q: "Should I still answer if I never use AI?",
@@ -172,11 +172,11 @@ const FAQ = [
   },
   {
     q: "Where do the initial numbers and 12-month history come from?",
-    a: "To avoid an empty map on day one, the initial baseline and 12-month “World then & now” timeline are calibrated from public 2024–2026 global studies (Ipsos, Pew Research, Microsoft) and gradually blended with organic answers. The LIVE ticker shows only real anonymous check-ins.",
+    a: "To avoid an empty map on day one, the initial baseline and 12-month “World then & now” timeline are calibrated from public 2024-2026 global studies (Ipsos, Pew Research, Microsoft) and gradually blended with organic answers. The recent check-ins ticker shows only real anonymous answers.",
   },
   {
     q: "Why are some countries uncolored on the map?",
-    a: "Countries and cities stay in a “Low data” uncolored state (while still showing live city beacons and exact counts) until they reach minimum sample thresholds, preventing a handful of votes from skewing rankings.",
+    a: "Countries and cities stay in a “Low data” uncolored state (while still showing live city pins and exact counts) until they reach minimum sample thresholds, preventing a handful of votes from skewing rankings.",
   },
   {
     q: "Can I change my answer later?",
@@ -312,7 +312,7 @@ export default function HowsAiGoingLanding({ locale }: { locale: Locale }) {
             </h1>
             <p className="ha-lede max-w-md mb-9">
               Between the hype and the doom, here&rsquo;s the ground-level
-              picture — an anonymous live map of how everyday people use AI
+              picture: an anonymous live map of how everyday people use AI
               across work, study, and daily life, or why they skip it.
             </p>
             <div className="flex flex-wrap items-center gap-4">
@@ -378,7 +378,7 @@ export default function HowsAiGoingLanding({ locale }: { locale: Locale }) {
                 className="h-1.5 flex-1 rounded-full"
                 style={{
                   background:
-                    "linear-gradient(90deg, #6366f1 0%, #0ea5e9 34%, #10b981 67%, #f59e0b 100%)",
+                    "linear-gradient(90deg, #4f46e5 0%, #0891b2 34%, #10b981 67%, #eab308 100%)",
                 }}
               />
               <span>100% use AI</span>
@@ -416,8 +416,8 @@ export default function HowsAiGoingLanding({ locale }: { locale: Locale }) {
               Live map. 12-month history. Your verdict card.
             </h2>
             <p className="ha-lede max-w-lg">
-              Filter by country, city, profession, or everyday use case — then
-              drag the split curtain to see how the world shifted over a year.
+              Filter by country, area, or everyday use case, then drag the split
+              curtain to see how the world shifted over a year.
             </p>
           </div>
           <div>
@@ -510,8 +510,8 @@ export default function HowsAiGoingLanding({ locale }: { locale: Locale }) {
               How’s AI Going?
             </p>
             <p className="max-w-xs leading-relaxed">
-              An anonymous live world map of real-world AI usage — and
-              non-usage.
+              An anonymous live world map of real-world AI usage (and
+              non-usage).
             </p>
             <Cta href={LIVE_APP_URL} size="sm" className="mt-5">
               Open howsaigoing.org
@@ -557,8 +557,8 @@ export default function HowsAiGoingLanding({ locale }: { locale: Locale }) {
           </nav>
         </div>
         <p className="mt-12 pt-6 border-t border-white/6 text-[0.8125rem]">
-          © {new Date().getFullYear()} Sponom Dev. No accounts, no cookies, no
-          raw IP logs.
+          © {new Date().getFullYear()} Sponom Dev. No accounts, no personal data,
+          no raw IP logs.
         </p>
       </footer>
     </div>
