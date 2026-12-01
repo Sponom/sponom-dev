@@ -8,8 +8,6 @@ const geistSans = Geist({ variable: "--font-geist-sans", subsets: ["latin"] });
 const geistMono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"] });
 
 const gaId = "G-7MX6XZV3R4";
-// Search Console → URL prefix → HTML tag → the `content` value.
-const gscToken: string | null = null;
 
 export function siteMetadata(lang: Locale): Metadata {
   const t = getTranslation(lang);
@@ -52,7 +50,6 @@ export function siteMetadata(lang: Locale): Metadata {
       description: t.metadata.description,
       images: ["/og-image.png"],
     },
-    ...(gscToken ? { verification: { google: gscToken } } : {}),
     robots: {
       index: true,
       follow: true,
