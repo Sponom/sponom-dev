@@ -1,19 +1,11 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { Onest } from "next/font/google";
 import { DragRail } from "./DragRail";
 import { localePath, type Locale } from "@/lib/i18n/config";
 
 const LIVE_APP_URL = "https://howsaigoing.org/";
 const GITHUB_URL = "https://github.com/Sponom/hows-ai-going";
-
-const body = Onest({
-  variable: "--font-ha-body",
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700", "800"],
-  display: "swap",
-});
 
 const TITLE = "How’s AI Going? - World Map of Real-World AI Usage";
 const DESCRIPTION =
@@ -230,7 +222,7 @@ const HOWS_AI_GOING_JSON_LD = {
 export default function HowsAiGoingLanding({ locale }: { locale: Locale }) {
   return (
     <div
-      className={`ha-page relative isolate min-h-dvh overflow-x-clip scheme-dark font-ha-sans text-ha-label ${body.variable}`}
+      className="ha-page relative isolate min-h-dvh overflow-x-clip scheme-dark font-ha-sans text-ha-label"
     >
       <script
         type="application/ld+json"

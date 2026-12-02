@@ -2,26 +2,11 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { DragRail } from "./DragRail";
-import { Literata, Onest } from "next/font/google";
 import { localePath, type Locale } from "@/lib/i18n/config";
 
 /** The App Store listing; resolves once Apple releases 1.0. */
 const APP_STORE_URL = "https://apps.apple.com/app/id6794824582";
 const CTA_LABEL_SHORT = "Get the app";
-
-const display = Literata({
-  variable: "--font-display",
-  subsets: ["latin"],
-  weight: ["400", "500"],
-  display: "swap",
-});
-
-const body = Onest({
-  variable: "--font-body",
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-  display: "swap",
-});
 
 const TITLE = "Decider — stop deciding. Start doing.";
 const DESCRIPTION =
@@ -299,7 +284,7 @@ const DECIDER_JSON_LD = {
 export default function DeciderLanding({ locale }: { locale: Locale }) {
   return (
     <div
-      className={`dc-page relative isolate min-h-dvh overflow-x-clip scheme-dark font-dc-body text-dc-label ${display.variable} ${body.variable}`}
+      className="dc-page relative isolate min-h-dvh overflow-x-clip scheme-dark font-dc-body text-dc-label"
     >
       <script
         type="application/ld+json"

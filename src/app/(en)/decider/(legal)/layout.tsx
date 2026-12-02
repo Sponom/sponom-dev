@@ -1,25 +1,10 @@
 import Link from "next/link";
-import { Literata, Onest } from "next/font/google";
 
 /*
  * Decider's legal pages live inside the product's own world rather than the
  * site's, because that is where the visitor arrives from. The route group
  * keeps this wrapper off the landing page itself.
  */
-
-const display = Literata({
-  variable: "--font-display",
-  subsets: ["latin"],
-  weight: ["400", "500"],
-  display: "swap",
-});
-
-const body = Onest({
-  variable: "--font-body",
-  subsets: ["latin"],
-  weight: ["400", "500", "600"],
-  display: "swap",
-});
 
 export default function DeciderLegalLayout({
   children,
@@ -28,7 +13,7 @@ export default function DeciderLegalLayout({
 }) {
   return (
         <div
-          className={`dc-page relative isolate min-h-dvh overflow-x-clip scheme-dark font-dc-body text-dc-label ${display.variable} ${body.variable}`}
+          className="dc-page relative isolate min-h-dvh overflow-x-clip scheme-dark font-dc-body text-dc-label"
         >
           <div
             aria-hidden

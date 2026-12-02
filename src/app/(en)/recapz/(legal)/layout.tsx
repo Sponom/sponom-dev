@@ -1,19 +1,4 @@
 import Link from "next/link";
-import { Literata, Onest } from "next/font/google";
-
-const serif = Literata({
-  variable: "--font-rc-serif",
-  subsets: ["latin"],
-  weight: ["400", "500"],
-  display: "swap",
-});
-
-const sans = Onest({
-  variable: "--font-rc-sans",
-  subsets: ["latin"],
-  weight: ["400", "500", "600"],
-  display: "swap",
-});
 
 export default function RecapzLegalLayout({
   children,
@@ -22,7 +7,7 @@ export default function RecapzLegalLayout({
 }) {
   return (
     <div
-      className={`rc-page relative isolate min-h-dvh overflow-x-clip scheme-light font-rc-body text-rc-label ${serif.variable} ${sans.variable}`}
+      className="rc-page relative isolate min-h-dvh overflow-x-clip scheme-light font-rc-body text-rc-label"
     >
       <div
         aria-hidden

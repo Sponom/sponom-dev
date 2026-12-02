@@ -1,26 +1,11 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { Literata, Onest } from "next/font/google";
 import { DragRail } from "./DragRail";
 import { localePath, type Locale } from "@/lib/i18n/config";
 
 const APP_STORE_URL =
   "https://apps.apple.com/app/recapz-daily-reflection/id6757631286";
-
-const serif = Literata({
-  variable: "--font-rc-serif",
-  subsets: ["latin"],
-  weight: ["400", "500"],
-  display: "swap",
-});
-
-const sans = Onest({
-  variable: "--font-rc-sans",
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-  display: "swap",
-});
 
 const TITLE = "Recapz — A quiet place for your days";
 const DESCRIPTION =
@@ -199,7 +184,7 @@ const RECAPZ_JSON_LD = {
 export default function RecapzLanding({ locale }: { locale: Locale }) {
   return (
     <div
-      className={`rc-page relative isolate min-h-dvh overflow-x-clip scheme-light font-rc-body text-rc-label ${serif.variable} ${sans.variable}`}
+      className="rc-page relative isolate min-h-dvh overflow-x-clip scheme-light font-rc-body text-rc-label"
     >
       <script
         type="application/ld+json"

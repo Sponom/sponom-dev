@@ -1,11 +1,7 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
 import Script from "next/script";
 import { locales, localePath, type Locale } from "@/lib/i18n/config";
 import { getTranslation } from "@/lib/i18n/get-translation";
-
-const geistSans = Geist({ variable: "--font-geist-sans", subsets: ["latin"] });
-const geistMono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"] });
 
 const gaId = "G-7MX6XZV3R4";
 
@@ -89,7 +85,7 @@ export default function SiteShell({
         />
         <script dangerouslySetInnerHTML={{ __html: THEME_INIT_SCRIPT }} />
       </head>
-      <body className={`${geistSans.variable} ${geistMono.variable} antialiased`}>
+      <body className="antialiased">
         {gaId ? (
           <>
             <Script
