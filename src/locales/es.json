@@ -58,8 +58,8 @@
     "items": [
       {
         "title": "How’s AI Going?",
-        "description": "Un mapa mundial en vivo y anónimo que muestra cómo la gente común usa realmente la IA (o por qué la evita), con una comparativa de 12 meses. Sin registro ni datos personales.",
-        "tags": ["App Web", "Mapa en vivo", "IA"]
+        "description": "Un mapa mundial anónimo que muestra cómo la gente común usa realmente la IA (o por qué la evita), con una comparativa de 12 meses. Sin registro ni datos personales.",
+        "tags": ["App Web", "Mapa mundial", "IA"]
       },
       {
         "title": "Decider",

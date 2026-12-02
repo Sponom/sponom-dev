@@ -30,7 +30,7 @@ GitHub: https://github.com/Sponom
 - Languages: 7 (`en`, `ru`, `es`, `pt-BR`, `ja`, `ko`, `de`), plus Light & Dark modes.
 
 ### Summary
-How’s AI Going? is a free, anonymous live world map showing how everyday people around the world actually use AI across work, study, and daily life (or why they skip it), with a 12-month "World then & now" split-curtain comparison.
+How’s AI Going? is a free, anonymous world map showing how everyday people around the world actually use AI across work, study, and daily life (or why they skip it), with a 12-month "World then & now" split-curtain comparison.
 
 ### 4 Everyday Tiers (Viridis Scale)
 1. **Never** (*Old-School Mode*): Running on 100% organic human brainpower.
@@ -42,8 +42,8 @@ How’s AI Going? is a free, anonymous live world map showing how everyday peopl
 - Zero accounts, zero sign-ups, no personal data.
 - Raw IP addresses are never stored, only a daily salted SHA-256 hash is used for basic rate limiting, and city coordinates are rounded to 0.1° (~11 km).
 - Non-users are explicitly represented alongside daily users, with dedicated reasons for skipping AI.
-- Calibration thresholds keep low-sample countries uncolored (while showing live city pins) until they cross minimum sample thresholds, preventing small-sample noise from distorting national statistics.
-- Initial baseline and 12-month history are calibrated from public 2024-2026 global studies (Ipsos, Pew Research, Microsoft) and gradually blended with organic answers; the recent check-ins ticker shows only real anonymous check-ins.
+- Calibration thresholds keep low-sample countries uncolored (while showing city pins) until they cross minimum sample thresholds, preventing small-sample noise from distorting national statistics.
+- Initial baseline and 12-month history are calibrated from public 2024-2026 global studies (Ipsos, Pew Research, Microsoft) and gradually blended with organic answers; the RECENT ticker shows only real anonymous check-ins.
 - Users can update their answer idempotently via a random anonymous browser token stored in `localStorage` and hashed server-side.
 
 ---

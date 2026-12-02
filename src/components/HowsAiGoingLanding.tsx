@@ -15,9 +15,9 @@ const body = Onest({
   display: "swap",
 });
 
-const TITLE = "How’s AI Going? - Live Map of Real-World AI Usage";
+const TITLE = "How’s AI Going? - World Map of Real-World AI Usage";
 const DESCRIPTION =
-  "An anonymous live global map showing how everyday people around the world actually use AI across work, study, and daily life (or why they skip it), with a 12-month then & now comparison.";
+  "An anonymous world map showing how everyday people around the world actually use AI across work, study, and daily life (or why they skip it), with a 12-month then & now comparison.";
 
 /** One English page served under every locale prefix; index only the bare one. */
 export const howsAiGoingMetadata: Metadata = {
@@ -72,6 +72,7 @@ function Cta({
 const VERDICTS = [
   {
     tier: "Never",
+    emoji: "🧠",
     title: "Old-School Mode",
     subtitle: "Running on 100% organic human brainpower.",
     color: "#4f46e5",
@@ -79,6 +80,7 @@ const VERDICTS = [
   },
   {
     tier: "Once in a while",
+    emoji: "👀",
     title: "Casual Explorer",
     subtitle: "Dipping into AI whenever the mood strikes.",
     color: "#0891b2",
@@ -86,6 +88,7 @@ const VERDICTS = [
   },
   {
     tier: "Regularly",
+    emoji: "⚡",
     title: "AI Sidekick",
     subtitle: "Quietly letting AI handle the boring bits.",
     color: "#10b981",
@@ -93,6 +96,7 @@ const VERDICTS = [
   },
   {
     tier: "Every day",
+    emoji: "🤖",
     title: "Full Autopilot",
     subtitle: "Your day basically starts with a prompt.",
     color: "#eab308",
@@ -114,14 +118,14 @@ const STEPS = [
   {
     n: "03",
     t: "See where you stand",
-    d: "Compare your answer with locals, your area, and the global map, plus save a shareable card.",
+    d: "Compare your answer with people in your city and country, plus save a shareable PNG card.",
   },
 ];
 
 const SCREENS = [
   {
     src: "/hows-ai-going/01-map.webp",
-    caption: "Explore countries, cities, areas, and real everyday use cases on one live map, with full 4-level frequency breakdowns.",
+    caption: "Explore countries, cities, areas, and real everyday use cases on one map, with full 4-level frequency breakdowns.",
   },
   {
     src: "/hows-ai-going/02-compare.webp",
@@ -152,7 +156,7 @@ const PRINCIPLES = [
   {
     badge: "CALIBRATED",
     title: "No small-sample distortion",
-    why: "Countries stay uncolored with live city pins until they cross minimum sample thresholds, so one vote never fakes a national trend.",
+    why: "Countries stay uncolored with city pins until they cross minimum sample thresholds, so one vote never fakes a national trend.",
   },
   {
     badge: "7 LANGUAGES",
@@ -168,19 +172,19 @@ const FAQ = [
   },
   {
     q: "Should I still answer if I never use AI?",
-    a: "Especially then. Most AI surveys only poll tech bubbles and inflate adoption numbers. Choosing “Never” and picking why (or skipping details) directly shapes the real ground-level picture.",
+    a: "Especially then. Most AI surveys only poll tech bubbles and inflate adoption numbers. Choosing “Never” skips the AI area questions and lets you share why you skip AI (or skip details altogether).",
   },
   {
     q: "Where do the initial numbers and 12-month history come from?",
-    a: "To avoid an empty map on day one, the initial baseline and 12-month “World then & now” timeline are calibrated from public 2024-2026 global studies (Ipsos, Pew Research, Microsoft) and gradually blended with organic answers. The recent check-ins ticker shows only real anonymous answers.",
+    a: "To avoid an empty map on day one, the initial baseline and 12-month “World then & now” timeline are calibrated from public 2024-2026 global studies (Ipsos, Pew Research, Microsoft) and gradually blended with organic answers. The RECENT ticker shows only real anonymous answers.",
   },
   {
     q: "Why are some countries uncolored on the map?",
-    a: "Countries and cities stay in a “Low data” uncolored state (while still showing live city pins and exact counts) until they reach minimum sample thresholds, preventing a handful of votes from skewing rankings.",
+    a: "Countries and cities stay in a “Low data” uncolored state (while still showing city pins) until they reach minimum sample thresholds, preventing a handful of votes from skewing country percentages.",
   },
   {
     q: "Can I change my answer later?",
-    a: "Yes. Your browser stores an anonymous random token in localStorage (hashed server-side), so reopening the check-in lets you update your answer idempotently without creating duplicate votes.",
+    a: "Yes. Your browser stores an anonymous random token in localStorage (hashed server-side), so tapping “My answer” lets you edit your check-in anytime without creating duplicate votes.",
   },
 ];
 
@@ -312,16 +316,16 @@ export default function HowsAiGoingLanding({ locale }: { locale: Locale }) {
             </h1>
             <p className="ha-lede max-w-md mb-9">
               Between the hype and the doom, here&rsquo;s the ground-level
-              picture: an anonymous live map of how everyday people use AI
+              picture: an anonymous world map of how everyday people use AI
               across work, study, and daily life, or why they skip it.
             </p>
             <div className="flex flex-wrap items-center gap-4">
               <Cta href={LIVE_APP_URL}>
-                Open the live map
+                Open the map
                 <span aria-hidden>→</span>
               </Cta>
               <span className="text-sm text-ha-label-2">
-                Free · No sign-up · 5-second check-in · 7 languages
+                Free · No sign-up · 15-second check-in · 7 languages
               </span>
             </div>
           </div>
@@ -329,15 +333,12 @@ export default function HowsAiGoingLanding({ locale }: { locale: Locale }) {
           {/* Signature product artifact: the 4-tier Viridis spectrum */}
           <figure className="p-5 sm:p-6 rounded-[22px] border border-white/10 bg-ha-surface/80 backdrop-blur-xl shadow-[0_24px_60px_-24px_rgb(0_0_0_/_0.7)]">
             <div className="flex items-center justify-between gap-4 mb-5">
-              <span className="inline-flex items-center gap-2 px-2.5 py-1 rounded-full bg-ha-emerald/12 border border-ha-emerald/30 text-[0.6875rem] font-semibold tracking-wider uppercase text-ha-emerald">
-                <span className="relative flex h-2 w-2">
-                  <span className="absolute inline-flex h-full w-full rounded-full bg-ha-emerald opacity-75 animate-[ha-pulse_2.4s_cubic-bezier(0,0.2,0.8,1)_infinite] motion-reduce:animate-none" />
-                  <span className="relative inline-flex rounded-full h-2 w-2 bg-ha-emerald" />
-                </span>
-                LIVE
+              <span className="inline-flex items-center gap-2 px-2.5 py-1 rounded-full bg-ha-sky/12 border border-ha-sky/30 text-[0.6875rem] font-semibold tracking-wider uppercase text-ha-sky">
+                <span className="inline-flex rounded-full h-1.5 w-1.5 bg-ha-sky" />
+                USAGE FREQUENCY
               </span>
               <span className="text-xs text-ha-label-2">
-                4 everyday tiers · Viridis scale
+                4 everyday levels · Viridis scale
               </span>
             </div>
 
@@ -348,8 +349,9 @@ export default function HowsAiGoingLanding({ locale }: { locale: Locale }) {
                   className="p-3.5 rounded-2xl border border-white/8 bg-ha-elevated/65"
                 >
                   <div className="flex items-baseline justify-between gap-3 mb-1">
-                    <span className="font-semibold text-[0.9375rem] text-ha-label">
-                      {v.title}
+                    <span className="inline-flex items-center gap-2 font-semibold text-[0.9375rem] text-ha-label">
+                      <span aria-hidden>{v.emoji}</span>
+                      <span>{v.title}</span>
                     </span>
                     <span
                       className="text-xs font-semibold"
@@ -372,7 +374,7 @@ export default function HowsAiGoingLanding({ locale }: { locale: Locale }) {
             </div>
 
             <div className="mt-4 pt-3.5 border-t border-white/8 flex items-center justify-between gap-3 text-xs text-ha-label-2">
-              <span>0%</span>
+              <span>Use AI: 0%</span>
               <div
                 aria-hidden
                 className="h-1.5 flex-1 rounded-full"
@@ -381,7 +383,7 @@ export default function HowsAiGoingLanding({ locale }: { locale: Locale }) {
                     "linear-gradient(90deg, #4f46e5 0%, #0891b2 34%, #10b981 67%, #eab308 100%)",
                 }}
               />
-              <span>100% use AI</span>
+              <span>100%</span>
             </div>
             <figcaption className="mt-3 text-[0.8125rem] leading-relaxed text-ha-label-2">
               Both daily power users and proud holdouts count equally on the
@@ -393,7 +395,7 @@ export default function HowsAiGoingLanding({ locale }: { locale: Locale }) {
         {/* ── How it works ─────────────────────────────────────────────── */}
         <section className="max-w-6xl mx-auto px-6 py-14 sm:py-20 border-t border-ha-hairline">
           <h2 className="ha-display text-3xl sm:text-4xl mb-12 max-w-xl">
-            Five seconds in. One global picture out.
+            15 seconds in. One global picture out.
           </h2>
           <ol className="grid sm:grid-cols-3 gap-8 sm:gap-10">
             {STEPS.map((s) => (
@@ -413,7 +415,7 @@ export default function HowsAiGoingLanding({ locale }: { locale: Locale }) {
           <div className="mb-12">
             <p className="ha-eyebrow mb-4">See it in action</p>
             <h2 className="ha-display text-3xl sm:text-4xl mb-6 max-w-3xl">
-              Live map. 12-month history. Your verdict card.
+              World map. 12-month history. Your verdict card.
             </h2>
             <p className="ha-lede max-w-lg">
               Filter by country, area, or everyday use case, then drag the split
@@ -510,8 +512,7 @@ export default function HowsAiGoingLanding({ locale }: { locale: Locale }) {
               How’s AI Going?
             </p>
             <p className="max-w-xs leading-relaxed">
-              An anonymous live world map of real-world AI usage (and
-              non-usage).
+              An anonymous world map of real-world AI usage (and non-usage).
             </p>
             <Cta href={LIVE_APP_URL} size="sm" className="mt-5">
               Open howsaigoing.org
@@ -526,7 +527,7 @@ export default function HowsAiGoingLanding({ locale }: { locale: Locale }) {
               rel="noopener noreferrer"
               className="hover:text-ha-label transition-colors"
             >
-              Live Map
+              Open Map
             </a>
             <a
               href={GITHUB_URL}

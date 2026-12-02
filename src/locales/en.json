@@ -58,8 +58,8 @@
     "items": [
       {
         "title": "How’s AI Going?",
-        "description": "An anonymous live world map showing how everyday people actually use AI (or why they skip it), with a 12-month then & now comparison. No sign-up, no personal data.",
-        "tags": ["Web App", "Live Map", "AI"]
+        "description": "An anonymous world map showing how everyday people actually use AI (or why they skip it), with a 12-month then & now comparison. No sign-up, no personal data.",
+        "tags": ["Web App", "World Map", "AI"]
       },
       {
         "title": "Decider",
