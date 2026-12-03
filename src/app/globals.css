@@ -54,15 +54,15 @@
  * next/font variables set on that page's wrapper.
  */
 @theme {
-  --color-dc-sky-0: #221f28;
-  --color-dc-sky-1: #242235;
-  --color-dc-sky-2: #232b40;
-  --color-dc-sky-3: #25344e;
-  --color-dc-base: #1c1d24;
-  --color-dc-glass: #3a3c4a;
-  --color-dc-label: #f2efe9;
-  --color-dc-label-2: #9b9ca6;
-  --color-dc-glow: #8bb1db;
+  --color-dc-sky-0: #0c0d12;
+  --color-dc-sky-1: #10121a;
+  --color-dc-sky-2: #121520;
+  --color-dc-sky-3: #0e111a;
+  --color-dc-base: #0c0d11;
+  --color-dc-glass: #202330;
+  --color-dc-label: #f6f3ec;
+  --color-dc-label-2: #8e909e;
+  --color-dc-glow: #4f98f7;
   --color-dc-peach: #d9b8a8;
   --color-dc-danger: #ff5a36;
   --color-dc-success: #2fbf4b;
