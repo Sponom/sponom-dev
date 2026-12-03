@@ -91,7 +91,7 @@ const STEPS = [
 
 const SCREENS = [
   { src: "/recapz/01-home.webp", label: "Main orb screen" },
-  { src: "/recapz/02-patterns.webp", label: "Discover patterns" },
+  { src: "/recapz/02-patterns.webp", label: "Day so far timeline" },
   { src: "/recapz/03-feeling.webp", label: "How are you feeling" },
   { src: "/recapz/04-checkin.webp", label: "Quick daily check-in" },
   { src: "/recapz/05-insights.webp", label: "Emotional insights" },
