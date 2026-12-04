@@ -34,16 +34,7 @@ export default function Contact({ translations: t }: ContactProps) {
             {t.contact.cta}
           </a>
 
-          <div className="mt-6">
-            <a
-              href="mailto:sponom.dev@gmail.com"
-              className="text-sm text-muted hover:text-foreground transition-colors"
-            >
-              sponom.dev@gmail.com
-            </a>
-          </div>
-
-          <SocialLinks variant="pills" className="mt-5" />
+          <SocialLinks variant="pills" className="mt-8" />
         </div>
       </div>
     </section>
