@@ -8,7 +8,7 @@ const STAGES = [
     pain: "Features start from a chat thread, and the definition of done drifts mid-build.",
     fix: [
       "Each feature begins with a concise written intent: the problem, the affected users and the success metric.",
-      "Claude interviews the product owner on the questions teams usually skip, until the intent is unambiguous.",
+      "The agent interviews the product owner on the questions teams usually skip, until the intent is unambiguous.",
     ],
     inRepo: "intent.md per feature",
   },
@@ -17,7 +17,7 @@ const STAGES = [
     pain: "Decisions live in calls and threads, so the design is still moving in the final week.",
     fix: [
       "A single design record per feature holds only decided requirements, with an auditable decision log.",
-      "Claude classifies call notes and mockups into decided, proposed and open items.",
+      "The agent classifies call notes and mockups into decided, proposed and open items.",
     ],
     inRepo: "design.md with a decision log",
   },
@@ -26,7 +26,7 @@ const STAGES = [
     pain: "Agents produce code fast but inconsistently, and repeat the same mistakes week after week.",
     fix: [
       "No implementation without an approved plan.",
-      "Team conventions are codified once, so Claude follows them the way a well-onboarded engineer would.",
+      "Team conventions are codified once, so the agent follows them the way a well-onboarded engineer would.",
       "Deterministic guardrails block risky actions such as reading secrets.",
     ],
     inRepo: "plan.md, CLAUDE.md, team rules, hooks",

@@ -60,8 +60,8 @@
     "item": {
       "title": "Shipped",
       "badge": "Neu",
-      "tagline": "Claude-Code-Beratung, Einführung und Support für Engineering-Teams",
-      "description": "Ihr Team schreibt mit KI mehr Code, aber Pull Requests warten länger und Features kommen nicht schneller raus. Ich richte Claude Code über Ihren gesamten Entwicklungsprozess ein und messe das Ergebnis.",
+      "tagline": "KI-Beratung, Einführung und Support für Engineering-Teams",
+      "description": "Ihr Team schreibt mit KI mehr Code, aber Pull Requests warten länger und Features kommen nicht schneller raus. Ich richte KI-Coding-Tools, vor allem Claude Code, über Ihren gesamten Entwicklungsprozess ein und messe das Ergebnis.",
       "points": ["Delivery-Audit", "4-wöchiger Rollout-Sprint", "Laufende Begleitung"],
       "cta": "So funktioniert es"
     }

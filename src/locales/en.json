@@ -60,8 +60,8 @@
     "item": {
       "title": "Shipped",
       "badge": "New",
-      "tagline": "Claude Code consulting, rollout and support for engineering teams",
-      "description": "Your team writes more code with AI, but pull requests wait longer and features ship no faster. I set up Claude Code across your whole development process and measure the result.",
+      "tagline": "AI consulting, rollout and support for engineering teams",
+      "description": "Your team writes more code with AI, but pull requests wait longer and features ship no faster. I set up AI coding tools, primarily Claude Code, across your whole development process and measure the result.",
       "points": ["Delivery audit", "4-week rollout sprint", "Ongoing enablement"],
       "cta": "See how it works"
     }

@@ -12,17 +12,18 @@ const SDLC_URL =
   "https://claude.com/resources/articles/the-ai-native-sdlc-playbook";
 const DATA_URL = "https://code.claude.com/docs/en/data-usage";
 
-const TITLE =
-  "Claude Code consulting and rollout for engineering teams | Shipped";
+const TITLE = "AI consulting and rollout for engineering teams | Shipped";
 const DESCRIPTION =
-  "Your team writes more code with AI, but pull requests wait in review and features ship no faster. Shipped audits, sets up and supports Claude Code across your whole development process.";
+  "Your team writes more code with AI, but pull requests wait in review and features ship no faster. Shipped audits, sets up and supports AI coding tools, primarily Claude Code, across your whole development process.";
 
 export const aiEnablementMetadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
   keywords: [
+    "AI consulting",
+    "AI engineering consulting",
+    "AI coding tools rollout",
     "Claude Code consulting",
-    "Claude Code rollout",
     "AI coding adoption",
     "AI code review",
     "code review bottleneck",
@@ -253,7 +254,7 @@ const SERVICES = [
   {
     name: "Rollout sprint",
     kind: "Implementation",
-    text: "A production-ready Claude Code setup across your delivery lifecycle, embedded with your engineers on real work and validated against the baseline.",
+    text: "A production-ready AI setup, primarily on Claude Code, across your delivery lifecycle, embedded with your engineers on real work and validated against the baseline.",
     details: ["4 weeks", "Hands-on with your engineers", "Before/after report"],
     price: "$3,000–$5,000 for the first teams",
     isMain: true,
@@ -284,15 +285,15 @@ const TOGETHER = [
 
 const FAQ = [
   {
-    q: "We use Cursor or GitHub Copilot. Is Shipped still relevant?",
-    a: "Largely, yes. Team conventions, the planning workflow and AI review in CI are tool-agnostic. My deepest expertise is Claude Code, and I will be explicit about where the difference matters.",
+    q: "Which AI tools do you work with?",
+    a: "Most engagements run on Claude Code, where my expertise is deepest. Team conventions, the planning workflow and AI review in CI are tool-agnostic, so they also work with Cursor, GitHub Copilot and other assistants. I will be explicit about where the choice of tool makes a difference.",
   },
   {
     q: "Do you need access to customer data?",
-    a: "No. I work in your code repositories and your Claude workspace. Customer data stays where it is.",
+    a: "No. I work in your code repositories and your AI tool workspace. Customer data stays where it is.",
   },
   {
-    q: "Does Anthropic train models on our code?",
+    q: "If we use Claude, does Anthropic train models on our code?",
     a: "Not on Team, Enterprise or API plans. Standard retention is 30 days, and zero data retention is available for qualified Enterprise accounts.",
     source: DATA_URL,
   },
@@ -403,8 +404,9 @@ const STRUCTURED_DATA = [
     email: EMAIL,
     areaServed: "Worldwide",
     serviceType: [
+      "AI engineering consulting",
+      "AI coding tools rollout",
       "Claude Code consulting",
-      "AI coding rollout",
       "Engineering process audit",
       "AI code review setup",
     ],
@@ -469,7 +471,7 @@ export default function AiEnablementLanding() {
         {/* Hero */}
         <section className="max-w-6xl mx-auto px-6 pt-14 sm:pt-24 pb-16 sm:pb-20">
           <p className="text-ae-flow font-medium mb-4">
-            Claude Code consulting, rollout and enablement for engineering teams
+            AI consulting, rollout and enablement for engineering teams
           </p>
           <p className="inline-flex items-center gap-2 rounded-full bg-ae-flow-soft text-ae-flow text-sm font-medium px-3.5 py-1.5 mb-8">
             <span className="w-1.5 h-1.5 rounded-full bg-ae-flow" aria-hidden />
@@ -481,9 +483,9 @@ export default function AiEnablementLanding() {
           <p className="mt-7 text-lg sm:text-xl text-ae-ink-2 max-w-2xl leading-relaxed">
             AI coding agents have multiplied your team&apos;s output and moved
             the bottleneck to planning, review and release. Shipped turns that
-            extra capacity into delivered features: a production-grade Claude
-            Code setup across your entire delivery lifecycle, with measurable
-            results.
+            extra capacity into delivered features: a production-grade AI setup,
+            built primarily on Claude Code, across your entire delivery
+            lifecycle, with measurable results.
           </p>
           <div className="mt-10 flex flex-wrap items-center gap-3">
             <EmailButton />
@@ -736,8 +738,8 @@ export default function AiEnablementLanding() {
                 <p>
                   Product engineer with more than a decade of experience
                   building and shipping software in product teams. I work with
-                  Claude Code daily and design AI-native delivery processes end
-                  to end.
+                  AI coding agents daily, Claude Code first of all, and design
+                  AI-native delivery processes end to end.
                 </p>
                 <p>
                   I know where AI accelerates a team and where it only adds

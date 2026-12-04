@@ -53,8 +53,8 @@
     "item": {
       "title": "Shipped",
       "badge": "新",
-      "tagline": "面向工程团队的 Claude Code 咨询、落地与支持",
-      "description": "你的团队用 AI 写了更多代码，但 pull request 等待更久，功能并没有更快上线。我在你的整个开发流程中配置 Claude Code，并衡量效果。",
+      "tagline": "面向工程团队的 AI 咨询、落地与支持",
+      "description": "你的团队用 AI 写了更多代码，但 pull request 等待更久，功能并没有更快上线。我在你的整个开发流程中配置 AI 编程工具（以 Claude Code 为主），并衡量效果。",
       "points": ["交付审计", "4 周落地冲刺", "持续赋能"],
       "cta": "了解详情"
     }

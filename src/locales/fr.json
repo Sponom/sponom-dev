@@ -60,8 +60,8 @@
     "item": {
       "title": "Shipped",
       "badge": "Nouveau",
-      "tagline": "Conseil, déploiement et support Claude Code pour les équipes d’ingénierie",
-      "description": "Votre équipe écrit plus de code avec l’IA, mais les pull requests attendent plus longtemps et les fonctionnalités ne sortent pas plus vite. Je mets en place Claude Code sur tout votre processus de développement et je mesure le résultat.",
+      "tagline": "Conseil, déploiement et support IA pour les équipes d’ingénierie",
+      "description": "Votre équipe écrit plus de code avec l’IA, mais les pull requests attendent plus longtemps et les fonctionnalités ne sortent pas plus vite. Je mets en place des outils de code IA, principalement Claude Code, sur tout votre processus de développement et je mesure le résultat.",
       "points": ["Audit de livraison", "Sprint de déploiement de 4 semaines", "Accompagnement continu"],
       "cta": "Voir comment ça marche"
     }

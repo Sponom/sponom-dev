@@ -60,8 +60,8 @@
     "item": {
       "title": "Shipped",
       "badge": "Nuevo",
-      "tagline": "Consultoría, implantación y soporte de Claude Code para equipos de ingeniería",
-      "description": "Tu equipo escribe más código con IA, pero los pull requests esperan más y las funciones no salen antes. Configuro Claude Code en todo tu proceso de desarrollo y mido el resultado.",
+      "tagline": "Consultoría, implantación y soporte de IA para equipos de ingeniería",
+      "description": "Tu equipo escribe más código con IA, pero los pull requests esperan más y las funciones no salen antes. Configuro herramientas de IA para programar, principalmente Claude Code, en todo tu proceso de desarrollo y mido el resultado.",
       "points": ["Auditoría de entrega", "Sprint de implantación de 4 semanas", "Acompañamiento continuo"],
       "cta": "Ver cómo funciona"
     }
