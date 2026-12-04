@@ -8,7 +8,7 @@ Official website and standalone product landing pages for **Sponom Dev** — bro
 
 - **[How’s AI Going?](https://sponom.dev/hows-ai-going/)** ([howsaigoing.org](https://howsaigoing.org/)) - Anonymous world map showing how everyday people actually use AI across work, study, and daily life (or why they skip it), with a 12-month "then & now" comparison.
 - **[Decider](https://sponom.dev/decider/)** — iOS app that shuffles the options you are stuck on and plays a quick knockout round to get you moving. No account, no cloud, nothing leaves your phone.
-- **[Recapz](https://sponom.dev/recapz/)** ([App Store](https://apps.apple.com/app/recapz-daily-reflection/id6757631286)) — A quiet iOS reflection app to capture how you feel in the moment and see your day as it really was.
+- **[Recapz](https://sponom.dev/recapz/)** ([App Store](https://apps.apple.com/app/recapz-daily-reflection/id6757631286)) — Self reflection iOS app to capture how you feel in the moment and see your day as it really was.
 - **[Screenshot YouTube Maker](https://chromewebstore.google.com/detail/screenshot-youtube-maker/nipmbloenddjdljjalhmcbaefpmfkgad)** — Chrome extension for capturing clean screenshots and thumbnails from any YouTube video.
 - **[Your QR Code Generator](https://chromewebstore.google.com/detail/your-qr-code-generator/ampkcjdaobkjgigighjomgfcmomhgpnk)** — Lightweight Chrome extension to generate QR codes from any URL or text directly in your browser.
 

@@ -7,9 +7,9 @@ import { localePath, type Locale } from "@/lib/i18n/config";
 const APP_STORE_URL =
   "https://apps.apple.com/app/recapz-daily-reflection/id6757631286";
 
-const TITLE = "Recapz — A quiet place for your days";
+const TITLE = "Recapz: Self Reflection — Daily Mood & Feelings Check-in";
 const DESCRIPTION =
-  "Notice how you feel as the day unfolds. Capture moments in seconds, watch your emotional colors blend into a living orb, and keep everything private on your iPhone.";
+  "A private self reflection app for iPhone. Notice how you feel as the day unfolds, capture moments in seconds, watch your emotional colors blend into a living orb, and keep everything on your device.";
 
 /** One English page served under every locale prefix; index only the bare one. */
 export const recapzMetadata: Metadata = {
@@ -120,7 +120,7 @@ const PRINCIPLES = [
     why: "Your feelings are never profiled, shared, or monetized. Delete the app and everything goes with it.",
   },
   {
-    badge: "8 LANGUAGES",
+    badge: "12 LANGUAGES",
     title: "Light & dark themes, 30 days of local history",
     why: "Designed to feel calm in any lighting, with optional local reminders scheduled right on your phone.",
   },
@@ -154,7 +154,7 @@ const RECAPZ_JSON_LD = {
   "@graph": [
     {
       "@type": "SoftwareApplication",
-      name: "Recapz",
+      name: "Recapz: Self Reflection",
       url: "https://sponom.dev/recapz/",
       downloadUrl: APP_STORE_URL,
       description: DESCRIPTION,
