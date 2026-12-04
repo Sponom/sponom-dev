@@ -729,15 +729,12 @@ export default function AiEnablementLanding() {
               </h2>
               <div className="space-y-3 text-lg leading-relaxed text-ae-ink-2 max-w-2xl">
                 <p>
-                  I&apos;ve been a frontend engineer for about ten years, at
-                  CIAN, Xsolla and now a B2B SaaS company, where I work with
-                  Claude Code every day.
+                  I&apos;ve spent more than ten years building software in
+                  product teams, and I work with Claude Code every day.
                 </p>
                 <p>
-                  In my own team I built Claude Code skills for the whole path
-                  from a new task to merged code, and mapped our process onto
-                  Anthropic&apos;s playbook to see where work gets stuck. Now I
-                  do the same for other teams.
+                  I know where AI speeds a team up and where it only adds work,
+                  and I set up the process so the speed reaches your users.
                 </p>
                 <p className="text-ae-ink">
                   No agency, no account managers: you talk to the person doing
