@@ -60,7 +60,8 @@ export function siteMetadata(lang: Locale): Metadata {
   };
 }
 
-const THEME_INIT_SCRIPT = `(function(){try{var t=localStorage.getItem('sponom-theme');var d=t==='dark'||(t!=='light'&&window.matchMedia('(prefers-color-scheme: dark)').matches);document.documentElement.classList.toggle('dark',d);}catch(e){}})();`;
+/* Dark is the default; only a stored "light" choice turns it off. */
+const THEME_INIT_SCRIPT = `(function(){var d=true;try{d=localStorage.getItem('sponom-theme')!=='light';}catch(e){}document.documentElement.classList.toggle('dark',d);})();`;
 
 export default function SiteShell({
   lang,
@@ -73,16 +74,7 @@ export default function SiteShell({
     <html lang={lang} suppressHydrationWarning>
       {/* eslint-disable-next-line @next/next/no-head-element */}
       <head>
-        <meta
-          name="theme-color"
-          content="#fafafa"
-          media="(prefers-color-scheme: light)"
-        />
-        <meta
-          name="theme-color"
-          content="#0a0c10"
-          media="(prefers-color-scheme: dark)"
-        />
+        <meta name="theme-color" content="#0a0c10" />
         <script dangerouslySetInnerHTML={{ __html: THEME_INIT_SCRIPT }} />
       </head>
       <body className="antialiased">

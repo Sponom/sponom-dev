@@ -1,26 +1,8 @@
 "use client";
 
-import { useEffect } from "react";
-
 const STORAGE_KEY = "sponom-theme";
 
 export default function ThemeToggle() {
-  useEffect(() => {
-    const media = window.matchMedia("(prefers-color-scheme: dark)");
-    const onChange = (e: MediaQueryListEvent) => {
-      try {
-        const stored = localStorage.getItem(STORAGE_KEY);
-        if (stored !== "light" && stored !== "dark") {
-          document.documentElement.classList.toggle("dark", e.matches);
-        }
-      } catch {
-        document.documentElement.classList.toggle("dark", e.matches);
-      }
-    };
-    media.addEventListener("change", onChange);
-    return () => media.removeEventListener("change", onChange);
-  }, []);
-
   const toggle = () => {
     const isDark = document.documentElement.classList.contains("dark");
     const next = isDark ? "light" : "dark";
