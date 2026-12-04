@@ -28,27 +28,27 @@
     "name": "Sergei Ponomarev",
     "role": "Independent Developer",
     "paragraphs": [
-      "I build small, focused software for everyday life — from interactive web projects and iOS apps to lightweight Chrome extensions.",
-      "Every project starts from a real annoyance: indecisiveness over small choices, wondering how everyday people actually use AI, or wanting a quieter way to reflect on a day.",
-      "I keep things simple, fast, and honest — no dark patterns, no bloat, and no collecting personal data I don't need."
+      "Product engineer with more than a decade of experience building and shipping software in product teams.",
+      "I make apps for everyday life and help engineering teams put AI coding tools to work across their whole development process.",
+      "I keep things simple, fast and honest: no dark patterns, no bloat, no data collected without need. You work directly with the engineer doing the work."
     ],
-    "valuesTitle": "How I build",
+    "valuesTitle": "How I work",
     "values": [
       {
-        "title": "User-First",
+        "title": "Real problem first",
         "description": "Start with a real problem, not a feature checklist."
       },
       {
         "title": "Simplicity",
-        "description": "Clean interfaces anyone can pick up in seconds."
+        "description": "Solutions that are easy to pick up and keep using."
       },
       {
         "title": "Craft",
-        "description": "Fast, reliable software with care in the details."
+        "description": "Reliable work with care in the details."
       },
       {
         "title": "Privacy",
-        "description": "Zero tracking or accounts wherever possible."
+        "description": "No tracking, and your data stays where it is."
       }
     ]
   },

@@ -28,27 +28,27 @@
     "name": "Sergei Ponomarev",
     "role": "Développeur indépendant",
     "paragraphs": [
-      "Je crée des logiciels simples et ciblés pour le quotidien — des projets web interactifs et applications iOS aux extensions Chrome légères.",
-      "Chaque projet part d'un besoin concret : arrêter de bloquer sur les petits choix, voir comment les gens utilisent vraiment l'IA ou garder une trace calme de ses journées.",
-      "Je privilégie la simplicité, la rapidité et l'honnêteté : sans dark patterns, sans superflu et sans collecte de données inutile."
+      "Ingénieur produit avec plus de dix ans d’expérience dans la création et la mise en production de logiciels au sein d’équipes produit.",
+      "Je crée des applications pour le quotidien et j’aide les équipes de développement à intégrer les outils de code IA dans tout leur processus de développement.",
+      "Je garde les choses simples, rapides et honnêtes : pas de dark patterns, rien de superflu, aucune donnée collectée sans nécessité. Vous travaillez directement avec l’ingénieur qui fait le travail."
     ],
-    "valuesTitle": "Ma façon de créer",
+    "valuesTitle": "Ma façon de travailler",
     "values": [
       {
-        "title": "L'utilisateur d'abord",
-        "description": "Partir d'un vrai problème, pas d'une liste de fonctionnalités."
+        "title": "Le vrai problème d’abord",
+        "description": "Partir d’un vrai problème, pas d’une liste de fonctionnalités."
       },
       {
         "title": "Simplicité",
-        "description": "Des interfaces claires que chacun comprend en quelques secondes."
+        "description": "Des solutions faciles à prendre en main et à garder."
       },
       {
         "title": "Soin",
-        "description": "Des logiciels rapides et fiables soignés dans les détails."
+        "description": "Un travail fiable, soigné dans les détails."
       },
       {
         "title": "Confidentialité",
-        "description": "Sans compte ni pistage dès que c'est possible."
+        "description": "Aucun suivi, et vos données restent là où elles sont."
       }
     ]
   },

@@ -28,27 +28,27 @@
     "name": "Sergei Ponomarev",
     "role": "Desarrollador independiente",
     "paragraphs": [
-      "Creo software pequeño y enfocado para la vida diaria: desde proyectos web interactivos y apps de iOS hasta extensiones ligeras para Chrome.",
-      "Cada proyecto nace de una necesidad concreta: dejar de dar vueltas a decisiones pequeñas, ver cómo usa realmente la IA la gente común o tener un espacio tranquilo para recordar tu día.",
-      "Priorizo la simplicidad, la velocidad y la honestidad: sin trucos oscuros, sin relleno y sin recopilar datos que no necesito."
+      "Ingeniero de producto con más de diez años de experiencia creando y lanzando software en equipos de producto.",
+      "Creo apps para el día a día y ayudo a equipos de desarrollo a usar herramientas de programación con IA en todo su proceso de desarrollo.",
+      "Mantengo las cosas simples, rápidas y honestas: sin patrones oscuros, sin relleno y sin recopilar datos innecesarios. Trabajas directamente con el ingeniero que hace el trabajo."
     ],
-    "valuesTitle": "Cómo construyo",
+    "valuesTitle": "Cómo trabajo",
     "values": [
       {
-        "title": "Usuario primero",
+        "title": "Primero el problema real",
         "description": "Empezar por un problema real, no por una lista de funciones."
       },
       {
         "title": "Simplicidad",
-        "description": "Interfaces limpias que cualquiera entiende en segundos."
+        "description": "Soluciones fáciles de adoptar y de seguir usando."
       },
       {
         "title": "Cuidado",
-        "description": "Software rápido y fiable hecho con atención al detalle."
+        "description": "Trabajo fiable con atención al detalle."
       },
       {
         "title": "Privacidad",
-        "description": "Sin cuentas ni rastreo siempre que sea posible."
+        "description": "Sin rastreo, y tus datos se quedan donde están."
       }
     ]
   },
