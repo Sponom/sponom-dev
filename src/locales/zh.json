@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "title": "sponom.dev | 让日常任务更简单的软件与 AI 工作流",
+    "title": "sponom.dev | 让日常更简单的应用与 AI 服务",
     "description": "让日常任务更简单的软件与 AI 驱动的工作流程，面向个人和产品团队。由 Sergei Ponomarev (Sponom Dev) 开发。",
     "keywords": ["Web 应用", "浏览器扩展", "移动应用", "iOS 应用", "sponom", "Sponom Dev"]
   },
@@ -10,8 +10,8 @@
     "contact": "联系"
   },
   "hero": {
-    "headline1": "消除日常摩擦",
-    "headline2": "的软件",
+    "headline1": "让一切更省心的",
+    "headline2": "应用与服务",
     "description": "我打造软件和 AI 驱动的工作流程，让日常任务更简单——无论你是一个人，还是整个产品团队。快速、诚实，尊重你的隐私。",
     "ctaWork": "我在做什么",
     "ctaContact": "联系我"

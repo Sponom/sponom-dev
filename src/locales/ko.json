@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "title": "sponom.dev | 일상 업무를 단순하게 만드는 소프트웨어와 AI 워크플로",
+    "title": "sponom.dev | 일상을 단순하게 만드는 앱과 AI 서비스",
     "description": "개인과 제품 팀을 위해 일상 업무를 단순하게 만드는 소프트웨어와 AI 기반 워크플로. Sergei Ponomarev(Sponom Dev) 제작.",
     "keywords": ["웹 앱", "브라우저 확장", "모바일 앱", "iOS 앱", "sponom", "Sponom Dev"]
   },
@@ -10,8 +10,8 @@
     "contact": "문의"
   },
   "hero": {
-    "headline1": "일상의 번거로움을",
-    "headline2": "덜어 주는 소프트웨어",
+    "headline1": "번거로움을 덜어 주는",
+    "headline2": "앱과 서비스",
     "description": "개인이든 제품 팀 전체든, 일상 업무를 더 단순하게 만드는 소프트웨어와 AI 기반 워크플로를 만듭니다. 빠르고, 정직하며, 개인정보를 존중합니다.",
     "ctaWork": "제가 하는 일",
     "ctaContact": "문의하기"
