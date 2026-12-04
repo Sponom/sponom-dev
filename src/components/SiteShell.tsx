@@ -33,7 +33,7 @@ export function siteMetadata(lang: Locale): Metadata {
       description: t.metadata.description,
       images: [
         {
-          url: "/og-image.png",
+          url: "/og-home.png",
           width: 1200,
           height: 630,
           alt: "sponom.dev",
@@ -44,7 +44,7 @@ export function siteMetadata(lang: Locale): Metadata {
       card: "summary_large_image",
       title: t.metadata.title,
       description: t.metadata.description,
-      images: ["/og-image.png"],
+      images: ["/og-home.png"],
     },
     robots: {
       index: true,
