@@ -57,11 +57,11 @@ export const aiEnablementMetadata: Metadata = {
 
 /* SVG attributes do not resolve CSS variables, so the diagram repeats the ae- tokens from globals.css. */
 const C = {
-  flow: "#0c7268",
-  choke: "#b8195a",
-  ink: "#13201b",
-  ink2: "#52615b",
-  rule: "rgb(19 32 27 / 0.13)",
+  flow: "#5fd3c2",
+  choke: "#f0588c",
+  ink: "#e8f0ed",
+  ink2: "#9aada7",
+  rule: "rgb(232 240 237 / 0.12)",
 };
 
 /* ---------- Icons ---------- */
@@ -112,7 +112,13 @@ export function ShippedMark({ className = "w-7 h-7" }: { className?: string }) {
   /* A band that narrows and opens again: the review bottleneck, cleared. */
   return (
     <svg viewBox="0 0 32 32" className={className} aria-hidden>
-      <rect width="32" height="32" rx="9" fill={C.ink} />
+      <rect
+        width="32"
+        height="32"
+        rx="9"
+        fill="#13201b"
+        stroke="rgb(255 255 255 / 0.15)"
+      />
       <path
         d="M5 11 C11 11 12 14.5 16 14.5 C20 14.5 21 9 27 9 L27 23 C21 23 20 17.5 16 17.5 C12 17.5 11 21 5 21 Z"
         fill="#5fd3c2"
@@ -129,8 +135,8 @@ function EmailButton({ onDark = false }: { onDark?: boolean }) {
       href={MAILTO}
       className={`inline-flex items-center gap-2.5 px-5 py-3 rounded-full font-medium transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ae-flow ${
         onDark
-          ? "bg-white text-ae-ink hover:bg-ae-flow-soft"
-          : "bg-ae-ink text-white hover:bg-ae-flow"
+          ? "bg-ae-ink text-ae-base hover:bg-ae-flow"
+          : "bg-ae-flow text-ae-base hover:bg-ae-ink"
       }`}
     >
       <MailIcon />
@@ -459,7 +465,7 @@ export default function AiEnablementLanding() {
           </nav>
           <a
             href={MAILTO}
-            className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-ae-ink text-white text-sm font-medium hover:bg-ae-flow transition-colors"
+            className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-ae-flow text-ae-base text-sm font-medium hover:bg-ae-ink transition-colors"
           >
             <MailIcon className="w-4 h-4" />
             Get in touch
@@ -561,7 +567,7 @@ export default function AiEnablementLanding() {
         </section>
 
         {/* Services */}
-        <section id="services" className="bg-ae-ink text-white scroll-mt-16">
+        <section id="services" className="bg-ae-deep text-white scroll-mt-16">
           <div className="max-w-6xl mx-auto px-6 py-20 sm:py-28">
             <h2 className="ae-display text-4xl sm:text-5xl mb-4">
               Engagement options
@@ -576,12 +582,12 @@ export default function AiEnablementLanding() {
                   key={s.name}
                   className={`flex flex-col rounded-2xl p-6 ${
                     s.isMain
-                      ? "bg-white text-ae-ink lg:-my-3 lg:py-9 shadow-xl"
+                      ? "bg-ae-ink text-ae-base lg:-my-3 lg:py-9 shadow-xl"
                       : "bg-white/[0.06] border border-white/10"
                   }`}
                 >
                   <p
-                    className={`text-sm font-medium mb-1 ${s.isMain ? "text-ae-flow" : "text-[#5fd3c2]"}`}
+                    className={`text-sm font-medium mb-1 ${s.isMain ? "text-[#0c7268]" : "text-[#5fd3c2]"}`}
                   >
                     {s.kind}
                   </p>
@@ -589,19 +595,19 @@ export default function AiEnablementLanding() {
                     {s.name}
                   </h3>
                   <p
-                    className={`leading-relaxed mb-5 ${s.isMain ? "text-ae-ink-2" : "text-white/70"}`}
+                    className={`leading-relaxed mb-5 ${s.isMain ? "text-ae-base/70" : "text-white/70"}`}
                   >
                     {s.text}
                   </p>
                   <ul
-                    className={`text-sm space-y-1.5 mb-6 ${s.isMain ? "text-ae-ink" : "text-white/85"}`}
+                    className={`text-sm space-y-1.5 mb-6 ${s.isMain ? "text-ae-base" : "text-white/85"}`}
                   >
                     {s.details.map((d) => (
                       <li key={d} className="flex gap-2">
                         <span
                           aria-hidden
                           className={
-                            s.isMain ? "text-ae-flow" : "text-[#5fd3c2]"
+                            s.isMain ? "text-[#0c7268]" : "text-[#5fd3c2]"
                           }
                         >
                           ✓
@@ -612,7 +618,7 @@ export default function AiEnablementLanding() {
                   </ul>
                   {s.price ? (
                     <p
-                      className={`mt-auto font-semibold ${s.isMain ? "text-ae-ink" : "text-white"}`}
+                      className={`mt-auto font-semibold ${s.isMain ? "text-ae-base" : "text-white"}`}
                     >
                       {s.price}
                     </p>
@@ -650,7 +656,7 @@ export default function AiEnablementLanding() {
                 before your users find them.
               </p>
             </div>
-            <div className="rounded-3xl bg-[#f6dde7] p-6 sm:p-9">
+            <div className="rounded-3xl bg-ae-choke-soft p-6 sm:p-9">
               <h3 className="text-2xl font-semibold tracking-tight mb-3">
                 Intelligent support triage
               </h3>
@@ -756,7 +762,7 @@ export default function AiEnablementLanding() {
         </section>
 
         {/* Contact */}
-        <section id="contact" className="bg-ae-ink text-white">
+        <section id="contact" className="bg-ae-deep text-white">
           <div className="max-w-6xl mx-auto px-6 py-20 sm:py-28 text-center">
             <h2 className="ae-display text-4xl sm:text-6xl max-w-3xl mx-auto mb-6">
               Let&apos;s assess your team&apos;s delivery

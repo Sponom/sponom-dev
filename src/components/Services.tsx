@@ -20,7 +20,7 @@ export default function Services({ translations: t }: ServicesProps) {
       aria-label={`${item.title}: ${item.cta}`}
       className="group block rounded-3xl focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent"
     >
-      <article className="relative overflow-hidden rounded-3xl bg-ae-ink text-white border border-white/10 p-7 sm:p-10 grid md:grid-cols-[1fr_1fr] gap-10 items-center transition-transform duration-300 group-hover:-translate-y-0.5">
+      <article className="relative overflow-hidden rounded-3xl bg-ae-deep text-white border border-white/10 p-7 sm:p-10 grid md:grid-cols-[1fr_1fr] gap-10 items-center transition-transform duration-300 group-hover:-translate-y-0.5">
         <div>
           <div className="flex items-center gap-3 mb-6">
             <ShippedMark className="w-10 h-10" />
@@ -58,7 +58,7 @@ export default function Services({ translations: t }: ServicesProps) {
               </li>
             ))}
           </ul>
-          <span className="inline-flex items-center gap-2 rounded-full bg-white text-ae-ink font-medium px-5 py-2.5 group-hover:bg-ae-flow-soft transition-colors">
+          <span className="inline-flex items-center gap-2 rounded-full bg-white text-[#13201b] font-medium px-5 py-2.5 group-hover:bg-[#d5ebe7] transition-colors">
             {item.cta}
             <svg
               className="w-4 h-4 group-hover:translate-x-0.5 transition-transform"

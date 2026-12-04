@@ -84,13 +84,13 @@ export default function AiEnablementStages() {
               onClick={() => setActive(i)}
               className={`flex-none flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-medium transition-colors focus-visible:outline-2 focus-visible:outline-ae-flow ${
                 isActive
-                  ? "bg-ae-ink text-white"
+                  ? "bg-ae-flow text-ae-base"
                   : "text-ae-ink-2 hover:bg-ae-surface hover:text-ae-ink"
               }`}
             >
               <span
                 className={`grid place-items-center w-5 h-5 rounded-full text-xs tabular-nums ${
-                  isActive ? "bg-white/15" : "bg-ae-ink/[0.07]"
+                  isActive ? "bg-ae-base/20" : "bg-ae-ink/10"
                 }`}
               >
                 {i + 1}

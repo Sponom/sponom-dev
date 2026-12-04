@@ -419,18 +419,20 @@ html:has(.rc-page) {
 }
 
 /*
- * AI enablement page (`ae-` prefix) — cool mineral paper. Teal is the flow of
+ * AI enablement page (`ae-` prefix) — deep green-black night scheme. Teal is the flow of
  * work through the delivery process; raspberry marks only the review bottleneck.
  */
 @theme {
-  --color-ae-base: #f1f4f2;
-  --color-ae-surface: #ffffff;
-  --color-ae-ink: #13201b;
-  --color-ae-ink-2: #52615b;
-  --color-ae-flow: #0c7268;
-  --color-ae-flow-soft: #d5ebe7;
-  --color-ae-choke: #b8195a;
-  --color-ae-rule: rgb(19 32 27 / 0.13);
+  --color-ae-base: #0b1210;
+  --color-ae-surface: #121b18;
+  --color-ae-deep: #0f2420;
+  --color-ae-ink: #e8f0ed;
+  --color-ae-ink-2: #9aada7;
+  --color-ae-flow: #5fd3c2;
+  --color-ae-flow-soft: #12302b;
+  --color-ae-choke: #f0588c;
+  --color-ae-choke-soft: #33141f;
+  --color-ae-rule: rgb(232 240 237 / 0.1);
 }
 
 @utility ae-display {
@@ -455,7 +457,7 @@ html:has(.rc-page) {
 
 html:has(.ae-page) {
   background: var(--color-ae-base);
-  color-scheme: light;
+  color-scheme: dark;
 }
 
 
