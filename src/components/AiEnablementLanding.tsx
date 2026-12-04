@@ -199,15 +199,15 @@ const PAINS = [
       name: "Atlassian via SD Times",
       href: "https://sdtimes.com/developer-experience/61556/",
     },
-    title: "Everyone uses AI their own way",
-    text: "One developer swears by it, another gave up. There are no shared rules, so results depend on who you ask.",
+    title: "No shared way of working",
+    text: "Adoption depends on individual enthusiasm. Without shared conventions, context and guardrails, output quality varies from one engineer to the next.",
   },
   {
     stat: "+39%",
     statLabel: "review comments on each code change after AI agents",
     source: { name: "Harvard", href: PAPER_URL },
-    title: "Pull requests pile up",
-    text: "Your seniors spend their week reading AI-written code, and each change comes back with more comments.",
+    title: "Review becomes the bottleneck",
+    text: "Senior engineers spend their week reviewing AI-generated code, and every change comes back with more comments than before.",
   },
   {
     stat: "43%",
@@ -216,29 +216,33 @@ const PAINS = [
       name: "Sonar",
       href: "https://www.sonarsource.com/blog/state-of-code-developer-survey-report-2027/",
     },
-    title: "Nobody can say if it pays off",
-    text: "You pay for seats and tokens. When someone asks what you got for it, there is no number to show.",
+    title: "ROI you can't demonstrate",
+    text: "Seat licences and token spend keep growing, yet there is no delivery metric to show leadership what the investment returns.",
   },
 ];
 
 const BIG_NUMBERS = [
-  { value: "+44%", label: "more code written", isChoke: false },
-  { value: "+56%", label: "longer wait from review to merge", isChoke: true },
+  { value: "+44%", label: "more code produced", isChoke: false },
+  {
+    value: "+56%",
+    label: "longer from review request to merge",
+    isChoke: true,
+  },
   { value: "+14%", label: "more issues resolved", isChoke: false },
 ];
 
 const SERVICES = [
   {
-    name: "Talk it through",
+    name: "Initial consultation",
     kind: "Consultation",
-    text: "Tell me how your team works with AI today. I'll tell you honestly where it gets stuck and whether I can help.",
+    text: "A focused conversation about how your team uses AI today, where delivery stalls, and whether an engagement makes sense.",
     details: ["By email"],
     price: null,
   },
   {
-    name: "Health check",
-    kind: "Audit",
-    text: "I look at how work really moves through your team: from idea to merged code to release. You get the numbers and a short list of fixes.",
+    name: "Delivery audit",
+    kind: "Assessment",
+    text: "An end-to-end review of how work flows from idea to production, with baseline delivery metrics from your repository and a prioritised list of improvements.",
     details: [
       "About 1 week",
       "Baseline metrics from your repo",
@@ -247,17 +251,17 @@ const SERVICES = [
     price: null,
   },
   {
-    name: "Setup sprint",
+    name: "Rollout sprint",
     kind: "Implementation",
-    text: "I set up Claude Code across your whole process, work side by side with your developers on real tasks, and measure the result.",
-    details: ["4 weeks", "Pair work on real tasks", "Before/after report"],
+    text: "A production-ready Claude Code setup across your delivery lifecycle, embedded with your engineers on real work and validated against the baseline.",
+    details: ["4 weeks", "Hands-on with your engineers", "Before/after report"],
     price: "$3,000–$5,000 for the first teams",
     isMain: true,
   },
   {
-    name: "Keep it sharp",
-    kind: "Ongoing support",
-    text: "Models and tools change every month. I keep your setup up to date and answer your team's questions.",
+    name: "Ongoing enablement",
+    kind: "Support",
+    text: "Models and tooling change monthly. I keep your configuration current, tune it to new failure patterns and support your engineers.",
     details: ["Monthly", "Cancel any time"],
     price: "$1,000–$2,000 a month",
   },
@@ -265,40 +269,40 @@ const SERVICES = [
 
 const TOGETHER = [
   {
-    title: "In your repo, with your people",
-    text: "I work in your codebase, next to your developers. No slide decks.",
+    title: "Embedded in your codebase",
+    text: "I work directly in your repositories alongside your engineers. No slide decks, no handoffs.",
   },
   {
-    title: "Numbers every week",
-    text: "Time to merge, time to first review, merged pull requests per developer, from your own repo. You see the same numbers I see.",
+    title: "Weekly delivery metrics",
+    text: "Time to merge, time to first review and merged pull requests per engineer, pulled from your own repository and shared transparently.",
   },
   {
-    title: "Your team owns it",
-    text: "I work closely with the developers who use AI the most, so the setup lives on when I leave.",
+    title: "Built for ownership",
+    text: "I partner with your most active AI adopters, so the practices and tooling outlast the engagement.",
   },
 ];
 
 const FAQ = [
   {
-    q: "Our team uses Cursor or Copilot. Does this still work?",
-    a: "Yes, partly. Written team rules, the planning flow and AI review in CI work with any tool. My deepest experience is with Claude Code, and I'll tell you where the difference matters.",
+    q: "We use Cursor or GitHub Copilot. Is Shipped still relevant?",
+    a: "Largely, yes. Team conventions, the planning workflow and AI review in CI are tool-agnostic. My deepest expertise is Claude Code, and I will be explicit about where the difference matters.",
   },
   {
-    q: "Do you need access to our customer data?",
-    a: "No. I work in your code repository and your Claude account. Customer data stays where it is.",
+    q: "Do you need access to customer data?",
+    a: "No. I work in your code repositories and your Claude workspace. Customer data stays where it is.",
   },
   {
-    q: "Does Anthropic train on our code?",
+    q: "Does Anthropic train models on our code?",
     a: "Not on Team, Enterprise or API plans. Standard retention is 30 days, and zero data retention is available for qualified Enterprise accounts.",
     source: DATA_URL,
   },
   {
-    q: "What do we have at the end?",
-    a: "Rules, skills and checks in your repository, a team that knows how to change them, and a report that compares the numbers before and after.",
+    q: "What do we have at the end of the engagement?",
+    a: "Version-controlled conventions, skills and checks in your repositories, a team that knows how to evolve them, and a report comparing delivery metrics before and after.",
   },
   {
-    q: "How big should the team be?",
-    a: "It works best for product teams of about 10 to 100 developers: big enough to feel the review bottleneck, small enough to change the process in a month.",
+    q: "What team size is the best fit?",
+    a: "Product engineering teams of roughly 10 to 100 developers: large enough to feel the review bottleneck, small enough to change the process within a month.",
   },
 ];
 
@@ -372,12 +376,12 @@ function FlowDiagram() {
           fontWeight="600"
           fill={C.choke}
         >
-          work waits here
+          bottleneck
         </text>
       </svg>
       <figcaption className="mt-4 text-sm text-ae-ink-2">
-        The band shows how much work sits at each stage after a team starts
-        using AI coding agents.
+        Relative volume of work at each delivery stage after AI coding agents
+        are adopted.
       </figcaption>
     </figure>
   );
@@ -465,7 +469,7 @@ export default function AiEnablementLanding() {
         {/* Hero */}
         <section className="max-w-6xl mx-auto px-6 pt-14 sm:pt-24 pb-16 sm:pb-20">
           <p className="text-ae-flow font-medium mb-4">
-            Claude Code consulting, rollout and support for engineering teams
+            Claude Code consulting, rollout and enablement for engineering teams
           </p>
           <p className="inline-flex items-center gap-2 rounded-full bg-ae-flow-soft text-ae-flow text-sm font-medium px-3.5 py-1.5 mb-8">
             <span className="w-1.5 h-1.5 rounded-full bg-ae-flow" aria-hidden />
@@ -475,9 +479,11 @@ export default function AiEnablementLanding() {
             Your team got AI. Now let&apos;s get the work shipped.
           </h1>
           <p className="mt-7 text-lg sm:text-xl text-ae-ink-2 max-w-2xl leading-relaxed">
-            Your developers write more code with AI than ever, and pull requests
-            wait longer for review. I help you turn that extra code into
-            features your users actually get.
+            AI coding agents have multiplied your team&apos;s output and moved
+            the bottleneck to planning, review and release. Shipped turns that
+            extra capacity into delivered features: a production-grade Claude
+            Code setup across your entire delivery lifecycle, with measurable
+            results.
           </p>
           <div className="mt-10 flex flex-wrap items-center gap-3">
             <EmailButton />
@@ -488,7 +494,7 @@ export default function AiEnablementLanding() {
         {/* Pains */}
         <section className="max-w-6xl mx-auto px-6 pb-20 sm:pb-28">
           <h2 className="text-2xl sm:text-3xl font-semibold tracking-tight mb-8">
-            Sound familiar?
+            Where AI adoption stalls
           </h2>
           <div className="grid md:grid-cols-3 gap-4">
             {PAINS.map((p) => (
@@ -523,8 +529,8 @@ export default function AiEnablementLanding() {
             More code is not more product
           </h2>
           <p className="text-lg text-ae-ink-2 leading-relaxed max-w-2xl mb-12">
-            Harvard researchers followed 720,542 people at 655 companies for a
-            year after they started using AI coding agents (
+            A Harvard study tracked 720,542 employees across 655 companies
+            through their first year with AI coding agents (
             <ExternalLink href={PAPER_URL}>
               Chen and Stratton, 2026
             </ExternalLink>
@@ -544,12 +550,11 @@ export default function AiEnablementLanding() {
           </div>
           <FlowDiagram />
           <p className="text-lg text-ae-ink-2 leading-relaxed max-w-2xl mt-10">
-            Anthropic says the same in its own{" "}
-            <ExternalLink href={SDLC_URL}>
-              AI-native development playbook
-            </ExternalLink>
-            : the bottleneck moves to the steps before and after coding. That is
-            where I work.
+            Anthropic&apos;s{" "}
+            <ExternalLink href={SDLC_URL}>AI-native SDLC playbook</ExternalLink>{" "}
+            reaches the same conclusion: the bottleneck shifts to the stages
+            before and after implementation. That is exactly where Shipped
+            operates.
           </p>
         </section>
 
@@ -557,11 +562,11 @@ export default function AiEnablementLanding() {
         <section id="services" className="bg-ae-ink text-white scroll-mt-16">
           <div className="max-w-6xl mx-auto px-6 py-20 sm:py-28">
             <h2 className="ae-display text-4xl sm:text-5xl mb-4">
-              What I can do for you
+              Engagement options
             </h2>
             <p className="text-lg text-white/70 max-w-2xl leading-relaxed mb-12">
-              Start small with a conversation or a health check. Go all in with
-              a setup sprint.
+              Start with a diagnostic, scale to a full rollout, and keep the
+              setup current as models and tooling evolve.
             </p>
             <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-4">
               {SERVICES.map((s) => (
@@ -622,35 +627,37 @@ export default function AiEnablementLanding() {
           className="max-w-6xl mx-auto px-6 py-20 sm:py-28 scroll-mt-16"
         >
           <h2 className="ae-display text-4xl sm:text-5xl max-w-3xl mb-4">
-            The whole loop, not just coding
+            Across the entire delivery lifecycle
           </h2>
           <p className="text-lg text-ae-ink-2 max-w-2xl leading-relaxed mb-10">
-            The setup follows the six stages of Anthropic&apos;s AI-native
-            development playbook. Pick a stage.
+            Structured around the six stages of Anthropic&apos;s AI-native SDLC
+            playbook. Select a stage to see the typical failure mode and what
+            changes.
           </p>
           <AiEnablementStages />
 
           <div className="grid md:grid-cols-2 gap-4 mt-4">
             <div className="rounded-3xl bg-ae-flow-soft p-6 sm:p-9">
               <h3 className="text-2xl font-semibold tracking-tight mb-3">
-                QA that reads the code
+                Code-aware QA
               </h3>
               <p className="leading-relaxed text-ae-ink/80">
-                Every task gets a test plan: where to check, what to prepare,
-                what else could break. It comes from the code, not the ticket,
-                so the gaps between frontend and backend show up before your
-                users find them.
+                Every change gets a test plan derived from the code itself, not
+                the ticket: where to verify, what to prepare, which adjacent
+                flows are at risk. Frontend and backend mismatches surface
+                before your users find them.
               </p>
             </div>
             <div className="rounded-3xl bg-[#f6dde7] p-6 sm:p-9">
               <h3 className="text-2xl font-semibold tracking-tight mb-3">
-                Support that lands in the right place
+                Intelligent support triage
               </h3>
               <p className="leading-relaxed text-ae-ink/80">
-                Each support request goes to the team that owns it, with a
-                likely cause for QA and a plain answer for the customer.
-                Customer data is masked before AI sees it, and the bot goes live
-                only after a month of checks.
+                Incoming requests are routed to the owning team with a probable
+                root cause for QA and a clear, preliminary reply for the
+                customer. Customer data is masked before any model sees it, and
+                automation goes live only after a month of supervised
+                validation.
               </p>
             </div>
           </div>
@@ -660,7 +667,7 @@ export default function AiEnablementLanding() {
         <section className="bg-ae-surface border-y border-ae-rule">
           <div className="max-w-6xl mx-auto px-6 py-20 sm:py-28">
             <h2 className="ae-display text-4xl sm:text-5xl max-w-3xl mb-12">
-              How we work together
+              How the engagement works
             </h2>
             <div className="grid md:grid-cols-3 gap-10">
               {TOGETHER.map((t) => (
@@ -679,7 +686,7 @@ export default function AiEnablementLanding() {
           className="max-w-6xl mx-auto px-6 py-20 sm:py-28 grid lg:grid-cols-[4fr_8fr] gap-10 lg:gap-14 scroll-mt-16"
         >
           <h2 className="ae-display text-4xl sm:text-5xl">
-            Questions people ask
+            Frequently asked questions
           </h2>
           <div className="divide-y divide-ae-rule border-y border-ae-rule">
             {FAQ.map((f) => (
@@ -721,24 +728,25 @@ export default function AiEnablementLanding() {
               className="w-28 h-28 sm:w-40 sm:h-40 rounded-full"
             />
             <div>
-              <p className="text-sm font-medium text-ae-flow mb-2">
-                Who is behind Shipped
-              </p>
+              <p className="text-sm font-medium text-ae-flow mb-2">Founder</p>
               <h2 className="text-3xl sm:text-4xl font-semibold tracking-tight mb-4">
-                Hi, I&apos;m Sergei.
+                Sergei Ponomarev
               </h2>
               <div className="space-y-3 text-lg leading-relaxed text-ae-ink-2 max-w-2xl">
                 <p>
-                  I&apos;ve spent more than ten years building software in
-                  product teams, and I work with Claude Code every day.
+                  Product engineer with more than a decade of experience
+                  building and shipping software in product teams. I work with
+                  Claude Code daily and design AI-native delivery processes end
+                  to end.
                 </p>
                 <p>
-                  I know where AI speeds a team up and where it only adds work,
-                  and I set up the process so the speed reaches your users.
+                  I know where AI accelerates a team and where it only adds
+                  overhead, and I build the process that carries that speed
+                  through to production.
                 </p>
                 <p className="text-ae-ink">
-                  No agency, no account managers: you talk to the person doing
-                  the work.
+                  No agency layers or account managers: you work directly with
+                  the engineer doing the work.
                 </p>
               </div>
             </div>
@@ -749,11 +757,11 @@ export default function AiEnablementLanding() {
         <section id="contact" className="bg-ae-ink text-white">
           <div className="max-w-6xl mx-auto px-6 py-20 sm:py-28 text-center">
             <h2 className="ae-display text-4xl sm:text-6xl max-w-3xl mx-auto mb-6">
-              Let&apos;s look at your team
+              Let&apos;s assess your team&apos;s delivery
             </h2>
             <p className="text-lg text-white/75 max-w-xl mx-auto leading-relaxed mb-10">
-              Write a few lines about your team, your stack and where AI work
-              gets stuck. I reply within two working days.
+              Share a few lines about your team, your stack and where
+              AI-assisted work stalls. I respond within two working days.
             </p>
             <div className="flex flex-wrap justify-center items-center gap-3">
               <EmailButton onDark />

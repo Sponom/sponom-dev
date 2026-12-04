@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "title": "sponom.dev | Apps that simplify your everyday life",
-    "description": "Web apps, iOS apps, and browser extensions designed for everyday life. Built by Sergei Ponomarev (Sponom Dev).",
+    "title": "sponom.dev | Software and AI workflows that make everyday tasks simpler",
+    "description": "Software and AI-powered workflows that make everyday tasks simpler, for individuals and product teams. Built by Sergei Ponomarev (Sponom Dev).",
     "keywords": [
       "web apps",
       "browser extensions",
@@ -17,9 +17,9 @@
     "contact": "Contact"
   },
   "hero": {
-    "headline1": "Apps that simplify",
-    "headline2": "your everyday life",
-    "description": "Web apps, mobile apps, and browser extensions built for real people — focused, fast, and respectful of your privacy.",
+    "headline1": "Software that takes",
+    "headline2": "the friction out",
+    "description": "I build software and AI-powered workflows that make everyday tasks simpler, whether you're one person or a whole product team. Fast, honest, and respectful of your privacy.",
     "ctaWork": "What I do",
     "ctaContact": "Get in Touch"
   },
@@ -62,7 +62,7 @@
       "badge": "New",
       "tagline": "Claude Code consulting, rollout and support for engineering teams",
       "description": "Your team writes more code with AI, but pull requests wait longer and features ship no faster. I set up Claude Code across your whole development process and measure the result.",
-      "points": ["Health check of how work moves", "4-week setup sprint", "Ongoing support"],
+      "points": ["Delivery audit", "4-week rollout sprint", "Ongoing enablement"],
       "cta": "See how it works"
     }
   },

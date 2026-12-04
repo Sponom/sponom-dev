@@ -5,57 +5,57 @@ import { useState } from "react";
 const STAGES = [
   {
     name: "Plan",
-    pain: "A feature starts from a chat message. Halfway through, nobody remembers what “done” meant.",
+    pain: "Features start from a chat thread, and the definition of done drifts mid-build.",
     fix: [
-      "Every feature starts with a short written goal: the problem, who has it, how you will know it worked.",
-      "Claude asks the product owner the questions people usually skip, until the goal is clear.",
+      "Each feature begins with a concise written intent: the problem, the affected users and the success metric.",
+      "Claude interviews the product owner on the questions teams usually skip, until the intent is unambiguous.",
     ],
     inRepo: "intent.md per feature",
   },
   {
     name: "Design",
-    pain: "Decisions live in calls and threads, so the design is still changing in the last week.",
+    pain: "Decisions live in calls and threads, so the design is still moving in the final week.",
     fix: [
-      "One page per feature holds only what is decided, with a log of who decided what and when.",
-      "Claude sorts call notes and mockups into decided, proposed and still open.",
+      "A single design record per feature holds only decided requirements, with an auditable decision log.",
+      "Claude classifies call notes and mockups into decided, proposed and open items.",
     ],
     inRepo: "design.md with a decision log",
   },
   {
     name: "Build",
-    pain: "Claude writes fast, but in its own style, and makes the same mistake again next week.",
+    pain: "Agents produce code fast but inconsistently, and repeat the same mistakes week after week.",
     fix: [
-      "No code before there is an agreed plan.",
-      "Your team's rules are written down once, so Claude follows them like a new teammate would.",
-      "Guard rails stop risky actions, like reading secret files.",
+      "No implementation without an approved plan.",
+      "Team conventions are codified once, so Claude follows them the way a well-onboarded engineer would.",
+      "Deterministic guardrails block risky actions such as reading secrets.",
     ],
     inRepo: "plan.md, CLAUDE.md, team rules, hooks",
   },
   {
     name: "Test",
-    pain: "Tests cover what the author thought of, not what the change really does.",
+    pain: "Test coverage reflects what the author anticipated, not what the change actually does.",
     fix: [
-      "Each change gets a test plan built from its code: every condition becomes a case.",
-      "A small set of real tasks from your work shows if the setup gets better or worse over time.",
+      "Every change receives a test plan derived from its code; each condition becomes a test case.",
+      "An evaluation set built from your real tasks tracks whether the setup improves or regresses over time.",
     ],
     inRepo: "QA plan skill, evals",
   },
   {
     name: "Review & deploy",
-    pain: "Twice the pull requests, the same reviewers. Work waits for days.",
+    pain: "Pull request volume grows while reviewer capacity stays flat, and work queues for days.",
     fix: [
-      "An AI review runs first and catches bugs and broken team rules before a person looks.",
-      "Every comment says which rule it is based on. A person still makes the call.",
+      "Automated AI review runs first, catching defects and convention violations before a human looks.",
+      "Every finding cites the rule behind it; the human reviewer keeps the final decision.",
     ],
     inRepo: "review skill, conventions, code owners",
   },
   {
     name: "Maintain",
-    pain: "The same review comment for the tenth time. Bugs bounce between teams.",
+    pain: "The same review comment appears for the tenth time, and bugs bounce between teams.",
     fix: [
-      "Bugs are investigated with proof: the line of code, the change that broke it.",
-      "Support requests go straight to the team that owns them.",
-      "A comment that keeps coming back becomes a rule, so Claude learns it once.",
+      "Bug investigations are evidence-based: the exact line of code and the change that introduced it.",
+      "Support requests are routed directly to the owning team.",
+      "Recurring review feedback becomes a codified rule, so the agent learns it once.",
     ],
     inRepo: "investigate and triage skills",
   },
@@ -83,7 +83,9 @@ export default function AiEnablementStages() {
               aria-controls="ae-stage-panel"
               onClick={() => setActive(i)}
               className={`flex-none flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-medium transition-colors focus-visible:outline-2 focus-visible:outline-ae-flow ${
-                isActive ? "bg-ae-ink text-white" : "text-ae-ink-2 hover:bg-ae-surface hover:text-ae-ink"
+                isActive
+                  ? "bg-ae-ink text-white"
+                  : "text-ae-ink-2 hover:bg-ae-surface hover:text-ae-ink"
               }`}
             >
               <span
@@ -106,23 +108,38 @@ export default function AiEnablementStages() {
         className="grid md:grid-cols-2 gap-8 md:gap-12 p-6 sm:p-10"
       >
         <div>
-          <p className="text-sm font-medium text-ae-choke mb-3">The usual problem</p>
+          <p className="text-sm font-medium text-ae-choke mb-3">
+            Typical failure mode
+          </p>
           <p className="text-xl sm:text-2xl leading-snug">{stage.pain}</p>
         </div>
         <div>
-          <p className="text-sm font-medium text-ae-flow mb-3">What changes</p>
+          <p className="text-sm font-medium text-ae-flow mb-3">
+            What Shipped puts in place
+          </p>
           <ul className="space-y-3 mb-6">
             {stage.fix.map((line) => (
               <li key={line} className="flex gap-3 leading-relaxed">
-                <svg viewBox="0 0 20 20" className="w-5 h-5 flex-none mt-0.5 text-ae-flow" fill="none" aria-hidden>
-                  <path d="M5 10.5l3 3 7-7" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+                <svg
+                  viewBox="0 0 20 20"
+                  className="w-5 h-5 flex-none mt-0.5 text-ae-flow"
+                  fill="none"
+                  aria-hidden
+                >
+                  <path
+                    d="M5 10.5l3 3 7-7"
+                    stroke="currentColor"
+                    strokeWidth="2"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                  />
                 </svg>
                 {line}
               </li>
             ))}
           </ul>
           <p className="text-sm text-ae-ink-2">
-            In your repo: <span className="text-ae-ink">{stage.inRepo}</span>
+            Artifacts: <span className="text-ae-ink">{stage.inRepo}</span>
           </p>
         </div>
       </div>

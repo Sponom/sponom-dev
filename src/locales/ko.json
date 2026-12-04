@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "title": "sponom.dev | 일상을 간편하게 만드는 앱",
-    "description": "일상을 위해 설계된 웹 앱, iOS 앱, 브라우저 확장 프로그램. Sergei Ponomarev(Sponom Dev) 제작.",
+    "title": "sponom.dev | 일상 업무를 단순하게 만드는 소프트웨어와 AI 워크플로",
+    "description": "개인과 제품 팀을 위해 일상 업무를 단순하게 만드는 소프트웨어와 AI 기반 워크플로. Sergei Ponomarev(Sponom Dev) 제작.",
     "keywords": ["웹 앱", "브라우저 확장", "모바일 앱", "iOS 앱", "sponom", "Sponom Dev"]
   },
   "nav": {
@@ -10,9 +10,9 @@
     "contact": "문의"
   },
   "hero": {
-    "headline1": "일상을 간편하게",
-    "headline2": "만드는 앱",
-    "description": "실제 사람들을 위한 웹 앱, 모바일 앱, 브라우저 확장 프로그램 — 빠르고, 집중되어 있으며, 개인정보를 존중합니다.",
+    "headline1": "일상의 번거로움을",
+    "headline2": "덜어 주는 소프트웨어",
+    "description": "개인이든 제품 팀 전체든, 일상 업무를 더 단순하게 만드는 소프트웨어와 AI 기반 워크플로를 만듭니다. 빠르고, 정직하며, 개인정보를 존중합니다.",
     "ctaWork": "제가 하는 일",
     "ctaContact": "문의하기"
   },
@@ -55,7 +55,7 @@
       "badge": "신규",
       "tagline": "엔지니어링 팀을 위한 Claude Code 컨설팅, 도입, 지원",
       "description": "팀은 AI로 더 많은 코드를 쓰지만 풀 리퀘스트는 더 오래 기다리고 기능 출시는 빨라지지 않습니다. 개발 프로세스 전체에 Claude Code를 설정하고 결과를 측정합니다.",
-      "points": ["업무 흐름 점검", "4주 도입 스프린트", "지속 지원"],
+      "points": ["딜리버리 감사", "4주 도입 스프린트", "지속적인 지원"],
       "cta": "자세히 보기"
     }
   },

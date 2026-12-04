@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "title": "sponom.dev | 简化日常生活的应用",
-    "description": "为日常生活打造的 Web 应用、iOS 应用与浏览器扩展。由 Sergei Ponomarev (Sponom Dev) 开发。",
+    "title": "sponom.dev | 让日常任务更简单的软件与 AI 工作流",
+    "description": "让日常任务更简单的软件与 AI 驱动的工作流程，面向个人和产品团队。由 Sergei Ponomarev (Sponom Dev) 开发。",
     "keywords": ["Web 应用", "浏览器扩展", "移动应用", "iOS 应用", "sponom", "Sponom Dev"]
   },
   "nav": {
@@ -10,9 +10,9 @@
     "contact": "联系"
   },
   "hero": {
-    "headline1": "简化您",
-    "headline2": "日常生活的应用",
-    "description": "为真实用户打造的 Web 应用、移动应用与浏览器扩展——快速、专注且尊重您的隐私。",
+    "headline1": "消除日常摩擦",
+    "headline2": "的软件",
+    "description": "我打造软件和 AI 驱动的工作流程，让日常任务更简单——无论你是一个人，还是整个产品团队。快速、诚实，尊重你的隐私。",
     "ctaWork": "我在做什么",
     "ctaContact": "联系我"
   },
@@ -55,7 +55,7 @@
       "badge": "新",
       "tagline": "面向工程团队的 Claude Code 咨询、落地与支持",
       "description": "你的团队用 AI 写了更多代码，但 pull request 等待更久，功能并没有更快上线。我在你的整个开发流程中配置 Claude Code，并衡量效果。",
-      "points": ["工作流程健康检查", "4 周落地冲刺", "持续支持"],
+      "points": ["交付审计", "4 周落地冲刺", "持续赋能"],
       "cta": "了解详情"
     }
   },

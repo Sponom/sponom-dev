@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "title": "sponom.dev | Apps que simplifican tu vida diaria",
-    "description": "Aplicaciones web, apps para iOS y extensiones de navegador diseñadas para el día a día. Creado por Sergei Ponomarev (Sponom Dev).",
+    "title": "sponom.dev | Software y flujos de trabajo con IA que simplifican el día a día",
+    "description": "Software y flujos de trabajo con IA que simplifican las tareas cotidianas, para personas y equipos de producto. Creado por Sergei Ponomarev (Sponom Dev).",
     "keywords": [
       "aplicaciones web",
       "extensiones de navegador",
@@ -17,9 +17,9 @@
     "contact": "Contacto"
   },
   "hero": {
-    "headline1": "Apps que simplifican",
-    "headline2": "tu vida diaria",
-    "description": "Aplicaciones web, apps móviles y extensiones de navegador para personas reales: rápidas, enfocadas y respetuosas con tu privacidad.",
+    "headline1": "Software que elimina",
+    "headline2": "las fricciones",
+    "description": "Creo software y flujos de trabajo con IA que simplifican las tareas del día a día, tanto para una persona como para todo un equipo de producto. Rápido, honesto y respetuoso con tu privacidad.",
     "ctaWork": "Lo que hago",
     "ctaContact": "Contactar"
   },
@@ -62,7 +62,7 @@
       "badge": "Nuevo",
       "tagline": "Consultoría, implantación y soporte de Claude Code para equipos de ingeniería",
       "description": "Tu equipo escribe más código con IA, pero los pull requests esperan más y las funciones no salen antes. Configuro Claude Code en todo tu proceso de desarrollo y mido el resultado.",
-      "points": ["Diagnóstico de cómo avanza el trabajo", "Sprint de implantación de 4 semanas", "Soporte continuo"],
+      "points": ["Auditoría de entrega", "Sprint de implantación de 4 semanas", "Acompañamiento continuo"],
       "cta": "Ver cómo funciona"
     }
   },

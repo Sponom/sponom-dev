@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "title": "sponom.dev | Des apps qui simplifient votre quotidien",
-    "description": "Applications web, apps iOS et extensions de navigateur conçues pour le quotidien. Créé par Sergei Ponomarev (Sponom Dev).",
+    "title": "sponom.dev | Logiciels et workflows IA qui simplifient le quotidien",
+    "description": "Logiciels et workflows propulsés par l’IA qui simplifient les tâches du quotidien, pour les personnes et les équipes produit. Créé par Sergei Ponomarev (Sponom Dev).",
     "keywords": [
       "applications web",
       "extensions de navigateur",
@@ -17,9 +17,9 @@
     "contact": "Contact"
   },
   "hero": {
-    "headline1": "Des apps qui simplifient",
-    "headline2": "votre quotidien",
-    "description": "Applications web, apps mobiles et extensions de navigateur pensées pour de vraies personnes — rapides, ciblées et respectueuses de votre vie privée.",
+    "headline1": "Des logiciels qui",
+    "headline2": "suppriment les frictions",
+    "description": "Je crée des logiciels et des workflows propulsés par l’IA qui simplifient les tâches du quotidien, pour une personne comme pour toute une équipe produit. Rapides, honnêtes et respectueux de votre vie privée.",
     "ctaWork": "Ce que je fais",
     "ctaContact": "Me contacter"
   },
@@ -62,7 +62,7 @@
       "badge": "Nouveau",
       "tagline": "Conseil, déploiement et support Claude Code pour les équipes d’ingénierie",
       "description": "Votre équipe écrit plus de code avec l’IA, mais les pull requests attendent plus longtemps et les fonctionnalités ne sortent pas plus vite. Je mets en place Claude Code sur tout votre processus de développement et je mesure le résultat.",
-      "points": ["Bilan du flux de travail", "Sprint de mise en place de 4 semaines", "Support continu"],
+      "points": ["Audit de livraison", "Sprint de déploiement de 4 semaines", "Accompagnement continu"],
       "cta": "Voir comment ça marche"
     }
   },

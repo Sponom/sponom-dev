@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "title": "sponom.dev | Apps, die Ihren Alltag vereinfachen",
-    "description": "Web-Apps, iOS-Apps und Browser-Erweiterungen für den Alltag. Entwickelt von Sergei Ponomarev (Sponom Dev).",
+    "title": "sponom.dev | Software und KI-Workflows, die den Alltag vereinfachen",
+    "description": "Software und KI-gestützte Workflows, die alltägliche Aufgaben vereinfachen, für Menschen und Produktteams. Entwickelt von Sergei Ponomarev (Sponom Dev).",
     "keywords": [
       "Web-Apps",
       "Browser-Erweiterungen",
@@ -17,9 +17,9 @@
     "contact": "Kontakt"
   },
   "hero": {
-    "headline1": "Apps, die",
-    "headline2": "Ihren Alltag vereinfachen",
-    "description": "Web-Apps, mobile Apps und Browser-Erweiterungen für echte Menschen — schnell, fokussiert und mit Respekt vor Ihrer Privatsphäre.",
+    "headline1": "Software, die Reibung",
+    "headline2": "aus dem Alltag nimmt",
+    "description": "Ich entwickle Software und KI-gestützte Workflows, die alltägliche Aufgaben einfacher machen – für einzelne Menschen ebenso wie für ganze Produktteams. Schnell, ehrlich und respektvoll mit Ihrer Privatsphäre.",
     "ctaWork": "Was ich mache",
     "ctaContact": "Kontakt aufnehmen"
   },
@@ -62,7 +62,7 @@
       "badge": "Neu",
       "tagline": "Claude-Code-Beratung, Einführung und Support für Engineering-Teams",
       "description": "Ihr Team schreibt mit KI mehr Code, aber Pull Requests warten länger und Features kommen nicht schneller raus. Ich richte Claude Code über Ihren gesamten Entwicklungsprozess ein und messe das Ergebnis.",
-      "points": ["Check, wie die Arbeit fließt", "4-wöchiger Einrichtungssprint", "Laufender Support"],
+      "points": ["Delivery-Audit", "4-wöchiger Rollout-Sprint", "Laufende Begleitung"],
       "cta": "So funktioniert es"
     }
   },
