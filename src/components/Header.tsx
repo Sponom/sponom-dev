@@ -16,7 +16,7 @@ export default function Header({ lang, translations: t }: HeaderProps) {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   const navLinks = [
-    { href: "#projects", label: t.nav.products },
+    { href: "#work", label: t.nav.work },
     { href: "#about", label: t.nav.about },
     { href: "#contact", label: t.nav.contact },
   ];

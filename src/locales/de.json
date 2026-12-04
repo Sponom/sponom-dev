@@ -13,14 +13,14 @@
   },
   "nav": {
     "about": "Über mich",
-    "products": "Projekte",
+    "work": "Was ich mache",
     "contact": "Kontakt"
   },
   "hero": {
     "headline1": "Apps, die",
     "headline2": "Ihren Alltag vereinfachen",
     "description": "Web-Apps, mobile Apps und Browser-Erweiterungen für echte Menschen — schnell, fokussiert und mit Respekt vor Ihrer Privatsphäre.",
-    "ctaProducts": "Projekte",
+    "ctaWork": "Was ich mache",
     "ctaContact": "Kontakt aufnehmen"
   },
   "about": {
@@ -52,6 +52,20 @@
       }
     ]
   },
+  "work": {
+    "sectionTitle": "Was ich mache"
+  },
+  "services": {
+    "sectionLabel": "Leistungen",
+    "item": {
+      "title": "Shipped",
+      "badge": "Neu",
+      "tagline": "Claude-Code-Beratung, Einführung und Support für Engineering-Teams",
+      "description": "Ihr Team schreibt mit KI mehr Code, aber Pull Requests warten länger und Features kommen nicht schneller raus. Ich richte Claude Code über Ihren gesamten Entwicklungsprozess ein und messe das Ergebnis.",
+      "points": ["Check, wie die Arbeit fließt", "4-wöchiger Einrichtungssprint", "Laufender Support"],
+      "cta": "So funktioniert es"
+    }
+  },
   "projects": {
     "sectionLabel": "Projekte",
     "sectionTitle": "Was ich gebaut habe",
@@ -75,11 +89,6 @@
         "title": "Screenshot YouTube Maker",
         "description": "Chrome-Erweiterung, mit der Sie perfekte Screenshots von jedem YouTube-Video aufnehmen können. Speichern Sie Momente und erstellen Sie sofort Miniaturansichten.",
         "tags": ["Chrome-Erweiterung", "YouTube", "Screenshots"]
-      },
-      {
-        "title": "Your QR Code Generator",
-        "description": "Erstellen Sie sofort QR-Codes aus jeder URL oder jedem Text. Einfach, schnell und immer direkt in Ihrem Browser zugänglich.",
-        "tags": ["Chrome-Erweiterung", "QR-Codes", "Produktivität"]
       }
     ]
   },

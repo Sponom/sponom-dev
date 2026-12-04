@@ -13,14 +13,14 @@
   },
   "nav": {
     "about": "私について",
-    "products": "プロジェクト",
+    "work": "私がしていること",
     "contact": "お問い合わせ"
   },
   "hero": {
     "headline1": "日常を簡単にする",
     "headline2": "アプリケーション",
     "description": "Webアプリ、モバイルアプリ、ブラウザ拡張機能。リアルな日々のために、速く、シンプルで、プライバシーを尊重して作っています。",
-    "ctaProducts": "プロジェクト",
+    "ctaWork": "私がしていること",
     "ctaContact": "お問い合わせ"
   },
   "about": {
@@ -52,6 +52,20 @@
       }
     ]
   },
+  "work": {
+    "sectionTitle": "私がしていること"
+  },
+  "services": {
+    "sectionLabel": "サービス",
+    "item": {
+      "title": "Shipped",
+      "badge": "新着",
+      "tagline": "エンジニアリングチーム向け Claude Code の導入支援・コンサルティング・サポート",
+      "description": "AI でコードは増えたのに、プルリクエストの待ち時間は伸び、機能のリリースは速くならない。開発プロセス全体に Claude Code を導入し、成果を測定します。",
+      "points": ["仕事の流れのヘルスチェック", "4 週間の導入スプリント", "継続サポート"],
+      "cta": "詳しく見る"
+    }
+  },
   "projects": {
     "sectionLabel": "プロジェクト",
     "sectionTitle": "つくってきたもの",
@@ -75,11 +89,6 @@
         "title": "Screenshot YouTube Maker",
         "description": "あらゆるYouTube動画から完璧なスクリーンショットをキャプチャできるChrome拡張機能。瞬間を保存し、サムネイルを即座に作成。",
         "tags": ["Chrome拡張機能", "YouTube", "スクリーンショット"]
-      },
-      {
-        "title": "Your QR Code Generator",
-        "description": "あらゆるURLやテキストから即座にQRコードを作成。シンプル、高速、ブラウザからいつでもアクセス可能。",
-        "tags": ["Chrome拡張機能", "QRコード", "生産性"]
       }
     ]
   },

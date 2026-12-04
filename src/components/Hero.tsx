@@ -32,10 +32,10 @@ export default function Hero({ translations: t }: HeroProps) {
 
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
           <a
-            href="#projects"
+            href="#work"
             className="w-full sm:w-auto px-8 py-3 bg-accent text-white dark:text-[#041218] font-medium rounded-full shadow-sm hover:bg-accent-light hover:-translate-y-px transition-all"
           >
-            {t.hero.ctaProducts}
+            {t.hero.ctaWork}
           </a>
           <a
             href="#contact"

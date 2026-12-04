@@ -5,15 +5,15 @@ export interface Translation {
     keywords: string[];
   };
   nav: {
+    work: string;
     about: string;
-    products: string;
     contact: string;
   };
   hero: {
     headline1: string;
     headline2: string;
     description: string;
-    ctaProducts: string;
+    ctaWork: string;
     ctaContact: string;
   };
   about: {
@@ -26,6 +26,20 @@ export interface Translation {
       title: string;
       description: string;
     }[];
+  };
+  work: {
+    sectionTitle: string;
+  };
+  services: {
+    sectionLabel: string;
+    item: {
+      title: string;
+      badge: string;
+      tagline: string;
+      description: string;
+      points: string[];
+      cta: string;
+    };
   };
   projects: {
     sectionLabel: string;

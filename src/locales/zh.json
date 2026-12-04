@@ -6,14 +6,14 @@
   },
   "nav": {
     "about": "关于我",
-    "products": "项目",
+    "work": "我在做什么",
     "contact": "联系"
   },
   "hero": {
     "headline1": "简化您",
     "headline2": "日常生活的应用",
     "description": "为真实用户打造的 Web 应用、移动应用与浏览器扩展——快速、专注且尊重您的隐私。",
-    "ctaProducts": "项目",
+    "ctaWork": "我在做什么",
     "ctaContact": "联系我"
   },
   "about": {
@@ -45,6 +45,20 @@
       }
     ]
   },
+  "work": {
+    "sectionTitle": "我在做什么"
+  },
+  "services": {
+    "sectionLabel": "服务",
+    "item": {
+      "title": "Shipped",
+      "badge": "新",
+      "tagline": "面向工程团队的 Claude Code 咨询、落地与支持",
+      "description": "你的团队用 AI 写了更多代码，但 pull request 等待更久，功能并没有更快上线。我在你的整个开发流程中配置 Claude Code，并衡量效果。",
+      "points": ["工作流程健康检查", "4 周落地冲刺", "持续支持"],
+      "cta": "了解详情"
+    }
+  },
   "projects": {
     "sectionLabel": "项目",
     "sectionTitle": "我的作品",
@@ -68,11 +82,6 @@
         "title": "Screenshot YouTube Maker",
         "description": "Chrome 扩展程序，可让您从任何 YouTube 视频中捕获完美的截图。即时保存精彩瞬间并创建缩略图。",
         "tags": ["Chrome 扩展", "YouTube", "截图"]
-      },
-      {
-        "title": "Your QR Code Generator",
-        "description": "从任何 URL 或文本即时创建二维码。简单、快速，随时可从浏览器访问。",
-        "tags": ["Chrome 扩展", "二维码", "效率"]
       }
     ]
   },

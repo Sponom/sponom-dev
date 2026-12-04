@@ -46,6 +46,7 @@
   --font-ha-sans: var(--font-ha-body), system-ui, sans-serif;
   --font-rc-display: var(--font-rc-serif), Georgia, serif;
   --font-rc-body: var(--font-rc-sans), system-ui, sans-serif;
+  --font-ae-sans: var(--font-body), system-ui, sans-serif;
 }
 
 /*
@@ -414,6 +415,46 @@ html:has(.ha-page) {
 
 html:has(.rc-page) {
   background: var(--color-rc-base);
+  color-scheme: light;
+}
+
+/*
+ * AI enablement page (`ae-` prefix) — cool mineral paper. Teal is the flow of
+ * work through the delivery process; raspberry marks only the review bottleneck.
+ */
+@theme {
+  --color-ae-base: #f1f4f2;
+  --color-ae-surface: #ffffff;
+  --color-ae-ink: #13201b;
+  --color-ae-ink-2: #52615b;
+  --color-ae-flow: #0c7268;
+  --color-ae-flow-soft: #d5ebe7;
+  --color-ae-choke: #b8195a;
+  --color-ae-rule: rgb(19 32 27 / 0.13);
+}
+
+@utility ae-display {
+  font-family: var(--font-body), system-ui, sans-serif;
+  font-weight: 720;
+  line-height: 1.02;
+  letter-spacing: -0.035em;
+  text-wrap: balance;
+}
+
+/* Home page Work block: the shown panel eases in when the tab switches. */
+@keyframes work-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+html:has(.ae-page) {
+  background: var(--color-ae-base);
   color-scheme: light;
 }
 

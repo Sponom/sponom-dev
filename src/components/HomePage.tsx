@@ -3,6 +3,8 @@ import { getTranslation } from "@/lib/i18n/get-translation";
 import Header from "@/components/Header";
 import Hero from "@/components/Hero";
 import About from "@/components/About";
+import Services from "@/components/Services";
+import Work from "@/components/Work";
 import Projects from "@/components/Projects";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
@@ -13,7 +15,6 @@ const PRODUCT_URLS = [
   "https://sponom.dev/decider/",
   "https://sponom.dev/recapz/",
   "https://chromewebstore.google.com/detail/screenshot-youtube-maker/nipmbloenddjdljjalhmcbaefpmfkgad",
-  "https://chromewebstore.google.com/detail/your-qr-code-generator/ampkcjdaobkjgigighjomgfcmomhgpnk",
 ];
 
 export default function HomePage({ lang }: { lang: Locale }) {
@@ -67,7 +68,13 @@ export default function HomePage({ lang }: { lang: Locale }) {
       <Header lang={lang} translations={t} />
       <main>
         <Hero translations={t} />
-        <Projects lang={lang} translations={t} />
+        <Work
+          title={t.work.sectionTitle}
+          tabs={[
+            { id: "services", label: t.services.sectionLabel, content: <Services translations={t} /> },
+            { id: "projects", label: t.projects.sectionLabel, content: <Projects lang={lang} translations={t} /> },
+          ]}
+        />
         <About translations={t} />
         <Contact translations={t} />
       </main>

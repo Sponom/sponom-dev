@@ -19,10 +19,10 @@ export default function Footer({ translations: t }: FooterProps) {
         <div className="flex flex-col sm:flex-row items-center gap-4 sm:gap-6">
           <nav className="flex items-center gap-6">
             <a
-              href="#projects"
+              href="#work"
               className="text-sm text-muted hover:text-foreground transition-colors"
             >
-              {t.nav.products}
+              {t.nav.work}
             </a>
             <a
               href="#about"

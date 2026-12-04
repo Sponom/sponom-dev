@@ -13,14 +13,14 @@
   },
   "nav": {
     "about": "About",
-    "products": "Projects",
+    "work": "What I do",
     "contact": "Contact"
   },
   "hero": {
     "headline1": "Apps that simplify",
     "headline2": "your everyday life",
     "description": "Web apps, mobile apps, and browser extensions built for real people — focused, fast, and respectful of your privacy.",
-    "ctaProducts": "Projects",
+    "ctaWork": "What I do",
     "ctaContact": "Get in Touch"
   },
   "about": {
@@ -52,6 +52,20 @@
       }
     ]
   },
+  "work": {
+    "sectionTitle": "What I do"
+  },
+  "services": {
+    "sectionLabel": "Services",
+    "item": {
+      "title": "Shipped",
+      "badge": "New",
+      "tagline": "Claude Code consulting, rollout and support for engineering teams",
+      "description": "Your team writes more code with AI, but pull requests wait longer and features ship no faster. I set up Claude Code across your whole development process and measure the result.",
+      "points": ["Health check of how work moves", "4-week setup sprint", "Ongoing support"],
+      "cta": "See how it works"
+    }
+  },
   "projects": {
     "sectionLabel": "Projects",
     "sectionTitle": "What I’ve built",
@@ -75,11 +89,6 @@
         "title": "Screenshot YouTube Maker",
         "description": "Chrome extension that lets you capture perfect screenshots from any YouTube video. Save moments and create thumbnails instantly.",
         "tags": ["Chrome Extension", "YouTube", "Screenshots"]
-      },
-      {
-        "title": "Your QR Code Generator",
-        "description": "Create QR codes instantly from any URL or text. Simple, fast, and always accessible right from your browser.",
-        "tags": ["Chrome Extension", "QR Codes", "Productivity"]
       }
     ]
   },

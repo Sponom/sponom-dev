@@ -6,14 +6,14 @@
   },
   "nav": {
     "about": "소개",
-    "products": "프로젝트",
+    "work": "제가 하는 일",
     "contact": "문의"
   },
   "hero": {
     "headline1": "일상을 간편하게",
     "headline2": "만드는 앱",
     "description": "실제 사람들을 위한 웹 앱, 모바일 앱, 브라우저 확장 프로그램 — 빠르고, 집중되어 있으며, 개인정보를 존중합니다.",
-    "ctaProducts": "프로젝트",
+    "ctaWork": "제가 하는 일",
     "ctaContact": "문의하기"
   },
   "about": {
@@ -45,6 +45,20 @@
       }
     ]
   },
+  "work": {
+    "sectionTitle": "제가 하는 일"
+  },
+  "services": {
+    "sectionLabel": "서비스",
+    "item": {
+      "title": "Shipped",
+      "badge": "신규",
+      "tagline": "엔지니어링 팀을 위한 Claude Code 컨설팅, 도입, 지원",
+      "description": "팀은 AI로 더 많은 코드를 쓰지만 풀 리퀘스트는 더 오래 기다리고 기능 출시는 빨라지지 않습니다. 개발 프로세스 전체에 Claude Code를 설정하고 결과를 측정합니다.",
+      "points": ["업무 흐름 점검", "4주 도입 스프린트", "지속 지원"],
+      "cta": "자세히 보기"
+    }
+  },
   "projects": {
     "sectionLabel": "프로젝트",
     "sectionTitle": "만들어 온 것들",
@@ -68,11 +82,6 @@
         "title": "Screenshot YouTube Maker",
         "description": "모든 YouTube 동영상에서 완벽한 스크린샷을 캡처할 수 있는 Chrome 확장 프로그램. 순간을 저장하고 즉시 썸네일을 만드세요.",
         "tags": ["Chrome 확장", "YouTube", "스크린샷"]
-      },
-      {
-        "title": "Your QR Code Generator",
-        "description": "모든 URL이나 텍스트에서 즉시 QR 코드를 생성하세요. 심플하고 빠르며, 브라우저에서 언제든 접근 가능합니다.",
-        "tags": ["Chrome 확장", "QR 코드", "생산성"]
       }
     ]
   },
