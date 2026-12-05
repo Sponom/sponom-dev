@@ -26,29 +26,29 @@
   "about": {
     "sectionLabel": "About",
     "name": "Sergei Ponomarev",
-    "role": "Independent Developer",
+    "role": "Product Engineer & AI Consultant",
     "paragraphs": [
-      "Product engineer with more than a decade of experience building and shipping software in product teams.",
-      "I make apps for everyday life and help engineering teams put AI coding tools to work across their whole development process.",
-      "I keep things simple, fast and honest: no dark patterns, no bloat, no data collected without need. You work directly with the engineer doing the work."
+      "I design and build software that takes the friction out of everyday tasks, from apps for people to AI-assisted workflows for engineering teams.",
+      "More than a decade in product teams taught me that the best tools start from a real problem, not a feature list. That holds for an app used by one person and for the delivery process of a whole team.",
+      "I keep things simple, fast and honest: no dark patterns, no bloat, and no collecting data I don't need."
     ],
     "valuesTitle": "How I work",
     "values": [
       {
-        "title": "Real problem first",
-        "description": "Start with a real problem, not a feature checklist."
+        "title": "Problem first",
+        "description": "Every app and every engagement starts from a real problem, not a feature checklist."
       },
       {
         "title": "Simplicity",
-        "description": "Solutions that are easy to pick up and keep using."
+        "description": "Clear interfaces and processes people pick up in minutes."
       },
       {
-        "title": "Craft",
-        "description": "Reliable work with care in the details."
+        "title": "Measurable impact",
+        "description": "Changes you can see in the numbers, not just in a demo."
       },
       {
         "title": "Privacy",
-        "description": "No tracking, and your data stays where it is."
+        "description": "No tracking or accounts wherever possible, and customer data stays where it is."
       }
     ]
   },

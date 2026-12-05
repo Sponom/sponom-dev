@@ -26,29 +26,29 @@
   "about": {
     "sectionLabel": "Sobre mí",
     "name": "Sergei Ponomarev",
-    "role": "Desarrollador independiente",
+    "role": "Ingeniero de producto y consultor de IA",
     "paragraphs": [
-      "Ingeniero de producto con más de diez años de experiencia creando y lanzando software en equipos de producto.",
-      "Creo apps para el día a día y ayudo a equipos de desarrollo a usar herramientas de programación con IA en todo su proceso de desarrollo.",
-      "Mantengo las cosas simples, rápidas y honestas: sin patrones oscuros, sin relleno y sin recopilar datos innecesarios. Trabajas directamente con el ingeniero que hace el trabajo."
+      "Diseño y desarrollo software que quita fricción a las tareas del día a día, desde apps para personas hasta flujos de trabajo con IA para equipos de ingeniería.",
+      "Más de diez años en equipos de producto me enseñaron que las mejores herramientas parten de un problema real, no de una lista de funciones. Vale tanto para una app personal como para el proceso de entrega de todo un equipo.",
+      "Mantengo las cosas simples, rápidas y honestas: sin patrones oscuros, sin relleno y sin recopilar datos que no necesito."
     ],
     "valuesTitle": "Cómo trabajo",
     "values": [
       {
-        "title": "Primero el problema real",
-        "description": "Empezar por un problema real, no por una lista de funciones."
+        "title": "Primero el problema",
+        "description": "Cada app y cada proyecto parten de un problema real, no de una lista de funciones."
       },
       {
         "title": "Simplicidad",
-        "description": "Soluciones fáciles de adoptar y de seguir usando."
+        "description": "Interfaces y procesos claros que cualquiera entiende en minutos."
       },
       {
-        "title": "Cuidado",
-        "description": "Trabajo fiable con atención al detalle."
+        "title": "Impacto medible",
+        "description": "Cambios que se ven en las métricas, no solo en una demo."
       },
       {
         "title": "Privacidad",
-        "description": "Sin rastreo, y tus datos se quedan donde están."
+        "description": "Sin rastreo ni cuentas siempre que sea posible, y los datos de tus clientes se quedan donde están."
       }
     ]
   },

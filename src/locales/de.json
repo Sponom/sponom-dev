@@ -26,29 +26,29 @@
   "about": {
     "sectionLabel": "Über mich",
     "name": "Sergei Ponomarev",
-    "role": "Unabhängiger Entwickler",
+    "role": "Product Engineer & KI-Berater",
     "paragraphs": [
-      "Product Engineer mit mehr als zehn Jahren Erfahrung darin, Software in Produktteams zu entwickeln und auszuliefern.",
-      "Ich entwickle Apps für den Alltag und helfe Entwicklungsteams, KI-Coding-Tools im gesamten Entwicklungsprozess einzusetzen.",
-      "Ich halte Dinge einfach, schnell und ehrlich — ohne Dark Patterns, ohne Ballast und ohne unnötige Datensammlung. Sie arbeiten direkt mit dem Engineer, der die Arbeit macht."
+      "Ich entwickle Software, die Reibung aus alltäglichen Aufgaben nimmt – von Apps für Menschen bis zu KI-gestützten Workflows für Engineering-Teams.",
+      "Über zehn Jahre in Produktteams haben mich gelehrt: Gute Werkzeuge beginnen mit einem echten Problem, nicht mit einer Feature-Liste. Das gilt für eine App für eine Person ebenso wie für den Delivery-Prozess eines ganzen Teams.",
+      "Ich halte die Dinge einfach, schnell und ehrlich – ohne Dark Patterns, ohne Ballast und ohne Daten zu sammeln, die ich nicht brauche."
     ],
     "valuesTitle": "Wie ich arbeite",
     "values": [
       {
-        "title": "Echtes Problem zuerst",
-        "description": "Mit einem echten Problem beginnen, nicht mit einer Feature-Liste."
+        "title": "Problem zuerst",
+        "description": "Jede App und jedes Projekt beginnt mit einem echten Problem, nicht mit einer Feature-Liste."
       },
       {
         "title": "Einfachheit",
-        "description": "Lösungen, die man schnell versteht und gern weiter nutzt."
+        "description": "Klare Oberflächen und Prozesse, die man in Minuten versteht."
       },
       {
-        "title": "Sorgfalt",
-        "description": "Zuverlässige Arbeit mit Liebe zum Detail."
+        "title": "Messbare Wirkung",
+        "description": "Veränderungen, die man in den Kennzahlen sieht, nicht nur in der Demo."
       },
       {
-        "title": "Datenschutz",
-        "description": "Kein Tracking, und Ihre Daten bleiben, wo sie sind."
+        "title": "Privatsphäre",
+        "description": "Kein Tracking und keine Konten, wo es ohne geht – und Kundendaten bleiben, wo sie sind."
       }
     ]
   },

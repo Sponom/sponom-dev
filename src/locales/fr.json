@@ -26,29 +26,29 @@
   "about": {
     "sectionLabel": "À propos",
     "name": "Sergei Ponomarev",
-    "role": "Développeur indépendant",
+    "role": "Ingénieur produit et consultant IA",
     "paragraphs": [
-      "Ingénieur produit avec plus de dix ans d’expérience dans la création et la mise en production de logiciels au sein d’équipes produit.",
-      "Je crée des applications pour le quotidien et j’aide les équipes de développement à intégrer les outils de code IA dans tout leur processus de développement.",
-      "Je garde les choses simples, rapides et honnêtes : pas de dark patterns, rien de superflu, aucune donnée collectée sans nécessité. Vous travaillez directement avec l’ingénieur qui fait le travail."
+      "Je conçois et développe des logiciels qui retirent les frictions des tâches du quotidien, des apps grand public aux workflows IA pour les équipes d’ingénierie.",
+      "Plus de dix ans dans des équipes produit m’ont appris que les meilleurs outils partent d’un vrai problème, pas d’une liste de fonctionnalités. C’est vrai pour une app personnelle comme pour le processus de livraison de toute une équipe.",
+      "Je fais simple, rapide et honnête : pas de dark patterns, pas de superflu, et aucune collecte de données inutile."
     ],
     "valuesTitle": "Ma façon de travailler",
     "values": [
       {
-        "title": "Le vrai problème d’abord",
-        "description": "Partir d’un vrai problème, pas d’une liste de fonctionnalités."
+        "title": "Le problème d’abord",
+        "description": "Chaque app et chaque mission partent d’un vrai problème, pas d’une liste de fonctionnalités."
       },
       {
         "title": "Simplicité",
-        "description": "Des solutions faciles à prendre en main et à garder."
+        "description": "Des interfaces et des processus clairs, compris en quelques minutes."
       },
       {
-        "title": "Soin",
-        "description": "Un travail fiable, soigné dans les détails."
+        "title": "Impact mesurable",
+        "description": "Des changements visibles dans les métriques, pas seulement en démo."
       },
       {
         "title": "Confidentialité",
-        "description": "Aucun suivi, et vos données restent là où elles sont."
+        "description": "Pas de tracking ni de comptes quand c’est possible, et les données de vos clients restent où elles sont."
       }
     ]
   },
