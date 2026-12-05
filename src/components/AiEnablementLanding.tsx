@@ -17,6 +17,7 @@ const DESCRIPTION =
   "Your team writes more code with AI, but pull requests wait in review and features ship no faster. Shipped audits, sets up and supports AI coding tools, primarily Claude Code, across your whole development process.";
 
 export const aiEnablementMetadata: Metadata = {
+  icons: { icon: "/shipped-icon.svg" },
   title: TITLE,
   description: DESCRIPTION,
   keywords: [

@@ -13,6 +13,7 @@ const DESCRIPTION =
 
 /** One English page served under every locale prefix; index only the bare one. */
 export const recapzMetadata: Metadata = {
+  icons: { icon: "/recapz-logo.png" },
   title: TITLE,
   description: DESCRIPTION,
   alternates: { canonical: "/recapz" },

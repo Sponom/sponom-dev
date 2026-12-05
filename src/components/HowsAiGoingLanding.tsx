@@ -13,6 +13,7 @@ const DESCRIPTION =
 
 /** One English page served under every locale prefix; index only the bare one. */
 export const howsAiGoingMetadata: Metadata = {
+  icons: { icon: "/hows-ai-going-icon.png" },
   title: TITLE,
   description: DESCRIPTION,
   alternates: { canonical: "/hows-ai-going" },

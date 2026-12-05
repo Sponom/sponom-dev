@@ -12,6 +12,7 @@ export function siteMetadata(lang: Locale): Metadata {
     description: t.metadata.description,
     keywords: t.metadata.keywords,
     authors: [{ name: "Sponom Dev" }],
+    icons: { icon: "/favicon.ico" },
     creator: "Sponom Dev",
     metadataBase: new URL("https://sponom.dev"),
     alternates: {

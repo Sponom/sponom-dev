@@ -14,6 +14,7 @@ const DESCRIPTION =
 
 /** One English page served under every locale prefix; index only the bare one. */
 export const deciderMetadata: Metadata = {
+  icons: { icon: "/decider-icon.png" },
   title: TITLE,
   description: DESCRIPTION,
   alternates: { canonical: "/decider" },
