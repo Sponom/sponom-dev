@@ -18,9 +18,9 @@ export default function QuitSugarPrivacyPage() {
       <p className="text-sm">Last updated: 7 December 2026</p>
 
       <p>
-        Quit Sugar is made by Sponom Dev (&ldquo;we&rdquo;,
-        &ldquo;us&rdquo;). We do not run servers, we have no user accounts, and
-        we do not sell or share your data with anyone.
+        Quit Sugar is made by Sponom Dev (&ldquo;we&rdquo;, &ldquo;us&rdquo;).
+        We do not run servers, we have no user accounts, and we do not sell or
+        share your data with anyone.
       </p>
 
       <h2>What the app stores</h2>
@@ -63,12 +63,12 @@ export default function QuitSugarPrivacyPage() {
 
       <h2>Usage analytics (optional)</h2>
       <p>
-        If you turn on &ldquo;Share usage data&rdquo; in the app, it sends
+        While &ldquo;Share usage data&rdquo; is on in the app, it sends
         anonymous events, such as which screen was opened or which button was
-        tapped, to Aptabase, an open-source analytics service, together with
-        the app version and iOS version. The events contain no user ID, device
-        ID, name, or anything you log in the app. It is off unless you turn it
-        on, and you can turn it off at any time in Settings. See{" "}
+        tapped, to Aptabase, an open-source analytics service, together with the
+        app version and iOS version. The events contain no user ID, device ID,
+        name, or anything you log in the app. It is on by default, and you can
+        turn it off at any time in the app&rsquo;s Settings. See{" "}
         <a
           href="https://aptabase.com/legal/privacy"
           target="_blank"
@@ -84,7 +84,9 @@ export default function QuitSugarPrivacyPage() {
         <li>No accounts, sign-ups, email addresses, or passwords.</li>
         <li>No tracking, advertising, or profiling SDKs.</li>
         <li>No location, contacts, photos, microphone, or camera access.</li>
-        <li>No device identifiers used for tracking across apps or websites.</li>
+        <li>
+          No device identifiers used for tracking across apps or websites.
+        </li>
       </ul>
 
       <h2>Crash and usage reports from Apple</h2>
@@ -98,8 +100,8 @@ export default function QuitSugarPrivacyPage() {
 
       <h2>Children</h2>
       <p>
-        Quit Sugar is not directed at children under 13, and we do not
-        knowingly collect personal data from children.
+        Quit Sugar is not directed at children under 13, and we do not knowingly
+        collect personal data from children.
       </p>
 
       <h2>Your rights</h2>
