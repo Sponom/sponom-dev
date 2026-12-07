@@ -7,6 +7,7 @@
 - [How’s AI Going?](https://sponom.dev/hows-ai-going/): Anonymous world map showing how everyday people actually use AI across work, study, and daily life (or why they skip it), with a 12-month "then & now" comparison. Web app at https://howsaigoing.org/.
 - [Decider](https://sponom.dev/decider/): iOS app that shuffles the options you are stuck on and plays a quick knockout round to get you moving. Works offline with no account and no cloud.
 - [Recapz](https://sponom.dev/recapz/): A quiet iOS reflection app for capturing how you feel in the moment and reviewing your day as it really happened. App Store: https://apps.apple.com/app/recapz-daily-reflection/id6757631286.
+- [Quit Sugar](https://sponom.dev/quit-sugar/): iOS sugar-free tracker with a 60-second Craving SOS, Soft Slips that keep your streak, a 14-day reset, and money and sugar cubes saved. No account, data stays on the device. App Store: https://apps.apple.com/app/id6843672911.
 - [Screenshot YouTube Maker](https://chromewebstore.google.com/detail/screenshot-youtube-maker/nipmbloenddjdljjalhmcbaefpmfkgad): Chrome extension to capture clean screenshots and thumbnails from any YouTube video.
 - [Your QR Code Generator](https://chromewebstore.google.com/detail/your-qr-code-generator/ampkcjdaobkjgigighjomgfcmomhgpnk): Chrome extension to generate QR codes instantly from any URL or text.
 
@@ -20,6 +21,9 @@
 - [Recapz Landing](https://sponom.dev/recapz/): Product overview, screenshots, and FAQ.
 - [Recapz Privacy Policy](https://sponom.dev/recapz/privacy/): On-device privacy statement.
 - [Recapz Terms of Use](https://sponom.dev/recapz/terms/): Terms for Recapz.
+- [Quit Sugar Landing](https://sponom.dev/quit-sugar/): Product overview, screens, milestones, and FAQ.
+- [Quit Sugar Privacy Policy](https://sponom.dev/quit-sugar/privacy/): On-device data and subscription data handling.
+- [Quit Sugar Terms of Use](https://sponom.dev/quit-sugar/terms/): Terms and subscription details for Quit Sugar.
 - [Full Markdown Reference](https://sponom.dev/llms-full.txt): Extended product, privacy, and FAQ details in a single document.
 - [XML Sitemap](https://sponom.dev/sitemap.xml): Canonical URLs and hreflang alternates.
 

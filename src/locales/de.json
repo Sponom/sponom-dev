@@ -86,6 +86,11 @@
         "tags": ["Mobile App", "Reflexion", "Tagebuch"]
       },
       {
+        "title": "Quit Sugar",
+        "description": "Besiege Heißhunger auf Zucker in 60 Sekunden und schütze deine zuckerfreie Serie mit kleinen Ausrutschern. Sieh, wie viel Geld und Zuckerwürfel du sparst. Kein Konto, alles bleibt auf deinem Handy.",
+        "tags": ["Mobile App", "Zuckerfrei", "Gewohnheiten"]
+      },
+      {
         "title": "Screenshot YouTube Maker",
         "description": "Chrome-Erweiterung, mit der Sie perfekte Screenshots von jedem YouTube-Video aufnehmen können. Speichern Sie Momente und erstellen Sie sofort Miniaturansichten.",
         "tags": ["Chrome-Erweiterung", "YouTube", "Screenshots"]

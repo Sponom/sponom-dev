@@ -61,6 +61,19 @@ const projectLinks: ProjectLink[] = [
     internal: true,
   },
   {
+    link: "/quit-sugar",
+    logo: "/quit-sugar-icon.png",
+    theme: {
+      card: "bg-linear-to-br from-qs-surface to-qs-base-2 text-qs-label border-qs-border group-hover:border-qs-accent/40",
+      glow: "bg-qs-sos/15",
+      muted: "text-qs-label-2",
+      tag: "bg-white/70 text-qs-accent border-qs-accent/20",
+      ring: "ring-qs-accent/15",
+    },
+    destination: "iOS · App Store",
+    internal: true,
+  },
+  {
     link: "https://chromewebstore.google.com/detail/screenshot-youtube-maker/nipmbloenddjdljjalhmcbaefpmfkgad",
     logo: "/yt-screenshot-logo.png",
     theme: {

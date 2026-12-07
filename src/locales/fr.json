@@ -86,6 +86,11 @@
         "tags": ["App Mobile", "Réflexion", "Journal"]
       },
       {
+        "title": "Quit Sugar",
+        "description": "Vainquez vos envies de sucre en 60 secondes et protégez votre série sans sucre avec les Petits écarts. Suivez l'argent et les morceaux de sucre économisés. Sans compte, tout reste sur votre téléphone.",
+        "tags": ["App Mobile", "Sans sucre", "Habitudes"]
+      },
+      {
         "title": "Screenshot YouTube Maker",
         "description": "Extension Chrome qui vous permet de prendre des captures d'écran parfaites de n'importe quelle vidéo YouTube. Enregistrez des moments et créez des miniatures instantanément.",
         "tags": ["Extension Chrome", "YouTube", "Captures d'écran"]

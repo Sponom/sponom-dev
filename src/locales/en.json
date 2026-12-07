@@ -86,6 +86,11 @@
         "tags": ["Mobile App", "Reflection", "Journaling"]
       },
       {
+        "title": "Quit Sugar",
+        "description": "Beat sugar cravings in 60 seconds and keep your sugar-free streak with Soft Slips. Track money and sugar cubes saved. No account, data stays on your phone.",
+        "tags": ["Mobile App", "Sugar-Free", "Habit Tracker"]
+      },
+      {
         "title": "Screenshot YouTube Maker",
         "description": "Chrome extension that lets you capture perfect screenshots from any YouTube video. Save moments and create thumbnails instantly.",
         "tags": ["Chrome Extension", "YouTube", "Screenshots"]

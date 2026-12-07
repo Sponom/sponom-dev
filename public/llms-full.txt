@@ -78,7 +78,21 @@ Decider turns everyday indecisiveness into a quick game you play out yourself. T
 
 ---
 
-## Project 4: Screenshot YouTube Maker
+## Project 4: Quit Sugar
+
+- Landing page: https://sponom.dev/quit-sugar/
+- App Store: https://apps.apple.com/app/id6843672911
+- Privacy Policy: https://sponom.dev/quit-sugar/privacy/
+- Terms of Use: https://sponom.dev/quit-sugar/terms/
+- Platform: iOS (iPhone)
+- Category: Mobile App (Habit Tracker / Wellness)
+- Summary: A sugar-free tracker that helps you quit added sugar one day at a time: a 60-second Craving SOS with guided breathing and a quick action, Soft Slips that keep your streak, a 14-day reset with a sugar-cube grid, money and sugar cubes saved, habit milestones from 12 hours to 1 year, and a monthly log with triggers. 20 languages. A personal habit tracker, not medical advice.
+- Privacy: No account, no backend, no analytics SDK. Data stays in local storage on the device. Subscriptions are processed by Apple and checked through RevenueCat.
+- Pricing: Quit Sugar Pro, Annual $29.99/year with a 3-day free trial or Weekly $5.99/week, auto-renewing.
+
+---
+
+## Project 5: Screenshot YouTube Maker
 
 - Chrome Web Store: https://chromewebstore.google.com/detail/screenshot-youtube-maker/nipmbloenddjdljjalhmcbaefpmfkgad
 - Category: Chrome Extension
@@ -86,7 +100,7 @@ Decider turns everyday indecisiveness into a quick game you play out yourself. T
 
 ---
 
-## Project 5: Your QR Code Generator
+## Project 6: Your QR Code Generator
 
 - Chrome Web Store: https://chromewebstore.google.com/detail/your-qr-code-generator/ampkcjdaobkjgigighjomgfcmomhgpnk
 - Category: Chrome Extension

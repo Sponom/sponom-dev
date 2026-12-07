@@ -46,6 +46,7 @@
   --font-ha-sans: var(--font-ha-body), system-ui, sans-serif;
   --font-rc-display: var(--font-rc-serif), Georgia, serif;
   --font-rc-body: var(--font-rc-sans), system-ui, sans-serif;
+  --font-qs-body: var(--font-body), system-ui, sans-serif;
   --font-ae-sans: var(--font-body), system-ui, sans-serif;
 }
 
@@ -415,6 +416,120 @@ html:has(.ha-page) {
 
 html:has(.rc-page) {
   background: var(--color-rc-base);
+  color-scheme: light;
+}
+
+/*
+ * Quit Sugar product world (`qs-` prefix) — porcelain-blue light scheme
+ * mirroring quit-sugar/docs/DESIGN_SYSTEM.md.
+ */
+@theme {
+  --color-qs-base: #f4f8fc;
+  --color-qs-base-2: #eaf2fa;
+  --color-qs-surface: #ffffff;
+  --color-qs-border: #dce6f2;
+  --color-qs-label: #0f172a;
+  --color-qs-label-2: #64748b;
+  --color-qs-accent: #1d4ed8;
+  --color-qs-accent-soft: #e8f1fd;
+  --color-qs-sos: #e05246;
+  --color-qs-slip: #d97706;
+  --color-qs-slip-soft: #fef3c7;
+}
+
+@utility qs-display {
+  font-family: var(--font-body), system-ui, sans-serif;
+  font-weight: 700;
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+@utility qs-eyebrow {
+  font-family: var(--font-body), system-ui, sans-serif;
+  font-weight: 600;
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-qs-accent);
+}
+
+@utility qs-lede {
+  color: var(--color-qs-label-2);
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  text-wrap: pretty;
+}
+
+@utility qs-sticky-header {
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0 0 -28px 0;
+    z-index: -1;
+    pointer-events: none;
+    background: linear-gradient(
+      to bottom,
+      color-mix(in srgb, var(--color-qs-base) 90%, transparent) 0%,
+      color-mix(in srgb, var(--color-qs-base) 74%, transparent) 55%,
+      transparent 100%
+    );
+    backdrop-filter: blur(20px) saturate(1.3);
+    mask-image: linear-gradient(to bottom, black 50%, transparent 100%);
+    @supports (animation-timeline: scroll()) {
+      animation: dc-header-frost linear both;
+      animation-timeline: scroll(root);
+      animation-range: 0 48px;
+    }
+  }
+  & > * {
+    position: relative;
+  }
+}
+
+@utility qs-prose {
+  font-size: 0.9375rem;
+  line-height: 1.7;
+  color: var(--color-qs-label-2);
+
+  & h1 {
+    font-weight: 700;
+    font-size: 2rem;
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+    color: var(--color-qs-label);
+    margin-bottom: 0.5rem;
+  }
+  & h2 {
+    font-weight: 700;
+    font-size: 1.25rem;
+    line-height: 1.25;
+    color: var(--color-qs-label);
+    margin: 2.75rem 0 0.75rem;
+  }
+  & p {
+    margin-bottom: 1rem;
+  }
+  & strong {
+    color: var(--color-qs-label);
+    font-weight: 600;
+  }
+  & ul {
+    margin: 0 0 1rem 1.1rem;
+    list-style: disc;
+  }
+  & li {
+    margin-bottom: 0.5rem;
+  }
+  & a {
+    color: var(--color-qs-accent);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
+}
+
+html:has(.qs-page) {
+  background: var(--color-qs-base);
   color-scheme: light;
 }
 

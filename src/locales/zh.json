@@ -79,6 +79,11 @@
         "tags": ["移动应用", "反思", "日记"]
       },
       {
+        "title": "Quit Sugar",
+        "description": "60秒战胜嘴馋，用轻微破戒记录守护你的戒糖连续纪录。查看省下的钱和方糖。无需账号，数据只保存在你的手机上。",
+        "tags": ["移动应用", "戒糖", "习惯打卡"]
+      },
+      {
         "title": "Screenshot YouTube Maker",
         "description": "Chrome 扩展程序，可让您从任何 YouTube 视频中捕获完美的截图。即时保存精彩瞬间并创建缩略图。",
         "tags": ["Chrome 扩展", "YouTube", "截图"]

@@ -14,6 +14,7 @@ const PRODUCT_URLS = [
   "https://sponom.dev/hows-ai-going/",
   "https://sponom.dev/decider/",
   "https://sponom.dev/recapz/",
+  "https://sponom.dev/quit-sugar/",
   "https://chromewebstore.google.com/detail/screenshot-youtube-maker/nipmbloenddjdljjalhmcbaefpmfkgad",
 ];
 
