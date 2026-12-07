@@ -61,10 +61,28 @@ export default function QuitSugarPrivacyPage() {
         or in iOS Settings.
       </p>
 
+      <h2>Usage analytics (optional)</h2>
+      <p>
+        If you turn on &ldquo;Share usage data&rdquo; in the app, it sends
+        anonymous events, such as which screen was opened or which button was
+        tapped, to Aptabase, an open-source analytics service, together with
+        the app version and iOS version. The events contain no user ID, device
+        ID, name, or anything you log in the app. It is off unless you turn it
+        on, and you can turn it off at any time in Settings. See{" "}
+        <a
+          href="https://aptabase.com/legal/privacy"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Aptabase&rsquo;s Privacy Policy
+        </a>
+        .
+      </p>
+
       <h2>What we do not collect</h2>
       <ul>
         <li>No accounts, sign-ups, email addresses, or passwords.</li>
-        <li>No analytics, tracking, advertising, or profiling SDKs.</li>
+        <li>No tracking, advertising, or profiling SDKs.</li>
         <li>No location, contacts, photos, microphone, or camera access.</li>
         <li>No device identifiers used for tracking across apps or websites.</li>
       </ul>
