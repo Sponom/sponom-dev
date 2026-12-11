@@ -87,7 +87,7 @@ const STEPS = [
   {
     n: "03",
     t: "The days add up",
-    d: "Follow the 14-day plan, watch money and sugar cubes saved grow, and unlock habit milestones.",
+    d: "Open a short daily tip, watch money and sugar cubes saved grow, and unlock habit milestones.",
   },
 ];
 
@@ -123,14 +123,19 @@ const FEATURES = [
     why: "Log a slip honestly and keep your streak. Only a Full Reset you choose sends it back to Day 0.",
   },
   {
-    badge: "14-DAY PLAN",
-    title: "One small focus each day",
-    why: "Each day of the plan brings one tip. Your Today screen also shows the live streak, money saved, and sugar cubes skipped.",
+    badge: "DAILY TIPS",
+    title: "A 14-day plan, then a 30-day hidden-sugar course",
+    why: "One tip a day, opened like a story with its own picture: what to do in the first two weeks, then where added sugar hides in labels, drinks, sauces, and snacks.",
   },
   {
-    badge: "MONTHLY LOG",
-    title: "See what triggers you",
-    why: "A calendar of clean days, soft slips, and SOS wins, with triggers like stress, boredom, or late night.",
+    badge: "DAY SUMMARY",
+    title: "See when sugar calls",
+    why: "Note your mood and how strong the sugar cravings were in a few taps. The Journal calendar shows your progress or your wellbeing by day, with the triggers that come up most, like stress, boredom, or tiredness.",
+  },
+  {
+    badge: "WIDGETS",
+    title: "Your streak on the Home and Lock Screen",
+    why: "Widgets show your sugar-free day and money saved. The SOS button on the widget opens the 60-second timer in one tap.",
   },
   {
     badge: "100% PRIVATE",
@@ -147,7 +152,7 @@ const FEATURES = [
 const FAQ = [
   {
     q: "What does the Quit Sugar app do?",
-    a: "It helps you stop added sugar one day at a time. You get a live sugar-free streak, a 60-second Craving SOS, Soft Slips that keep your streak, a 14-day reset, habit milestones, and a monthly log of your triggers.",
+    a: "It helps you stop added sugar one day at a time. You get a live sugar-free streak, a 60-second Craving SOS, Soft Slips that keep your streak, daily tips with a 14-day plan and a 30-day hidden-sugar course, a day summary with mood and sugar cravings, habit milestones, and Home and Lock Screen widgets.",
   },
   {
     q: "Does one slip reset my streak?",
