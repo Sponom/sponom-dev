@@ -139,8 +139,8 @@ const FEATURES = [
   },
   {
     badge: "100% PRIVATE",
-    title: "No account, nothing leaves your phone",
-    why: "Your streak, logs, and answers stay on your device. No sign-up and no analytics SDK.",
+    title: "No account, your logs stay on your phone",
+    why: "Your streak, logs, and answers stay on your device. No sign-up. Anonymous usage stats contain nothing you log, and you can turn them off in Settings.",
   },
   {
     badge: "20 LANGUAGES",
@@ -164,7 +164,7 @@ const FAQ = [
   },
   {
     q: "Is my data private?",
-    a: "Yes. There is no account and no server. Your streak, logs, and answers are stored on your iPhone. Purchases go through Apple and RevenueCat, our subscription provider.",
+    a: "Yes. There is no account. Your streak, logs, and answers are stored on your iPhone. The app sends anonymous usage events with no user ID and nothing you log; you can turn them off in Settings. Purchases go through Apple and RevenueCat, our subscription provider.",
   },
   {
     q: "How much does it cost?",
