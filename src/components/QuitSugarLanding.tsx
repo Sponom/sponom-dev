@@ -7,7 +7,7 @@ import { localePath, type Locale } from "@/lib/i18n/config";
 /** The App Store listing; resolves once Apple releases 1.0. */
 const APP_STORE_URL = "https://apps.apple.com/app/id6843672911";
 
-const TITLE = "SugarZero - SugarZero Tracker & Craving SOS";
+const TITLE = "SugarZero - Quit Sugar Tracker & Craving SOS";
 const DESCRIPTION =
   "A quit sugar app for iPhone. Stop sugar cravings with a 60-second SOS, track your sugar-free streak, money and sugar cubes saved, and keep your streak on tough days with Soft Slips. Private, no account.";
 
@@ -98,6 +98,7 @@ const SCREENS = [
   { label: "Beat a craving in 60 seconds.", src: "/quit-sugar/02-sos.webp" },
   { label: "Slipped? Your streak survives.", src: "/quit-sugar/03-log.webp" },
   { label: "Milestones worth waiting for.", src: "/quit-sugar/04-milestones.webp" },
+  { label: "Pay once. Own forever.", src: "/quit-sugar/05-pro.webp" },
 ];
 
 const MILESTONES = [
