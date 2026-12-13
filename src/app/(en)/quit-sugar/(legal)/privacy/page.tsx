@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 
-const TITLE = "Quit Sugar — Privacy Policy";
+const TITLE = "SugarZero - Privacy Policy";
 const DESCRIPTION =
-  "How the Quit Sugar app handles your data. Short version: your streak and logs stay on your device.";
+  "How the SugarZero app handles your data. Short version: your streak and logs stay on your device.";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -14,11 +14,11 @@ export const metadata: Metadata = {
 export default function QuitSugarPrivacyPage() {
   return (
     <>
-      <h1>Quit Sugar — Privacy Policy</h1>
+      <h1>SugarZero - Privacy Policy</h1>
       <p className="text-sm">Last updated: 7 December 2026</p>
 
       <p>
-        Quit Sugar is made by Sponom Dev (&ldquo;we&rdquo;, &ldquo;us&rdquo;).
+        SugarZero is made by Sponom Dev (&ldquo;we&rdquo;, &ldquo;us&rdquo;).
         We do not run servers, we have no user accounts, and we do not sell or
         share your data with anyone.
       </p>
@@ -100,7 +100,7 @@ export default function QuitSugarPrivacyPage() {
 
       <h2>Children</h2>
       <p>
-        Quit Sugar is not directed at children under 13, and we do not knowingly
+        SugarZero is not directed at children under 13, and we do not knowingly
         collect personal data from children.
       </p>
 
@@ -113,7 +113,7 @@ export default function QuitSugarPrivacyPage() {
 
       <h2>Terms of Use</h2>
       <p>
-        Quit Sugar is a personal habit tracker, not medical advice — see the{" "}
+        SugarZero is a personal habit tracker, not medical advice - see the{" "}
         <Link href="/quit-sugar/terms/">Terms of Use</Link>.
       </p>
 
@@ -125,7 +125,7 @@ export default function QuitSugarPrivacyPage() {
 
       <h2>Contact</h2>
       <p>
-        Questions about privacy in Quit Sugar:{" "}
+        Questions about privacy in SugarZero:{" "}
         <a href="mailto:sponom.dev@gmail.com">sponom.dev@gmail.com</a>.
       </p>
     </>

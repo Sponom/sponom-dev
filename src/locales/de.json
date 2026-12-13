@@ -62,7 +62,11 @@
       "badge": "Neu",
       "tagline": "KI-Beratung, Einführung und Support für Engineering-Teams",
       "description": "Ihr Team schreibt mit KI mehr Code, aber Pull Requests warten länger und Features kommen nicht schneller raus. Ich richte KI-Coding-Tools, vor allem Claude Code, über Ihren gesamten Entwicklungsprozess ein und messe das Ergebnis.",
-      "points": ["Delivery-Audit", "4-wöchiger Rollout-Sprint", "Laufende Begleitung"],
+      "points": [
+        "Delivery-Audit",
+        "4-wöchiger Rollout-Sprint",
+        "Laufende Begleitung"
+      ],
       "cta": "So funktioniert es"
     }
   },
@@ -73,29 +77,56 @@
       {
         "title": "How’s AI Going?",
         "description": "Eine anonyme Weltkarte, die zeigt, wie Menschen weltweit KI im Alltag wirklich nutzen (oder warum sie darauf verzichten), mit 12-Monats-Vergleich. Ohne Anmeldung, ohne persönliche Daten.",
-        "tags": ["Web-App", "Weltkarte", "KI"]
+        "tags": [
+          "Web-App",
+          "Weltkarte",
+          "KI"
+        ]
       },
       {
         "title": "Decider",
         "description": "Mischt die Optionen, bei denen du festhängst, und spielt eine schnelle Runde, damit du in Bewegung kommst. Kein Konto, kein Server, nichts verlässt dein Telefon.",
-        "tags": ["Mobile App", "Entscheidungen", "iOS"]
+        "tags": [
+          "Mobile App",
+          "Entscheidungen",
+          "iOS"
+        ]
       },
       {
         "title": "Recapz",
         "description": "Ein ruhiger Ort für Ihre Tage. Erfassen Sie, wie Sie sich fühlen, während es passiert. Sehen Sie Ihren Tag so, wie er wirklich war, nicht wie die Erinnerung ihn umschreibt.",
-        "tags": ["Mobile App", "Reflexion", "Tagebuch"]
+        "tags": [
+          "Mobile App",
+          "Reflexion",
+          "Tagebuch"
+        ]
       },
       {
-        "title": "Quit Sugar",
+        "title": "SugarZero",
         "description": "Besiege Heißhunger auf Zucker in 60 Sekunden und schütze deine zuckerfreie Serie mit kleinen Ausrutschern. Sieh, wie viel Geld und Zuckerwürfel du sparst. Kein Konto, alles bleibt auf deinem Handy.",
-        "tags": ["Mobile App", "Zuckerfrei", "Gewohnheiten"]
+        "tags": [
+          "Mobile App",
+          "Zuckerfrei",
+          "Gewohnheiten"
+        ]
       },
       {
         "title": "Screenshot YouTube Maker",
         "description": "Chrome-Erweiterung, mit der Sie perfekte Screenshots von jedem YouTube-Video aufnehmen können. Speichern Sie Momente und erstellen Sie sofort Miniaturansichten.",
-        "tags": ["Chrome-Erweiterung", "YouTube", "Screenshots"]
+        "tags": [
+          "Chrome-Erweiterung",
+          "YouTube",
+          "Screenshots"
+        ]
       }
-    ]
+    ],
+    "status": {
+      "building": "In Arbeit",
+      "shipped": "Veröffentlicht",
+      "live": "Live",
+      "inReview": "Im Review",
+      "inProgress": "In Arbeit"
+    }
   },
   "contact": {
     "sectionLabel": "Kontakt",

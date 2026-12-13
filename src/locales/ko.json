@@ -2,7 +2,14 @@
   "metadata": {
     "title": "sponom.dev | 일상을 단순하게 만드는 앱과 AI 서비스",
     "description": "개인과 제품 팀을 위해 일상 업무를 단순하게 만드는 소프트웨어와 AI 기반 워크플로. Sergei Ponomarev(Sponom Dev) 제작.",
-    "keywords": ["웹 앱", "브라우저 확장", "모바일 앱", "iOS 앱", "sponom", "Sponom Dev"]
+    "keywords": [
+      "웹 앱",
+      "브라우저 확장",
+      "모바일 앱",
+      "iOS 앱",
+      "sponom",
+      "Sponom Dev"
+    ]
   },
   "nav": {
     "about": "소개",
@@ -55,7 +62,11 @@
       "badge": "신규",
       "tagline": "엔지니어링 팀을 위한 AI 컨설팅, 도입, 지원",
       "description": "팀은 AI로 더 많은 코드를 쓰지만 풀 리퀘스트는 더 오래 기다리고 기능 출시는 빨라지지 않습니다. 개발 프로세스 전체에 AI 코딩 도구(주로 Claude Code)를 설정하고 결과를 측정합니다.",
-      "points": ["딜리버리 감사", "4주 도입 스프린트", "지속적인 지원"],
+      "points": [
+        "딜리버리 감사",
+        "4주 도입 스프린트",
+        "지속적인 지원"
+      ],
       "cta": "자세히 보기"
     }
   },
@@ -66,29 +77,56 @@
       {
         "title": "How’s AI Going?",
         "description": "전 세계 사람들이 일상에서 AI를 실제로 어떻게 쓰는지, 혹은 왜 쓰지 않는지 12개월 비교와 함께 보여주는 익명 세계 지도. 가입도 개인정보 수집도 없습니다.",
-        "tags": ["웹 앱", "세계 지도", "AI"]
+        "tags": [
+          "웹 앱",
+          "세계 지도",
+          "AI"
+        ]
       },
       {
         "title": "Decider",
         "description": "망설이는 선택지를 섞어 빠르게 한 판을 돌려 움직이게 해 줍니다. 계정도 서버도 없고, 어떤 데이터도 휴대폰을 떠나지 않습니다.",
-        "tags": ["모바일 앱", "의사결정", "iOS"]
+        "tags": [
+          "모바일 앱",
+          "의사결정",
+          "iOS"
+        ]
       },
       {
         "title": "Recapz",
         "description": "당신의 하루를 위한 조용한 공간. 느끼는 그 순간을 기록하세요. 기억이 다시 쓰는 것이 아닌, 진짜 하루를 보세요.",
-        "tags": ["모바일 앱", "성찰", "일기"]
+        "tags": [
+          "모바일 앱",
+          "성찰",
+          "일기"
+        ]
       },
       {
-        "title": "Quit Sugar",
+        "title": "SugarZero",
         "description": "60초 만에 단 음식 갈망을 이겨내고, 가벼운 실수 기록으로 무설탕 연속 기록을 지키세요. 아낀 돈과 각설탕도 확인할 수 있어요. 계정 불필요, 데이터는 휴대폰에만 저장됩니다.",
-        "tags": ["모바일 앱", "무설탕", "습관 트래커"]
+        "tags": [
+          "모바일 앱",
+          "무설탕",
+          "습관 트래커"
+        ]
       },
       {
         "title": "Screenshot YouTube Maker",
         "description": "모든 YouTube 동영상에서 완벽한 스크린샷을 캡처할 수 있는 Chrome 확장 프로그램. 순간을 저장하고 즉시 썸네일을 만드세요.",
-        "tags": ["Chrome 확장", "YouTube", "스크린샷"]
+        "tags": [
+          "Chrome 확장",
+          "YouTube",
+          "스크린샷"
+        ]
       }
-    ]
+    ],
+    "status": {
+      "building": "개발 중",
+      "shipped": "출시됨",
+      "live": "운영 중",
+      "inReview": "심사 중",
+      "inProgress": "개발 중"
+    }
   },
   "contact": {
     "sectionLabel": "문의",

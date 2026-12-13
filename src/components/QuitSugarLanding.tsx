@@ -7,7 +7,7 @@ import { localePath, type Locale } from "@/lib/i18n/config";
 /** The App Store listing; resolves once Apple releases 1.0. */
 const APP_STORE_URL = "https://apps.apple.com/app/id6843672911";
 
-const TITLE = "Quit Sugar — Sugar-Free Tracker & Craving SOS";
+const TITLE = "SugarZero - SugarZero Tracker & Craving SOS";
 const DESCRIPTION =
   "A quit sugar app for iPhone. Stop sugar cravings with a 60-second SOS, track your sugar-free streak, money and sugar cubes saved, and keep your streak on tough days with Soft Slips. Private, no account.";
 
@@ -151,7 +151,7 @@ const FEATURES = [
 
 const FAQ = [
   {
-    q: "What does the Quit Sugar app do?",
+    q: "What does the SugarZero app do?",
     a: "It helps you stop added sugar one day at a time. You get a live sugar-free streak, a 60-second Craving SOS, Soft Slips that keep your streak, daily tips with a 14-day plan and a 30-day hidden-sugar course, a day summary with mood and sugar cravings, habit milestones, and Home and Lock Screen widgets.",
   },
   {
@@ -168,11 +168,11 @@ const FAQ = [
   },
   {
     q: "How much does it cost?",
-    a: "Quit Sugar Pro unlocks full access: Annual at $29.99/year with a 3-day free trial, or Weekly at $5.99/week. Subscriptions renew automatically; cancel anytime in your App Store account settings.",
+    a: "Try every feature free for 3 days with no card required. Unlock SugarZero Pro forever with a single one-time Lifetime purchase ($24.99). No subscriptions, nothing renews.",
   },
   {
-    q: "Is Quit Sugar medical advice?",
-    a: "No. Quit Sugar is a personal habit tracker for wellness. It does not give medical advice, diagnosis, or treatment. Talk to a doctor about any health condition or diet change.",
+    q: "Is SugarZero medical advice?",
+    a: "No. SugarZero is a personal habit tracker for wellness. It does not give medical advice, diagnosis, or treatment. Talk to a doctor about any health condition or diet change.",
   },
 ];
 
@@ -181,7 +181,7 @@ const QUIT_SUGAR_JSON_LD = {
   "@graph": [
     {
       "@type": "SoftwareApplication",
-      name: "Quit Sugar",
+      name: "SugarZero",
       url: "https://sponom.dev/quit-sugar/",
       downloadUrl: APP_STORE_URL,
       description: DESCRIPTION,
@@ -236,7 +236,7 @@ export default function QuitSugarLanding({ locale }: { locale: Locale }) {
               className="rounded-[10px] ring-1 ring-black/6"
               priority
             />
-            Quit Sugar
+            SugarZero
           </span>
           <nav className="flex items-center gap-5 sm:gap-7 text-[0.8125rem] text-qs-label-2">
             <a
@@ -414,7 +414,7 @@ export default function QuitSugarLanding({ locale }: { locale: Locale }) {
               Less willpower. More tools.
             </h2>
             <p className="qs-lede">
-              All-or-nothing diets fail on the first cookie. Quit Sugar plans
+              All-or-nothing diets fail on the first cookie. SugarZero plans
               for the hard moments instead.
             </p>
           </div>
@@ -468,7 +468,7 @@ export default function QuitSugarLanding({ locale }: { locale: Locale }) {
         <div className="grid grid-cols-2 gap-10 sm:grid-cols-[1.4fr_1fr_1fr]">
           <div className="col-span-2 sm:col-span-1">
             <p className="qs-display text-xl text-qs-label mb-3">
-              Quit Sugar
+              SugarZero
             </p>
             <p className="max-w-xs leading-relaxed">
               Break free from added sugar, one day at a time. A personal habit

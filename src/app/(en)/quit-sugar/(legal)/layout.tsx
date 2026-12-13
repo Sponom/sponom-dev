@@ -17,7 +17,7 @@ export default function QuitSugarLegalLayout({
           href="/quit-sugar/"
           className="qs-eyebrow inline-block mb-12 hover:text-qs-label transition-colors"
         >
-          ← Quit Sugar
+          ← SugarZero
         </Link>
 
         <article className="qs-prose">{children}</article>

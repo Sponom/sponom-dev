@@ -62,7 +62,11 @@
       "badge": "New",
       "tagline": "AI consulting, rollout and support for engineering teams",
       "description": "Your team writes more code with AI, but pull requests wait longer and features ship no faster. I set up AI coding tools, primarily Claude Code, across your whole development process and measure the result.",
-      "points": ["Delivery audit", "4-week rollout sprint", "Ongoing enablement"],
+      "points": [
+        "Delivery audit",
+        "4-week rollout sprint",
+        "Ongoing enablement"
+      ],
       "cta": "See how it works"
     }
   },
@@ -73,29 +77,56 @@
       {
         "title": "How’s AI Going?",
         "description": "An anonymous world map showing how everyday people actually use AI (or why they skip it), with a 12-month then & now comparison. No sign-up, no personal data.",
-        "tags": ["Web App", "World Map", "AI"]
+        "tags": [
+          "Web App",
+          "World Map",
+          "AI"
+        ]
       },
       {
         "title": "Decider",
         "description": "Shuffles the options you're stuck on and plays a quick round to get you moving. No account, no server, nothing leaves your phone.",
-        "tags": ["Mobile App", "Decision-making", "iOS"]
+        "tags": [
+          "Mobile App",
+          "Decision-making",
+          "iOS"
+        ]
       },
       {
         "title": "Recapz",
         "description": "A quiet place for your days. Capture how you feel as it happens. See your day as it really was, not as memory rewrites it.",
-        "tags": ["Mobile App", "Reflection", "Journaling"]
+        "tags": [
+          "Mobile App",
+          "Reflection",
+          "Journaling"
+        ]
       },
       {
-        "title": "Quit Sugar",
+        "title": "SugarZero",
         "description": "Beat sugar cravings in 60 seconds and keep your sugar-free streak with Soft Slips. Track money and sugar cubes saved. No account, data stays on your phone.",
-        "tags": ["Mobile App", "Sugar-Free", "Habit Tracker"]
+        "tags": [
+          "Mobile App",
+          "Sugar-Free",
+          "Habit Tracker"
+        ]
       },
       {
         "title": "Screenshot YouTube Maker",
         "description": "Chrome extension that lets you capture perfect screenshots from any YouTube video. Save moments and create thumbnails instantly.",
-        "tags": ["Chrome Extension", "YouTube", "Screenshots"]
+        "tags": [
+          "Chrome Extension",
+          "YouTube",
+          "Screenshots"
+        ]
       }
-    ]
+    ],
+    "status": {
+      "building": "Building now",
+      "shipped": "Shipped",
+      "live": "Live",
+      "inReview": "In review",
+      "inProgress": "Building"
+    }
   },
   "contact": {
     "sectionLabel": "Contact",

@@ -62,7 +62,11 @@
       "badge": "Nuevo",
       "tagline": "Consultoría, implantación y soporte de IA para equipos de ingeniería",
       "description": "Tu equipo escribe más código con IA, pero los pull requests esperan más y las funciones no salen antes. Configuro herramientas de IA para programar, principalmente Claude Code, en todo tu proceso de desarrollo y mido el resultado.",
-      "points": ["Auditoría de entrega", "Sprint de implantación de 4 semanas", "Acompañamiento continuo"],
+      "points": [
+        "Auditoría de entrega",
+        "Sprint de implantación de 4 semanas",
+        "Acompañamiento continuo"
+      ],
       "cta": "Ver cómo funciona"
     }
   },
@@ -73,29 +77,56 @@
       {
         "title": "How’s AI Going?",
         "description": "Un mapa mundial anónimo que muestra cómo la gente común usa realmente la IA (o por qué la evita), con una comparativa de 12 meses. Sin registro ni datos personales.",
-        "tags": ["App Web", "Mapa mundial", "IA"]
+        "tags": [
+          "App Web",
+          "Mapa mundial",
+          "IA"
+        ]
       },
       {
         "title": "Decider",
         "description": "Baraja las opciones entre las que dudas y juega una ronda rápida para ponerte en marcha. Sin cuenta, sin servidor, nada sale de tu teléfono.",
-        "tags": ["Aplicación móvil", "Decisiones", "iOS"]
+        "tags": [
+          "Aplicación móvil",
+          "Decisiones",
+          "iOS"
+        ]
       },
       {
         "title": "Recapz",
         "description": "Un lugar tranquilo para tus días. Captura cómo te sientes mientras sucede. Ve tu día como realmente fue, no como la memoria lo reescribe.",
-        "tags": ["App Móvil", "Reflexión", "Diario"]
+        "tags": [
+          "App Móvil",
+          "Reflexión",
+          "Diario"
+        ]
       },
       {
-        "title": "Quit Sugar",
+        "title": "SugarZero",
         "description": "Vence los antojos de azúcar en 60 segundos y protege tu racha sin azúcar con Deslices leves. Mira el dinero y los terrones que ahorras. Sin cuenta, todo queda en tu teléfono.",
-        "tags": ["App Móvil", "Sin azúcar", "Hábitos"]
+        "tags": [
+          "App Móvil",
+          "Sin azúcar",
+          "Hábitos"
+        ]
       },
       {
         "title": "Screenshot YouTube Maker",
         "description": "Extensión de Chrome que te permite capturar imágenes perfectas de cualquier video de YouTube. Guarda momentos y crea miniaturas al instante.",
-        "tags": ["Extensión de Chrome", "YouTube", "Capturas"]
+        "tags": [
+          "Extensión de Chrome",
+          "YouTube",
+          "Capturas"
+        ]
       }
-    ]
+    ],
+    "status": {
+      "building": "En desarrollo",
+      "shipped": "Publicados",
+      "live": "Disponible",
+      "inReview": "En revisión",
+      "inProgress": "En desarrollo"
+    }
   },
   "contact": {
     "sectionLabel": "Contacto",

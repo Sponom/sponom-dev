@@ -49,6 +49,13 @@ export interface Translation {
       description: string;
       tags: string[];
     }[];
+    status: {
+      building: string;
+      shipped: string;
+      live: string;
+      inReview: string;
+      inProgress: string;
+    };
   };
   contact: {
     sectionLabel: string;

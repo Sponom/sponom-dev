@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 
-const TITLE = "Quit Sugar — Terms of Use";
+const TITLE = "SugarZero - Terms of Use";
 const DESCRIPTION =
-  "The terms that apply when you use the Quit Sugar app, including subscriptions.";
+  "The terms that apply when you use the SugarZero app, including purchases.";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -14,19 +14,19 @@ export const metadata: Metadata = {
 export default function QuitSugarTermsPage() {
   return (
     <>
-      <h1>Quit Sugar — Terms of Use</h1>
+      <h1>SugarZero - Terms of Use</h1>
       <p className="text-sm">Last updated: 7 December 2026</p>
 
       <p>
         These terms are an agreement between you and Sponom Dev
-        (&ldquo;we&rdquo;, &ldquo;us&rdquo;) covering the Quit Sugar app. By
-        installing or using Quit Sugar, you accept them.
+        (&ldquo;we&rdquo;, &ldquo;us&rdquo;) covering the SugarZero app. By
+        installing or using SugarZero, you accept them.
         If you do not accept them, do not use the app.
       </p>
 
-      <h2>What Quit Sugar is</h2>
+      <h2>What SugarZero is</h2>
       <p>
-        Quit Sugar is a personal habit tracker for cutting added sugar. It
+        SugarZero is a personal habit tracker for cutting added sugar. It
         tracks your streak, savings, cravings, and slips, and stores everything
         on your device. See the{" "}
         <Link href="/quit-sugar/privacy/">Privacy Policy</Link> for details.
@@ -34,7 +34,7 @@ export default function QuitSugarTermsPage() {
 
       <h2>Not medical advice</h2>
       <p>
-        Quit Sugar is a wellness and habit tool, not a medical device. It does
+        SugarZero is a wellness and habit tool, not a medical device. It does
         not provide medical advice, diagnosis, or treatment. Milestones, tips,
         and estimates of sugar and money saved are general information for
         motivation only; individual experiences vary.
@@ -46,30 +46,27 @@ export default function QuitSugarTermsPage() {
         emergency.
       </p>
 
-      <h2>Subscriptions</h2>
+      <h2>Purchases &amp; Pro Access</h2>
       <p>
-        Quit Sugar Pro unlocks full access to the app. It is offered as an
-        auto-renewable subscription:
+        Try every feature of SugarZero free for 3 days with no card required.
+        SugarZero Pro unlocks full access forever with a single one-time
+        Lifetime purchase:
       </p>
       <ul>
-        <li>Annual: $29.99 per year, with a 3-day free trial.</li>
-        <li>Weekly: $5.99 per week.</li>
+        <li>Lifetime: $24.99 one-time payment (no subscription, nothing renews).</li>
       </ul>
       <p>
         Prices are shown in US dollars and may differ in your country; the price
         shown in the App Store before you buy applies. Payment is charged to your
-        Apple ID account at confirmation of purchase, or when the free trial
-        ends. The subscription renews automatically unless you cancel it at
-        least 24 hours before the end of the current period. Your account is
-        charged for renewal within 24 hours before the end of the current
-        period. You can manage or cancel your subscription in your App Store
-        account settings. Any unused part of a free trial is forfeited when you
-        buy a subscription. Refunds are handled by Apple under its policies.
+        Apple ID account at confirmation of purchase. Legacy subscriptions
+        purchased in earlier versions remain active and can be managed or
+        canceled anytime in your App Store account settings. Refunds are handled
+        by Apple under its policies.
       </p>
 
       <h2>Licence</h2>
       <p>
-        Your use of Quit Sugar is governed by Apple&rsquo;s{" "}
+        Your use of SugarZero is governed by Apple&rsquo;s{" "}
         <a
           href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/"
           target="_blank"
@@ -84,7 +81,7 @@ export default function QuitSugarTermsPage() {
 
       <h2>Your content</h2>
       <p>
-        Anything you log in Quit Sugar stays on your device and belongs to you.
+        Anything you log in SugarZero stays on your device and belongs to you.
         We do not receive it, claim it, or use it. You are responsible for your
         device and its backups.
       </p>
@@ -110,8 +107,8 @@ export default function QuitSugarTermsPage() {
 
       <h2>Apple</h2>
       <p>
-        Apple is not a party to these terms and has no responsibility for Quit
-        Sugar. Apple has no obligation to provide maintenance or support for it.
+        Apple is not a party to these terms and has no responsibility for
+        SugarZero. Apple has no obligation to provide maintenance or support for it.
         If the app fails to conform to any applicable warranty, you may notify
         Apple and Apple will refund the purchase price, if any; to the maximum
         extent permitted by law, Apple has no other warranty obligation. We, not

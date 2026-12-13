@@ -3,89 +3,59 @@ import Link from "next/link";
 import { localePath, type Locale } from "@/lib/i18n/config";
 import type { Translation } from "@/lib/i18n/types";
 
+type Status = "inProgress" | "inReview" | "live";
+
+/* Same order as `projects.items` in the locale files. */
 interface ProjectLink {
   link: string;
   logo: string;
   destination: string;
+  status: Status;
   internal?: boolean;
-  theme: ProjectTheme;
-}
-
-/* Each card wears its product's own colors (the same tokens as its landing page). */
-interface ProjectTheme {
-  card: string;
-  glow: string;
-  muted: string;
-  tag: string;
-  ring: string;
 }
 
 const projectLinks: ProjectLink[] = [
   {
     link: "/hows-ai-going",
     logo: "/hows-ai-going-icon.png",
-    theme: {
-      card: "bg-linear-to-br from-ha-surface to-ha-base text-ha-label border-ha-hairline group-hover:border-ha-cyan/50",
-      glow: "bg-ha-cyan/25",
-      muted: "text-ha-label-2",
-      tag: "bg-ha-cyan/10 text-ha-sky border-ha-cyan/25",
-      ring: "ring-white/10",
-    },
     destination: "howsaigoing.org",
+    status: "live",
     internal: true,
   },
   {
     link: "/decider",
     logo: "/decider-icon.png",
-    theme: {
-      card: "bg-linear-to-br from-dc-sky-2 to-dc-sky-0 text-dc-label border-dc-hairline group-hover:border-dc-peach/50",
-      glow: "bg-dc-peach/25",
-      muted: "text-dc-label-2",
-      tag: "bg-dc-glass text-dc-peach border-dc-hairline",
-      ring: "ring-white/10",
-    },
     destination: "iOS · App Store",
+    status: "live",
     internal: true,
   },
   {
     link: "/recapz",
     logo: "/recapz-logo.png",
-    theme: {
-      card: "bg-linear-to-br from-rc-surface to-rc-tint text-rc-label border-rc-accent/15 group-hover:border-rc-accent/40",
-      glow: "bg-rc-accent/20",
-      muted: "text-rc-label-2",
-      tag: "bg-white/70 text-rc-accent-deep border-rc-accent/20",
-      ring: "ring-rc-accent/15",
-    },
     destination: "iOS · App Store",
+    status: "live",
     internal: true,
   },
   {
     link: "/quit-sugar",
     logo: "/quit-sugar-icon.png",
-    theme: {
-      card: "bg-linear-to-br from-qs-surface to-qs-base-2 text-qs-label border-qs-border group-hover:border-qs-accent/40",
-      glow: "bg-qs-sos/15",
-      muted: "text-qs-label-2",
-      tag: "bg-white/70 text-qs-accent border-qs-accent/20",
-      ring: "ring-qs-accent/15",
-    },
     destination: "iOS · App Store",
+    status: "inReview",
     internal: true,
   },
   {
     link: "https://chromewebstore.google.com/detail/screenshot-youtube-maker/nipmbloenddjdljjalhmcbaefpmfkgad",
     logo: "/yt-screenshot-logo.png",
-    theme: {
-      card: "bg-linear-to-br from-indigo-500 to-violet-600 text-white border-white/10 group-hover:border-white/40",
-      glow: "bg-fuchsia-300/30",
-      muted: "text-white/80",
-      tag: "bg-white/15 text-white border-white/20",
-      ring: "ring-white/25",
-    },
     destination: "Chrome Web Store",
+    status: "live",
   },
 ];
+
+const STATUS_STYLE: Record<Status, string> = {
+  inProgress: "bg-amber-500/10 text-amber-700 dark:text-amber-300 border-amber-500/25",
+  inReview: "bg-sky-500/10 text-sky-700 dark:text-sky-300 border-sky-500/25",
+  live: "bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border-emerald-500/25",
+};
 
 interface ProjectsProps {
   lang: Locale;
@@ -93,110 +63,73 @@ interface ProjectsProps {
 }
 
 export default function Projects({ lang, translations: t }: ProjectsProps) {
+  const all = t.projects.items.map((item, index) => ({ item, meta: projectLinks[index] }));
+  // Building first, the newest on top; shipped products after them.
+  const groups = [
+    {
+      label: t.projects.status.building,
+      rows: all.filter((p) => p.meta.status !== "live").reverse(),
+    },
+    {
+      label: t.projects.status.shipped,
+      rows: all.filter((p) => p.meta.status === "live"),
+    },
+  ];
+
   return (
-    <div className="grid md:grid-cols-2 gap-6 [&>*:last-child:nth-child(odd)]:md:col-span-2 [&>*:last-child:nth-child(odd)]:md:w-[calc(50%-12px)] [&>*:last-child:nth-child(odd)]:md:mx-auto">
-      {t.projects.items.map((project, index) => {
-        const meta = projectLinks[index];
-        const href = meta.internal ? localePath(lang, meta.link) : meta.link;
-        const linkClass =
-          "group block h-full rounded-2xl focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent";
-        const icon = meta.internal ? (
-          <svg
-            className="w-5 h-5 opacity-60 group-hover:opacity-100 group-hover:translate-x-0.5 transition-all shrink-0"
-            fill="none"
-            stroke="currentColor"
-            viewBox="0 0 24 24"
-            aria-hidden="true"
-          >
-            <path
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              strokeWidth={2}
-              d="M14 5l7 7m0 0l-7 7m7-7H3"
-            />
-          </svg>
-        ) : (
-          <svg
-            className="w-5 h-5 opacity-60 group-hover:opacity-100 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all shrink-0"
-            fill="none"
-            stroke="currentColor"
-            viewBox="0 0 24 24"
-            aria-hidden="true"
-          >
-            <path
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              strokeWidth={2}
-              d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"
-            />
-          </svg>
-        );
-
-        const linkProps: {
-          href: string;
-          className: string;
-          "aria-label": string;
-          target?: string;
-          rel?: string;
-        } = {
-          href,
-          className: linkClass,
-          "aria-label": `View ${project.title}`,
-        };
-
-        if (!meta.internal) {
-          linkProps.target = "_blank";
-          linkProps.rel = "noopener noreferrer";
-        }
-
-        const LinkComponent = meta.internal ? Link : "a";
-
-        return (
-          <LinkComponent {...linkProps} key={href}>
-            <article
-              className={`relative overflow-hidden border rounded-2xl p-6 group-hover:-translate-y-0.5 group-hover:shadow-xl transition-all duration-300 flex flex-col h-full ${meta.theme.card}`}
-            >
-              <span
-                aria-hidden
-                className={`absolute -top-16 -right-16 w-48 h-48 rounded-full blur-3xl pointer-events-none ${meta.theme.glow}`}
-              />
-              <div className="relative flex items-start gap-4 mb-4">
-                <Image
-                  src={meta.logo}
-                  alt={`${project.title} logo`}
-                  width={48}
-                  height={48}
-                  className={`rounded-xl shrink-0 ring-1 ${meta.theme.ring}`}
-                />
-                <div className="flex-1 min-w-0">
-                  <h3 className="text-xl font-semibold">{project.title}</h3>
-                  <p className={`text-xs mt-0.5 ${meta.theme.muted}`}>
-                    {meta.destination}
-                  </p>
-                </div>
-                {icon}
-              </div>
-
-              <p
-                className={`relative leading-relaxed flex-1 ${meta.theme.muted}`}
-              >
-                {project.description}
-              </p>
-
-              <div className="relative flex flex-wrap gap-2 mt-6">
-                {project.tags.map((tag) => (
-                  <span
-                    key={tag}
-                    className={`px-2.5 py-1 border text-xs font-medium rounded-md ${meta.theme.tag}`}
+    <div className="space-y-12">
+      {groups.map((group) => (
+        <section key={group.label}>
+          <h3 className="text-xs font-semibold tracking-[0.14em] uppercase text-muted mb-3">
+            {group.label}
+          </h3>
+          <ol className="border-t border-border">
+            {group.rows.map(({ item, meta }, i) => {
+              const href = meta.internal ? localePath(lang, meta.link) : meta.link;
+              const external = !meta.internal;
+              const LinkComponent = meta.internal ? Link : "a";
+              return (
+                <li key={meta.link} className="border-b border-border">
+                  <LinkComponent
+                    href={href}
+                    aria-label={`View ${item.title}`}
+                    {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+                    className="group grid grid-cols-[1.75rem_auto_1fr_auto] items-center gap-x-4 py-5 rounded-xl focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
                   >
-                    {tag}
-                  </span>
-                ))}
-              </div>
-            </article>
-          </LinkComponent>
-        );
-      })}
+                    <span className="font-mono text-sm text-muted tabular-nums">
+                      {String(i + 1).padStart(2, "0")}
+                    </span>
+                    <Image
+                      src={meta.logo}
+                      alt=""
+                      width={48}
+                      height={48}
+                      className="rounded-xl ring-1 ring-border"
+                    />
+                    <span className="min-w-0">
+                      <span className="flex flex-wrap items-baseline gap-x-2">
+                        <span className="text-lg font-semibold group-hover:text-accent transition-colors">
+                          {item.title}
+                          {external ? " ↗" : ""}
+                        </span>
+                        <span className="text-xs text-muted">{meta.destination}</span>
+                      </span>
+                      <span className="block text-sm leading-relaxed text-muted mt-1 line-clamp-2">
+                        {item.description}
+                      </span>
+                    </span>
+                    <span
+                      className={`px-2.5 py-1 border rounded-full text-xs font-medium whitespace-nowrap ${STATUS_STYLE[meta.status]}`}
+                    >
+                      {t.projects.status[meta.status]}
+                    </span>
+                  </LinkComponent>
+                </li>
+              );
+            })}
+          </ol>
+        </section>
+      ))}
     </div>
   );
 }

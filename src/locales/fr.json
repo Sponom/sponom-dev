@@ -62,7 +62,11 @@
       "badge": "Nouveau",
       "tagline": "Conseil, déploiement et support IA pour les équipes d’ingénierie",
       "description": "Votre équipe écrit plus de code avec l’IA, mais les pull requests attendent plus longtemps et les fonctionnalités ne sortent pas plus vite. Je mets en place des outils de code IA, principalement Claude Code, sur tout votre processus de développement et je mesure le résultat.",
-      "points": ["Audit de livraison", "Sprint de déploiement de 4 semaines", "Accompagnement continu"],
+      "points": [
+        "Audit de livraison",
+        "Sprint de déploiement de 4 semaines",
+        "Accompagnement continu"
+      ],
       "cta": "Voir comment ça marche"
     }
   },
@@ -73,29 +77,56 @@
       {
         "title": "How’s AI Going?",
         "description": "Une carte mondiale anonyme montrant comment les gens utilisent vraiment l'IA au quotidien (ou pourquoi ils l'évitent), avec une comparaison sur 12 mois. Sans compte ni données personnelles.",
-        "tags": ["App Web", "Carte mondiale", "IA"]
+        "tags": [
+          "App Web",
+          "Carte mondiale",
+          "IA"
+        ]
       },
       {
         "title": "Decider",
         "description": "Mélange les options qui vous bloquent et joue une manche rapide pour vous remettre en mouvement. Pas de compte, pas de serveur, rien ne quitte votre téléphone.",
-        "tags": ["Application mobile", "Décisions", "iOS"]
+        "tags": [
+          "Application mobile",
+          "Décisions",
+          "iOS"
+        ]
       },
       {
         "title": "Recapz",
         "description": "Un endroit calme pour vos journées. Capturez ce que vous ressentez au moment où cela se produit. Voyez votre journée telle qu'elle était vraiment, pas comme la mémoire la réécrit.",
-        "tags": ["App Mobile", "Réflexion", "Journal"]
+        "tags": [
+          "App Mobile",
+          "Réflexion",
+          "Journal"
+        ]
       },
       {
-        "title": "Quit Sugar",
+        "title": "SugarZero",
         "description": "Vainquez vos envies de sucre en 60 secondes et protégez votre série sans sucre avec les Petits écarts. Suivez l'argent et les morceaux de sucre économisés. Sans compte, tout reste sur votre téléphone.",
-        "tags": ["App Mobile", "Sans sucre", "Habitudes"]
+        "tags": [
+          "App Mobile",
+          "Sans sucre",
+          "Habitudes"
+        ]
       },
       {
         "title": "Screenshot YouTube Maker",
         "description": "Extension Chrome qui vous permet de prendre des captures d'écran parfaites de n'importe quelle vidéo YouTube. Enregistrez des moments et créez des miniatures instantanément.",
-        "tags": ["Extension Chrome", "YouTube", "Captures d'écran"]
+        "tags": [
+          "Extension Chrome",
+          "YouTube",
+          "Captures d'écran"
+        ]
       }
-    ]
+    ],
+    "status": {
+      "building": "En cours",
+      "shipped": "Publiés",
+      "live": "En ligne",
+      "inReview": "En revue",
+      "inProgress": "En cours"
+    }
   },
   "contact": {
     "sectionLabel": "Contact",
