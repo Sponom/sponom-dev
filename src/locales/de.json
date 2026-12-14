@@ -118,6 +118,15 @@
           "YouTube",
           "Screenshots"
         ]
+      },
+      {
+        "title": "Whoa",
+        "description": "Bildschirmzeit-Kontrolle für iOS. Tägliche Öffnungs- und Sitzungslimits pro App festlegen, Ablenkungen sofort blockieren und Fokuszeiten planen.",
+        "tags": [
+          "Mobile App",
+          "Bildschirmzeit",
+          "iOS"
+        ]
       }
     ],
     "status": {
