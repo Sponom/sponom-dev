@@ -40,7 +40,7 @@ const projectLinks: ProjectLink[] = [
     link: "/quit-sugar",
     logo: "/quit-sugar-icon.png",
     destination: "iOS · App Store",
-    status: "inReview",
+    status: "live",
     internal: true,
   },
   {
