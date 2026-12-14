@@ -50,9 +50,11 @@ const projectLinks: ProjectLink[] = [
     status: "live",
   },
   {
-    logo: "/screenwise-icon.png",
+    link: "/app-limit",
+    logo: "/app-limit-icon.png",
     destination: "iOS · App Store",
     status: "inProgress",
+    internal: true,
   },
 ];
 

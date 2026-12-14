@@ -105,3 +105,17 @@ Decider turns everyday indecisiveness into a quick game you play out yourself. T
 - Chrome Web Store: https://chromewebstore.google.com/detail/your-qr-code-generator/ampkcjdaobkjgigighjomgfcmomhgpnk
 - Category: Chrome Extension
 - Summary: Create QR codes instantly from any URL or text directly from your browser.
+
+---
+
+## Project 7: App Limit
+
+- Landing page: https://sponom.dev/app-limit/
+- Privacy Policy: https://sponom.dev/app-limit/privacy/
+- Terms of Use: https://sponom.dev/app-limit/terms/
+- Support: https://sponom.dev/app-limit/support/
+- Platform: iOS (iPhone), in development
+- Category: Mobile App (Productivity / Screen Time)
+- Summary: Screen time control that limits how often you open each app: opens per day and minutes per open, a short pause before opening, Block Now for 5 minutes to 7 days, repeating schedules, strictness levels (Normal, Delay, Strict), and today's screen time with top apps.
+- Privacy: No account, no backend. Limits, schedules and stats stay on the device. Optional anonymous usage analytics through Aptabase, which you can turn off. Purchases are processed by Apple and checked through RevenueCat.
+- Pricing: Free: 2 app limits, 1 schedule, Block Now, Normal and Delay levels, last 3 days of screen time. Pro: $4.99 a month or $29.99 a year with a 7-day free trial; up to 5 app limits and 5 schedules, the Strict level, and full screen time history.

@@ -8,6 +8,7 @@
 - [Decider](https://sponom.dev/decider/): iOS app that shuffles the options you are stuck on and plays a quick knockout round to get you moving. Works offline with no account and no cloud.
 - [Recapz](https://sponom.dev/recapz/): A quiet iOS reflection app for capturing how you feel in the moment and reviewing your day as it really happened. App Store: https://apps.apple.com/app/recapz-daily-reflection/id6757631286.
 - [SugarZero](https://sponom.dev/quit-sugar/): iOS sugar-free tracker with a 60-second Craving SOS, Soft Slips that keep your streak, daily check-ins, and money and sugar cubes saved. No account, data stays on the device. App Store: https://apps.apple.com/app/id6843672911.
+- [App Limit](https://sponom.dev/app-limit/): iOS screen time control in development. Limit opens per day and minutes per open for each app, a short pause before opening, Block Now, schedules, and strictness levels. No account, data stays on the device.
 - [Screenshot YouTube Maker](https://chromewebstore.google.com/detail/screenshot-youtube-maker/nipmbloenddjdljjalhmcbaefpmfkgad): Chrome extension to capture clean screenshots and thumbnails from any YouTube video.
 - [Your QR Code Generator](https://chromewebstore.google.com/detail/your-qr-code-generator/ampkcjdaobkjgigighjomgfcmomhgpnk): Chrome extension to generate QR codes instantly from any URL or text.
 
@@ -24,6 +25,10 @@
 - [SugarZero Landing](https://sponom.dev/quit-sugar/): Product overview, screens, milestones, and FAQ.
 - [SugarZero Privacy Policy](https://sponom.dev/quit-sugar/privacy/): On-device data and purchase handling.
 - [SugarZero Terms of Use](https://sponom.dev/quit-sugar/terms/): Terms and Lifetime purchase details for SugarZero.
+- [App Limit Landing](https://sponom.dev/app-limit/): Product overview, features, pricing, and FAQ.
+- [App Limit Privacy Policy](https://sponom.dev/app-limit/privacy/): On-device data, Screen Time access, purchases, and optional analytics.
+- [App Limit Terms of Use](https://sponom.dev/app-limit/terms/): Terms and subscription details for App Limit.
+- [App Limit Support](https://sponom.dev/app-limit/support/): Contact and subscription help.
 - [Full Markdown Reference](https://sponom.dev/llms-full.txt): Extended product, privacy, and FAQ details in a single document.
 - [XML Sitemap](https://sponom.dev/sitemap.xml): Canonical URLs and hreflang alternates.
 

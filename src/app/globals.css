@@ -594,3 +594,25 @@ body {
   background: var(--accent);
   color: white;
 }
+
+/*
+ * App Limit product world: reuses the qs- utilities with its own colors, the «pause mark»
+ * Moss palette of screenwise/Packages/ScreenWiseKit/DesignSystem/Theme.swift.
+ */
+.al-page {
+  --color-qs-base: #f3efe6;
+  --color-qs-base-2: #ece6d9;
+  --color-qs-surface: #ffffff;
+  --color-qs-border: #e2dccf;
+  --color-qs-label: #1d2a22;
+  --color-qs-label-2: #5a645c;
+  --color-qs-accent: #2f5640;
+  --color-qs-accent-soft: #e1ece4;
+  --color-al-hero: #1d2a22;
+  --color-al-on-hero: #f3efe6;
+  --color-al-signal: #f2a65a;
+}
+
+html:has(.al-page) {
+  background: #f3efe6;
+}
