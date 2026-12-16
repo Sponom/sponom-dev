@@ -476,6 +476,20 @@ export default function QuitSugarLanding({ locale }: { locale: Locale }) {
               tracker; not medical advice.
             </p>
             <AppStoreBadge className="mt-5" />
+            <a
+              href="https://apptierlist.com/apps/sugarzero-quit-sugar-detox-6843672911/?from=badge"
+              className="inline-block mt-3"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src="https://apptierlist.com/badge/sugarzero-quit-sugar-detox-6843672911.svg?style=rank&k=atl-tjtbia"
+                alt="SugarZero: Quit Sugar Detox on AppTierList"
+                height={32}
+                style={{ width: "auto", height: "32px", maxWidth: "none" }}
+              />
+            </a>
           </div>
           <nav className="flex flex-col gap-3">
             <span className="qs-eyebrow text-[0.625rem]">Legal</span>
