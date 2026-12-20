@@ -9,7 +9,7 @@ const APP_STORE_URL = "https://apps.apple.com/app/id6843672911";
 
 const TITLE = "SugarZero - Quit Sugar Tracker & Craving SOS";
 const DESCRIPTION =
-  "A quit sugar app for iPhone. Stop sugar cravings with a 60-second SOS, track your sugar-free streak, money and sugar cubes saved, and keep your streak on tough days with Soft Slips. Private, no account.";
+  "A quit sugar app for iPhone. Ride out sugar cravings with a 60-second SOS, take one small step a day, track your sugar-free streak, money saved and the number for your goal, and keep your streak on tough days with Soft Slips. Private, no account.";
 
 /** One English page served under every locale prefix; index only the bare one. */
 export const quitSugarMetadata: Metadata = {
@@ -77,17 +77,17 @@ const STEPS = [
   {
     n: "01",
     t: "A craving hits",
-    d: "Tap Craving SOS. Breathe with a 60-second timer and get one quick action, like a glass of cold water.",
+    d: "Tap Craving SOS. Breathe with a 60-second timer and get one quick action, like a glass of cold water. The urge often eases.",
   },
   {
     n: "02",
     t: "A slip happens",
-    d: "Had a dessert at dinner? Log a Soft Slip and its trigger. Your streak stays alive.",
+    d: "Had a dessert at dinner? Log a Soft Slip and its trigger. One Soft Slip every 7 days keeps your streak alive.",
   },
   {
     n: "03",
     t: "The days add up",
-    d: "Open a short daily tip, watch money and sugar cubes saved grow, and unlock habit milestones.",
+    d: "Take today's step, mark how it went in the evening check-in, watch money saved and your goal number grow, and unlock habit milestones.",
   },
 ];
 
@@ -115,18 +115,23 @@ const MILESTONES = [
 const FEATURES = [
   {
     badge: "CRAVING SOS",
-    title: "Ride out the urge in 60 seconds",
-    why: "Guided breathing and a quick action to get past a sudden craving. Each one you beat counts as a win.",
+    title: "A 60-second SOS for sudden cravings",
+    why: "Guided breathing and a quick action to help you wait out a sudden craving. Each one you get through counts as a win.",
   },
   {
     badge: "SOFT SLIP",
     title: "One dessert doesn’t erase your progress",
-    why: "Log a slip honestly and keep your streak. Only a Full Reset you choose sends it back to Day 0.",
+    why: "Log a slip honestly and keep your streak, once every 7 days. Only a Full Reset you choose sends it back to Day 0.",
   },
   {
-    badge: "DAILY TIPS",
+    badge: "YOUR GOAL",
+    title: "Numbers that match your goal",
+    why: "Home shows money saved plus the number for your main goal: kcal of sugar skipped, SOS wins, or days without cravings. Milestone and share cards show it too.",
+  },
+  {
+    badge: "DAILY STEP",
     title: "A 14-day plan, then a 30-day hidden-sugar course",
-    why: "One tip a day, opened like a story with its own picture: what to do in the first two weeks, then where added sugar hides in labels, drinks, sauces, and snacks.",
+    why: "One step a day, opened like a story with its own picture: what to do in the first two weeks, then where added sugar hides in labels, drinks, sauces, and snacks. Mark how each step went in the evening check-in. Tips are general, with a short safety note.",
   },
   {
     badge: "DAY SUMMARY",
@@ -136,7 +141,7 @@ const FEATURES = [
   {
     badge: "WIDGETS",
     title: "Your streak on the Home and Lock Screen",
-    why: "Widgets show your sugar-free day and money saved. The SOS button on the widget opens the 60-second timer in one tap.",
+    why: "Widgets show your sugar-free day and money saved; the medium one adds a 3-week calendar. The SOS button on the widget opens the 60-second timer in one tap.",
   },
   {
     badge: "100% PRIVATE",
@@ -153,11 +158,11 @@ const FEATURES = [
 const FAQ = [
   {
     q: "What does the SugarZero app do?",
-    a: "It helps you stop added sugar one day at a time. You get a live sugar-free streak, a 60-second Craving SOS, Soft Slips that keep your streak, daily tips with a 14-day plan and a 30-day hidden-sugar course, a day summary with mood and sugar cravings, habit milestones, and Home and Lock Screen widgets.",
+    a: "It helps you stop added sugar one day at a time. You get a live sugar-free streak, money saved and a number for your goal, a 60-second Craving SOS, Soft Slips that keep your streak, one step a day with a 14-day plan and a 30-day hidden-sugar course, a day summary with mood and sugar cravings, habit milestones, and Home and Lock Screen widgets.",
   },
   {
     q: "Does one slip reset my streak?",
-    a: "No. Log it as a Soft Slip: the day is marked in your calendar and your streak keeps going. Only a Full Reset, which you choose yourself, restarts the timer.",
+    a: "No. Log it as a Soft Slip: the day is marked in your calendar and your streak keeps going. You get one Soft Slip every 7 days. Only a Full Reset, which you choose yourself, restarts the timer.",
   },
   {
     q: "How are money and sugar cubes saved counted?",
@@ -165,7 +170,7 @@ const FAQ = [
   },
   {
     q: "Is my data private?",
-    a: "Yes. There is no account. Your streak, logs, and answers are stored on your iPhone. The app sends anonymous usage events with no user ID and nothing you log; you can turn them off in Settings. Purchases go through Apple and RevenueCat, our subscription provider.",
+    a: "Yes. There is no account. Your streak, logs, and answers are stored on your iPhone. The app sends anonymous usage events with no user ID and nothing you log; you can turn them off in Settings. Purchases go through Apple and RevenueCat, our purchase provider.",
   },
   {
     q: "How much does it cost?",
@@ -173,7 +178,7 @@ const FAQ = [
   },
   {
     q: "Is SugarZero medical advice?",
-    a: "No. SugarZero is a personal habit tracker for wellness. It does not give medical advice, diagnosis, or treatment. Talk to a doctor about any health condition or diet change.",
+    a: "No. SugarZero is a personal habit tracker for wellness. It does not give medical advice, diagnosis, or treatment. Tips are general: mind allergies, and if you have diabetes, are pregnant, or have a health condition, talk to your doctor before changing your diet.",
   },
 ];
 
@@ -271,12 +276,12 @@ export default function QuitSugarLanding({ locale }: { locale: Locale }) {
           <div>
             <p className="qs-eyebrow mb-5">Quit sugar app for iPhone</p>
             <h1 className="qs-display text-[2.45rem] sm:text-[3.5rem] lg:text-[4rem] mb-7 max-w-[14ch]">
-              Quit sugar. Beat cravings in 60 seconds.
+              Quit sugar. A 60‑second SOS for cravings.
             </h1>
             <p className="qs-lede max-w-md mb-9">
-              A sugar-free tracker that gets you through the hardest cravings,
-              keeps your streak on tough days, and shows every day, dollar, and
-              sugar cube you saved.
+              A sugar-free tracker that helps you wait out cravings, keeps your
+              streak on tough days, gives you one small step a day, and shows
+              every day and dollar you saved.
             </p>
             <div className="flex flex-wrap items-center gap-4">
               <AppStoreBadge />
@@ -309,17 +314,26 @@ export default function QuitSugarLanding({ locale }: { locale: Locale }) {
                 <div className="h-full w-[65%] rounded-full bg-qs-accent" />
               </div>
             </div>
-            <div className="grid grid-cols-3 gap-2.5 mt-3">
-              {[
-                ["$28", "Saved so far"],
-                ["67 cubes", "268g sugar cut"],
-                ["3", "SOS wins"],
-              ].map(([v, l]) => (
-                <div key={l} className="p-3 rounded-2xl border border-qs-border text-center">
-                  <p className="qs-display text-xl tabular-nums">{v}</p>
-                  <p className="text-xs text-qs-label-2">{l}</p>
-                </div>
-              ))}
+            <div className="mt-3 p-4 rounded-2xl border border-qs-border">
+              <p className="text-[0.6875rem] font-bold tracking-widest text-qs-label-2">
+                YOUR GOAL
+              </p>
+              <p className="mt-1 font-semibold">Stop Cravings</p>
+              <div className="grid grid-cols-2 gap-2.5 mt-3">
+                {[
+                  ["$28", "Saved so far"],
+                  ["3", "SOS wins"],
+                ].map(([v, l]) => (
+                  <div key={l} className="p-3 rounded-2xl bg-qs-base text-center">
+                    <p className="qs-display text-xl tabular-nums">{v}</p>
+                    <p className="text-xs text-qs-label-2">{l}</p>
+                  </div>
+                ))}
+              </div>
+              <p className="mt-4 text-[0.6875rem] font-bold tracking-widest text-qs-accent">
+                14-DAY PLAN · 6/14
+              </p>
+              <p className="mt-1 font-semibold">Use Smart Swaps, not guilt</p>
             </div>
             <div className="mt-3 py-3 rounded-full bg-qs-sos text-white text-center">
               <p className="font-semibold">Craving SOS</p>

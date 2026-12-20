@@ -86,7 +86,7 @@ Decider turns everyday indecisiveness into a quick game you play out yourself. T
 - Terms of Use: https://sponom.dev/quit-sugar/terms/
 - Platform: iOS (iPhone)
 - Category: Mobile App (Habit Tracker / Wellness)
-- Summary: A sugar-free tracker that helps you quit added sugar one day at a time: a 60-second Craving SOS with guided breathing and quick actions, Soft Slips that keep your streak, daily check-ins, money and sugar cubes saved, habit milestones from 12 hours to 1 year, Home and Lock Screen widgets, and a monthly journal with triggers. 20 languages. A personal habit tracker, not medical advice.
+- Summary: A sugar-free tracker that helps you quit added sugar one day at a time: a 60-second Craving SOS with guided breathing and quick actions, Soft Slips that keep your streak, one step a day with a 14-day plan and a 30-day hidden-sugar course, daily check-ins, money saved and a number for your goal, habit milestones from 12 hours to 1 year, Home and Lock Screen widgets, and a monthly journal with triggers. 20 languages. A personal habit tracker, not medical advice.
 - Privacy: No account, no backend, no analytics SDK. Data stays in local storage on the device. Purchases are processed by Apple and checked through RevenueCat.
 - Pricing: Try every feature free for 3 days with no card required. Unlock SugarZero Pro forever with a single one-time Lifetime purchase ($19.99 in the US). No subscriptions, nothing renews. Prices may differ in your country.
 
