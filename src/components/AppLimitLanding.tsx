@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import { DragRail } from "./DragRail";
 import { localePath, type Locale } from "@/lib/i18n/config";
 
 /** The App Store listing; resolves once Apple releases 1.0. */
@@ -75,6 +76,16 @@ function PauseMark({ second = "bg-(--color-al-signal)" }: { second?: string }) {
     </span>
   );
 }
+
+/* The App Store screenshots themselves (en-US set from screenwise/scripts/
+ * screenshots/out, downscaled to half), same frames, same order. */
+const SCREENS = [
+  { label: "Block apps in one tap.", src: "/app-limit/01-home.webp" },
+  { label: "Pause before you scroll.", src: "/app-limit/02-shield.webp" },
+  { label: "Phone-free hours on repeat.", src: "/app-limit/03-schedules.webp" },
+  { label: "See where your time goes.", src: "/app-limit/04-screentime.webp" },
+  { label: "No easy way out.", src: "/app-limit/05-strict.webp" },
+];
 
 const STEPS = [
   {
@@ -297,6 +308,28 @@ export default function AppLimitLanding({ locale }: { locale: Locale }) {
               </li>
             ))}
           </ol>
+        </section>
+
+        {/* ── See it in action ─────────────────────────────────────────── */}
+        <section className="max-w-6xl mx-auto px-6 py-14 sm:py-20 border-t border-qs-border">
+          <p className="qs-eyebrow mb-4">See it in action</p>
+          <h2 className="qs-display text-3xl sm:text-4xl mb-12 max-w-xl">
+            Limits, schedules and Strict Mode.
+          </h2>
+          <DragRail className="flex gap-4 sm:gap-6 overflow-x-auto overscroll-x-contain pt-2 pb-6 scrollbar-thin scrollbar-thumb-black/15 scrollbar-track-transparent hover:scrollbar-thumb-black/30">
+            {SCREENS.map((s) => (
+              // eslint-disable-next-line @next/next/no-img-element
+              <img
+                key={s.src}
+                src={s.src}
+                alt={s.label}
+                width={645}
+                height={1398}
+                loading="lazy"
+                className="shrink-0 w-[min(300px,calc(100vw-6rem))] h-auto rounded-2xl"
+              />
+            ))}
+          </DragRail>
         </section>
 
         {/* ── Features ─────────────────────────────────────────────────── */}
