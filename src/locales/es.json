@@ -75,6 +75,15 @@
     "sectionTitle": "Lo que he creado",
     "items": [
       {
+        "title": "SugarZero",
+        "description": "Supera los antojos de azúcar con un SOS de 60 segundos y protege tu racha sin azúcar con Deslices leves. Mira el dinero y los terrones que ahorras. Sin cuenta, todo queda en tu teléfono.",
+        "tags": [
+          "App Móvil",
+          "Sin azúcar",
+          "Hábitos"
+        ]
+      },
+      {
         "title": "How’s AI Going?",
         "description": "Un mapa mundial anónimo que muestra cómo la gente común usa realmente la IA (o por qué la evita), con una comparativa de 12 meses. Sin registro ni datos personales.",
         "tags": [
@@ -99,15 +108,6 @@
           "App Móvil",
           "Reflexión",
           "Diario"
-        ]
-      },
-      {
-        "title": "SugarZero",
-        "description": "Supera los antojos de azúcar con un SOS de 60 segundos y protege tu racha sin azúcar con Deslices leves. Mira el dinero y los terrones que ahorras. Sin cuenta, todo queda en tu teléfono.",
-        "tags": [
-          "App Móvil",
-          "Sin azúcar",
-          "Hábitos"
         ]
       },
       {

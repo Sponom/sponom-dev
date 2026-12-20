@@ -75,6 +75,15 @@
     "sectionTitle": "What I’ve built",
     "items": [
       {
+        "title": "SugarZero",
+        "description": "Ride out sugar cravings with a 60-second SOS and keep your sugar-free streak with Soft Slips. Track money and sugar cubes saved. No account, data stays on your phone.",
+        "tags": [
+          "Mobile App",
+          "Sugar-Free",
+          "Habit Tracker"
+        ]
+      },
+      {
         "title": "How’s AI Going?",
         "description": "An anonymous world map showing how everyday people actually use AI (or why they skip it), with a 12-month then & now comparison. No sign-up, no personal data.",
         "tags": [
@@ -99,15 +108,6 @@
           "Mobile App",
           "Reflection",
           "Journaling"
-        ]
-      },
-      {
-        "title": "SugarZero",
-        "description": "Ride out sugar cravings with a 60-second SOS and keep your sugar-free streak with Soft Slips. Track money and sugar cubes saved. No account, data stays on your phone.",
-        "tags": [
-          "Mobile App",
-          "Sugar-Free",
-          "Habit Tracker"
         ]
       },
       {

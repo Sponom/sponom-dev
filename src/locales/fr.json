@@ -75,6 +75,15 @@
     "sectionTitle": "Ce que j’ai créé",
     "items": [
       {
+        "title": "SugarZero",
+        "description": "Laissez passer vos envies de sucre avec un SOS de 60 secondes et protégez votre série sans sucre avec les Petits écarts. Suivez l'argent et les morceaux de sucre économisés. Sans compte, tout reste sur votre téléphone.",
+        "tags": [
+          "App Mobile",
+          "Sans sucre",
+          "Habitudes"
+        ]
+      },
+      {
         "title": "How’s AI Going?",
         "description": "Une carte mondiale anonyme montrant comment les gens utilisent vraiment l'IA au quotidien (ou pourquoi ils l'évitent), avec une comparaison sur 12 mois. Sans compte ni données personnelles.",
         "tags": [
@@ -99,15 +108,6 @@
           "App Mobile",
           "Réflexion",
           "Journal"
-        ]
-      },
-      {
-        "title": "SugarZero",
-        "description": "Laissez passer vos envies de sucre avec un SOS de 60 secondes et protégez votre série sans sucre avec les Petits écarts. Suivez l'argent et les morceaux de sucre économisés. Sans compte, tout reste sur votre téléphone.",
-        "tags": [
-          "App Mobile",
-          "Sans sucre",
-          "Habitudes"
         ]
       },
       {

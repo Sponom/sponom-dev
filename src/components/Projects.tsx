@@ -16,6 +16,13 @@ interface ProjectLink {
 
 const projectLinks: ProjectLink[] = [
   {
+    link: "/quit-sugar",
+    logo: "/quit-sugar-icon.png",
+    destination: "iOS · App Store",
+    status: "live",
+    internal: true,
+  },
+  {
     link: "/hows-ai-going",
     logo: "/hows-ai-going-icon.png",
     destination: "howsaigoing.org",
@@ -32,13 +39,6 @@ const projectLinks: ProjectLink[] = [
   {
     link: "/recapz",
     logo: "/recapz-logo.png",
-    destination: "iOS · App Store",
-    status: "live",
-    internal: true,
-  },
-  {
-    link: "/quit-sugar",
-    logo: "/quit-sugar-icon.png",
     destination: "iOS · App Store",
     status: "live",
     internal: true,

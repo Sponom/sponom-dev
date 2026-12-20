@@ -75,6 +75,15 @@
     "sectionTitle": "Was ich gebaut habe",
     "items": [
       {
+        "title": "SugarZero",
+        "description": "Übersteh Heißhunger auf Zucker mit einem 60-Sekunden-SOS und schütze deine zuckerfreie Serie mit kleinen Ausrutschern. Sieh, wie viel Geld und Zuckerwürfel du sparst. Kein Konto, alles bleibt auf deinem Handy.",
+        "tags": [
+          "Mobile App",
+          "Zuckerfrei",
+          "Gewohnheiten"
+        ]
+      },
+      {
         "title": "How’s AI Going?",
         "description": "Eine anonyme Weltkarte, die zeigt, wie Menschen weltweit KI im Alltag wirklich nutzen (oder warum sie darauf verzichten), mit 12-Monats-Vergleich. Ohne Anmeldung, ohne persönliche Daten.",
         "tags": [
@@ -99,15 +108,6 @@
           "Mobile App",
           "Reflexion",
           "Tagebuch"
-        ]
-      },
-      {
-        "title": "SugarZero",
-        "description": "Übersteh Heißhunger auf Zucker mit einem 60-Sekunden-SOS und schütze deine zuckerfreie Serie mit kleinen Ausrutschern. Sieh, wie viel Geld und Zuckerwürfel du sparst. Kein Konto, alles bleibt auf deinem Handy.",
-        "tags": [
-          "Mobile App",
-          "Zuckerfrei",
-          "Gewohnheiten"
         ]
       },
       {
