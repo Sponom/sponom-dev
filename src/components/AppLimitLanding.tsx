@@ -123,7 +123,7 @@ const FEATURES = [
   {
     badge: "SCREEN TIME",
     title: "Today’s total and your top apps",
-    why: "Plus the time you blocked today, with your record.",
+    why: "Weekly insights for bedtime, morning and your peak hour, plus the time you blocked today, with your record.",
   },
   {
     badge: "100% PRIVATE",
@@ -151,7 +151,7 @@ const FAQ = [
   },
   {
     q: "How much does it cost?",
-    a: "Free: 2 app limits, 1 schedule, Block Now, the Normal and Delay levels, and the last 3 days of screen time. Pro: up to 5 app limits and 5 schedules, the Strict level and your full screen time history. Pro is $4.99 a month or $29.99 a year, and the yearly plan starts with a 7-day free trial. Prices may differ in your country.",
+    a: "Free: 2 app limits, 1 schedule, Block Now, the Normal and Delay levels, the Bedtime insight and the last 3 days of screen time. Pro: up to 10 app limits and 10 schedules, the Strict level, the Morning and Peak hour insights, and screen time history older than 3 days. Pro is $4.99 a month or $29.99 a year, and the yearly plan starts with a 7-day free trial. Prices may differ in your country.",
   },
 ];
 

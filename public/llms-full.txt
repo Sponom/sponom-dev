@@ -116,6 +116,6 @@ Decider turns everyday indecisiveness into a quick game you play out yourself. T
 - Support: https://sponom.dev/app-limit/support/
 - Platform: iOS (iPhone), in development
 - Category: Mobile App (Productivity / Screen Time)
-- Summary: Screen time control that limits how often you open each app: opens per day and minutes per open, a short pause before opening, Block Now for 5 minutes to 7 days, repeating schedules, strictness levels (Normal, Delay, Strict), and today's screen time with top apps.
+- Summary: Screen time control that limits how often you open each app: opens per day and minutes per open, a short pause before opening, Block Now for 5 minutes to 7 days, repeating schedules, strictness levels (Normal, Delay, Strict), today's screen time with top apps, and weekly insights for bedtime, morning and peak hour.
 - Privacy: No account, no backend. Limits, schedules and stats stay on the device. Optional anonymous usage analytics through Aptabase, which you can turn off. Purchases are processed by Apple and checked through RevenueCat.
-- Pricing: Free: 2 app limits, 1 schedule, Block Now, Normal and Delay levels, last 3 days of screen time. Pro: $4.99 a month or $29.99 a year with a 7-day free trial; up to 5 app limits and 5 schedules, the Strict level, and full screen time history.
+- Pricing: Free: 2 app limits, 1 schedule, Block Now, Normal and Delay levels, the Bedtime insight, last 3 days of screen time. Pro: $4.99 a month or $29.99 a year with a 7-day free trial; up to 10 app limits and 10 schedules, the Strict level, the Morning and Peak hour insights, and screen time history older than 3 days.

@@ -15,7 +15,7 @@ export default function AppLimitPrivacyPage() {
   return (
     <>
       <h1>App Limit - Privacy Policy</h1>
-      <p className="text-sm">Last updated: 14 December 2026</p>
+      <p className="text-sm">Last updated: 20 December 2026</p>
 
       <p>
         App Limit is made by Sponom Dev (&ldquo;we&rdquo;, &ldquo;us&rdquo;).
@@ -72,7 +72,7 @@ export default function AppLimitPrivacyPage() {
 
       <h2>Usage analytics (optional)</h2>
       <p>
-        While &ldquo;Share usage data&rdquo; is on in the app, it sends
+        While &ldquo;Anonymous analytics&rdquo; is on in the app, it sends
         anonymous events, such as which screen was opened or which button was
         tapped, to Aptabase, an open-source analytics service, together with the
         app version and iOS version. The events contain no user ID, device ID,

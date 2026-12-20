@@ -15,7 +15,7 @@ export default function AppLimitTermsPage() {
   return (
     <>
       <h1>App Limit - Terms of Use</h1>
-      <p className="text-sm">Last updated: 14 December 2026</p>
+      <p className="text-sm">Last updated: 20 December 2026</p>
 
       <p>
         These terms are an agreement between you and Sponom Dev
@@ -41,8 +41,10 @@ export default function AppLimitTermsPage() {
       <h2>Purchases &amp; Pro Access</h2>
       <p>
         The free version includes 2 app limits, 1 schedule, Block Now, the
-        Normal and Delay levels, and the last 3 days of screen time. App Limit
-        Pro is an auto-renewable subscription:
+        Normal and Delay levels, the Bedtime insight, and the last 3 days of
+        screen time. App Limit Pro adds up to 10 app limits and 10 schedules,
+        the Strict level, the Morning and Peak hour insights, and screen time
+        history older than 3 days. Pro is an auto-renewable subscription:
       </p>
       <ul>
         <li>Monthly: $4.99 per month.</li>
