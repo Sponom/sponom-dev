@@ -169,7 +169,7 @@ const FAQ = [
   },
   {
     q: "How much does it cost?",
-    a: "Try every feature free for 3 days with no card required. Unlock SugarZero Pro forever with a single one-time Lifetime purchase ($24.99). No subscriptions, nothing renews.",
+    a: "Try every feature free for 3 days with no card required. Unlock SugarZero Pro forever with a single one-time Lifetime purchase ($19.99 in the US). No subscriptions, nothing renews. Prices may differ in your country.",
   },
   {
     q: "Is SugarZero medical advice?",

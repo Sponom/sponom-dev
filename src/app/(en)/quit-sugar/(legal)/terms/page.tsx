@@ -53,7 +53,7 @@ export default function QuitSugarTermsPage() {
         Lifetime purchase:
       </p>
       <ul>
-        <li>Lifetime: $24.99 one-time payment (no subscription, nothing renews).</li>
+        <li>Lifetime: $19.99 one-time payment (no subscription, nothing renews).</li>
       </ul>
       <p>
         Prices are shown in US dollars and may differ in your country; the price
