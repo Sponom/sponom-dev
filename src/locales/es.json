@@ -120,11 +120,11 @@
         ]
       },
       {
-        "title": "App Limit",
-        "description": "Control de tiempo en pantalla para iOS. Fija límites diarios de aperturas y sesiones por app, bloquea distracciones al instante y programa horarios.",
+        "title": "BedLock",
+        "description": "Bloqueo nocturno del teléfono para iOS. Bloquea apps que distraen antes de dormir y desbloquea por la mañana tras pasos o un código.",
         "tags": [
           "App móvil",
-          "Tiempo en pantalla",
+          "Sueño y foco",
           "iOS"
         ]
       }

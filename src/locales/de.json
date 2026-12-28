@@ -120,11 +120,11 @@
         ]
       },
       {
-        "title": "App Limit",
-        "description": "Bildschirmzeit-Kontrolle für iOS. Tägliche Öffnungs- und Sitzungslimits pro App festlegen, Ablenkungen sofort blockieren und Fokuszeiten planen.",
+        "title": "BedLock",
+        "description": "Nacht-Sperre fürs iPhone. Blockiert ablenkende Apps abends und entsperrt morgens erst nach Schritten oder dem Scan eines Codes.",
         "tags": [
           "Mobile App",
-          "Bildschirmzeit",
+          "Schlaf & Fokus",
           "iOS"
         ]
       }
