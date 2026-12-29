@@ -25,10 +25,6 @@
 - [SugarZero Landing](https://sponom.dev/quit-sugar/): Product overview, screens, milestones, and FAQ.
 - [SugarZero Privacy Policy](https://sponom.dev/quit-sugar/privacy/): On-device data and purchase handling.
 - [SugarZero Terms of Use](https://sponom.dev/quit-sugar/terms/): Terms and Lifetime purchase details for SugarZero.
-- [App Limit Landing](https://sponom.dev/app-limit/): Product overview, features, pricing, and FAQ.
-- [App Limit Privacy Policy](https://sponom.dev/app-limit/privacy/): On-device data, Screen Time access, purchases, and optional analytics.
-- [App Limit Terms of Use](https://sponom.dev/app-limit/terms/): Terms and subscription details for App Limit.
-- [App Limit Support](https://sponom.dev/app-limit/support/): Contact and subscription help.
 - [Full Markdown Reference](https://sponom.dev/llms-full.txt): Extended product, privacy, and FAQ details in a single document.
 - [XML Sitemap](https://sponom.dev/sitemap.xml): Canonical URLs and hreflang alternates.
 
